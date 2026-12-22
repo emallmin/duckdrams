@@ -14,13 +14,15 @@ Last updated: 2026-12-22.
 - Follow the shell-command style in `/CLAUDE.md` (no leading `cd`, no `VAR=… cmd`, no `$(…)`/loops, no multi-line `python -c`; write scripts to `$TMPDIR`/scratchpad or `agents/` instead). This avoids manual approval prompts.
 - Python env: **`~/miniforge3/envs/whisky/bin/python`** (has `pyyaml`, `pandas`, `python-slugify`, `bs4`). The base `python3` has none of these. **If a package is missing, tell the owner — they install it; don't install yourself.**
 - You may freely create files in `agents/` (notes, helper scripts, reports).
+- `git status` inside the sandbox lists phantom untracked dotfiles (`.bashrc`, `.gitconfig`, `.mcp.json`, `.idea`, …) at the repo root. They're sandbox device mounts, not real files. Ignore them, and never suggest adding them.
 - The `_data/*.yml` files are long and hand-edited. Make surgical edits; never reformat, re-sort, or round-trip them through a YAML dumper (comments and `#` placeholders would be lost).
 
 ## 1. What the project is
 
 - **DuckDrams**: a personal static blog about whisky (and other spirits): reviews, trip reports, tastings.
 - Jekyll site using the **Minimal Mistakes** remote theme (`remote_theme: mmistakes/minimal-mistakes` in `_config.yml`). Layouts (`single`, `home`, `posts`, `categories`, `tags`), `feature_row`, `gallery`, author sidebar, lunr search, etc. come from the theme, which is **not** vendored here. Check the theme docs (mmistakes.github.io/minimal-mistakes) before inventing layout features.
-- **Deploy:** owner pushes to GitHub (`origin` = github.com/emallmin/duckdrams); **GitHub builds and deploys** the site. Build/deploy config (and presumably the `/duckdrams` baseurl) lives in GitHub's web settings, not in the repo. Site is served at `emilmallmin.com/duckdrams`.
+- **Deploy:** owner pushes to GitHub (`origin` = github.com/emallmin/duckdrams); **GitHub builds and deploys** the site. Build/deploy config lives in GitHub's web settings, not in the repo. `_config.yml` sets `url: "http://emilmallmin.com"` and `baseurl: "/duckdrams"` → internal links in Markdown/Liquid must use `{{ site.baseurl }}` or `| relative_url` (a bare `/categories/` would break).
+- The owner works from **more than one machine**; expect the working tree to change under you between sessions (re-read files, don't trust old snapshots). After a pull, `git diff <before> <after> --stat` is a quick way to catch up.
 - **No local build** yet (no Ruby/Jekyll installed, no `Gemfile`). Making it buildable locally is a possible future task. Until then, Liquid changes can only be verified after deploy — reason carefully about them.
 - The old blog lived at `duckdrams.com` (URLs `/YYYY/MM/DD/slug/`). Many 2023–2024 posts are "Legacy" placeholders being ported from it.
 
@@ -36,15 +38,16 @@ Last updated: 2026-12-22.
 | `_data/categories.yml` | Taxonomy tree (category → class → region, or category → country). Drives the review index. |
 | `_data/reviews.yml` | **Reviews** (tasting notes), each pointing at one bottle and one post. ~139 entries. |
 | `_data/reviews_draft.yml` | **Staging area** for work-in-progress reviews; entries move to `reviews.yml` when published. Not used by the site. |
-| `_data/navigation.yml` | Top nav menu (theme feature). |
-| `_posts/` | Published posts `YYYY-MM-DD-slug.md`. Also contains `make_post.py`. |
-| `drafts/` | **Staging area** for unpublished posts, filenames prefixed `_` (Jekyll ignores them). Move to `_posts/` (drop the `_`) to publish. Also holds `_2025-12-26-test-post.md`, a test post for theme features (gallery etc.). |
-| `_pages/` | Static pages: `review-index.md`, `distillery-index.md`, `posts.md`, `categories.md`, `tags.md`, plus `make_index.py`. Included via `include: ["_pages"]`. |
+| `_data/navigation.yml` | Top nav menu (theme feature). Currently only "All drams" (`/review-index/`) and "All posts" (`/posts/`); Distilleries/Categories/Tags entries are commented out. |
+| `_posts/` | Published posts `YYYY-MM-DD-slug.md` (~190). Also contains `make_post.py` and its input list `input.txt`. Many 2023–2025 posts are 14-line legacy placeholders (`categories: Legacy`, `coming_soon.png` header, link to the old blog) waiting to be ported. |
+| `drafts/` | **Staging area** for unpublished posts, filenames prefixed `_` (Jekyll ignores them). Move to `_posts/` (drop the `_`) to publish. Notable files: `_template.md` (post template, see §6), `_old_blog_drafts.md`, `_2025-12-26-test-post.md` (theme-feature test post). |
+| `_pages/` | Static pages: `review-index.md` ("All drams"), `old-blog-review-index.md` (static, hand-ported index of the old blog 2023–2025 linking to duckdrams.com), `distillery-index.md`, `posts.md` ("All posts"), `categories.md`, `tags.md`, plus `make_index.py`. Included via `include: ["_pages"]`. |
 | `_pages/distilleries/*.md` | One generated page per producer (`/distilleries/<id>/`). |
 | `_includes/` | Liquid partials (see §4). |
 | `assets/css/main.scss` | Theme import + custom CSS (`.bottle-image` float). |
-| `assets/images/avatar.jpg` | Author avatar. Most other images live externally at `files.emilmallmin.com` or `static.whiskybase.com`. |
-| `index.html` | Home/splash page (`layout: home`, still placeholder text). |
+| `assets/images/` | `duckdrams_logo.png` (current author avatar), `avatar.jpg` (old). Most other images live externally at `files.emilmallmin.com` or `static.whiskybase.com`. |
+| `index.html` | Home page (`layout: home`, paginated grid of recent posts; feature row disabled). |
+| `clynliehs_initial.txt` | Loose notes file in repo root (owner's; leave alone). |
 | `distilleries.py` | Generates `_pages/distilleries/<producer-id>.md` for every producer. |
 | `validate.py` | Small checker: lists reviews with an empty `post:`. |
 | `pull_info/` | Whiskybase scraper (see §5). |
@@ -61,15 +64,15 @@ Key = bottle id. Loose convention: **`<distillery>-<age or vintage>-<bottler-abb
 
 ```yaml
 bottle-id:
-  production:   { vintage, producer }          # producer = key in producers.yml
+  production:   { vintage, producer, cru? }    # producer = key in producers.yml; cru = Cognac cru (rare)
   maturation:   { age, cask }                  # age empty => "NAS"
   bottling:     { bottler, batching, abv, outturn, natural_color, unchillfiltered, bottling_date, size }
                                                # bottler = key in bottlers.yml; EMPTY = official/distillery bottling
-  marketing:    { series, name, released, rrp: { amount, currency } }
+  marketing:    { series, name, released, rrp: { amount, currency }, undisclosed? }
   meta:         { whiskybase_id, image: { url, source } }   # source: whiskybase | self
 ```
 
-- **`bottler:` empty means official bottling.** Keep it that way (no `distillery-bottling` pseudo-bottler for now). A value like `Distillery Bottling` is a Whiskybase-import artifact → blank it.
+- **`bottler:` empty means official bottling.** Keep it that way (no `distillery-bottling` pseudo-bottler for now). A value like `Distillery Bottling` is a Whiskybase-import artifact → blank it. Likewise display names (`Signatory Vintage`, `Douglas Laing`, `Caskhound`) are import artifacts → map to the bottler id. New bottles keep arriving with these; run `agents/check_refs.py` after every pull.
 - Bottler abbreviations in ids: `sv` Signatory Vintage, `mmd`/`mm` Murray McDavid, `pst` Thompson Bros, `tbwc` That Boutique-y, `mom` Master of Malt, `bbr` Berry Bros, `bwh` Brühler Whiskyhaus, `twj` The Whisky Jury, `nss` North Star, `eld` Elixir, `ch`/`chwh` Chorlton, `ca` Cadenhead's, `gm` G&M, `dl` Douglas Laing, `hl` Hunter Laing, `ad` Adelphi, `je` James Eadie, `dt` Duncan Taylor, `jw` Jack Wiebers, `wm` Wilson & Morgan, `mos` Malts of Scotland.
 
 ### 3.2 `producers.yml`
@@ -107,19 +110,23 @@ review-id:
     grade: { system, ... }   # see below
 ```
 
-**Grading systems** (`review.grade.system`). **Only `three-tier-2026` is current; every other system is "legacy".** Legacy grade data is kept in the YAML for the owner's reference but is intentionally **not displayed** (do not convert or delete it). The index tags non-current reviews `[legacy]`. Even the current score isn't displayed yet (TODO "Display score").
+**Grading systems** (`review.grade.system`). **Only `three-tier-2026` is current; every other system is "legacy".** Legacy grade data is kept in the YAML for the owner's reference and is mostly **not displayed** (do not convert or delete it). The one legacy signal that *is* shown is the **heart ❤️ (Personal Favourite)**, the only judgement defined consistently across all old systems.
 
 | system | fields | count |
 |---|---|---|
-| `three-tier-2026` | `score` (`⁎`, `⁎⁎`, `⁎⁎⁎`, `⁕⁕`, or numeric), opt. `wb_score` | ~62 (current) |
-| `stoplight-2024` | `mark`, `deliciousness`, `fun_factor`, `value`, `punchline` | ~24 |
-| `original-2023` | `score` (emoji label), `heart`, `wb_score`, `punchline` | ~15 |
+| `three-tier-2026` | `score` (`⁎`, `⁎⁎`, `⁎⁎⁎`, or empty = no award), opt. `wb_score` | ~112 (current) |
+| `stoplight-2024` | `mark` (may be `❤️`), `deliciousness`, `fun_factor`, `value`, `punchline` | ~25 |
+| `original-2023` | `score` (emoji label), `heart`, `wb_score`, `punchline` | ~18 |
 | `onlyheart-2025` | `heart` | ~11 |
 | `categorical-2023`, `categorical-2023-10`, `march-2024` | `score` (emoji label) | |
 | `multidim-2025` | `nose_/sip_deliciousness`, `nose_/sip_fun_factor` | 4 |
 | `Legacy` | `score` | 8 |
 
-Note: `review.html` contains a `multidim-2025` branch that never fires (it reads `review.grade.system` instead of `review.review.grade.system`). That non-display is **intentional — don't "fix" it.**
+**How grades are displayed** (as of the 2026-12 merge):
+- `review.html`: after the comments, for `three-tier-2026` with a non-empty `score`, a big centered "Award" with the stars plus an ⓘ tooltip (`star-box.html`) explaining the tiers: ⁎ Conditional greatness, ⁎⁎ Absolute excellence, ⁎⁎⁎ Transcendental. If `grade.heart` is truthy or `grade.mark` is `❤️`/`❤️ Personal Favourite`, a big ♥ "Award" with tooltip `heart-box.html` ("Legacy system").
+- Index (`make_index.py`): appends ` ⁎`/` ⁎⁎`/` ⁎⁎⁎` for three-tier reviews; a grey ` ♥` for hearted legacy reviews. The old `[legacy]` tag is gone.
+- Most three-tier reviews have an empty score = tasted, no award. That's normal.
+- Tooltip CSS: `.score-box` / `.score-box-text` in `assets/css/main.scss`.
 
 ### 3.6 YAML gotchas (important!)
 
@@ -132,12 +139,12 @@ Note: `review.html` contains a `multidim-2025` branch that never fires (it reads
 
 | File | Role |
 |---|---|
-| `review.html` | **Main review renderer.** Used in posts as `{% include review.html id="<review-id>" %}`. Renders header (producer, name, age/NAS, vintage, ABV, bottler), Whiskybase-linked bottle image, grey info line (category/class/region, cask, style/peated, integrity, availability, sample), then intro/nosing/sipping/comments. `<h2 id="<review-id>">` gives each review an anchor. |
+| `review.html` | **Main review renderer.** Used in posts as `{% include review.html id="<review-id>" %}`. Renders header (producer, name, age/NAS, vintage, ABV, bottler), Whiskybase-linked bottle image, grey info line (category/class/region, cask, style/peated, integrity, availability, sample), then intro/nosing/sipping/comments (blind: "Comments before reveal" + optional "after reveal"), then the award (see §3.5). `<h2 id="<review-id>">` gives each review an anchor. An unknown id renders "Review not found: <id>". |
+| `star-box.html`, `heart-box.html` | ⓘ hover/focus tooltips explaining the three-tier stars and the legacy heart. |
 | `review-href.html` | Returns the URL of the post containing a review (`site.posts` matched by `slug` == `review.post`) + `#<review-id>`. Used by the index so entries jump to the review header in its post. |
-| `review-string.html` | One-line review label (Liquid version; superseded by `make_index.py`, unused). |
+| `review-string.html` | One-line review label (Liquid version; superseded by `make_index.py`, unused). Has had heart/score logic added but still refers to undefined `review` instead of `_review`. |
 | `category-class-country-region.html` | Resolves category/class/country/region for a review incl. line→distillery inheritance; returns a `^`-joined string. |
 | `review-index.html` | **Generated** by `make_index.py`; included by `_pages/review-index.md`. Do not hand-edit; regenerate. |
-| `review-index_OLD.html`, `review-index_LIQ.html` | Previous/alternative versions (the pure-Liquid index was the original approach). |
 | `reviews-from-distillery.html` | Lists all reviews for a producer id, including reviews of its `line`s; used by `_pages/distilleries/*.md`. |
 | `legacy.html` | Grey note "post from the old blog using a legacy scoring system". |
 
@@ -145,8 +152,9 @@ Note: `review.html` contains a `multidim-2025` branch that never fires (it reads
 
 All work from any cwd unless noted; use the `whisky` env python.
 
-- **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery then age, `<br>` between producers, lines shown as `Distillery: Line`, hrefs via `review-href.html`, `[legacy]` for non-`three-tier-2026`. Regenerate after any change to reviews/bottles/producers that affects the index.
-- **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks review→bottle/post, bottle→producer/bottler, line→distillery, and malformed bottler entries. Run after data edits.
+- **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery then age, `<br>` between producers, lines shown as `Distillery: Line`, hrefs via `review-href.html`, stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
+  - Lines whose `distillery:` is missing are sorted as "no distillery" (end of their section, no `Distillery:` prefix).
+- **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks review→bottle/post, bottle→producer/bottler, line→distillery, malformed/odd bottler entries, and `review.html` includes in `_posts/` pointing at unknown review ids. Run after data edits and pulls. Some hits are expected work-in-progress (reviews still in `reviews_draft.yml`, posts not yet published).
 - **Distillery pages**: `distilleries.py` writes `_pages/distilleries/<id>.md` for every producer (overwrites). Uses relative paths → **run from repo root** (needs `cd`, so ask/let the owner run it, or pass absolute paths in a scratch copy).
 - **Legacy placeholder posts**: `_posts/make_post.py` reads `_posts/input.txt` (lines `YYYY-MM-DD "Title"`) and writes placeholder posts linking to the old blog.
 - **Bottle data from Whiskybase**: save the Whiskybase page as `pull_info/<wb_id>.html`, run `pull_info.py` *inside* `pull_info/` (cwd-relative), copy entries from `out.yml` into `bottles.yml`, then: rename the key (out.yml keys by WB id), map producer/bottler display names to ids, blank `Distillery Bottling`, and resolve anything marked `# check!`. `html_done/` holds processed pages.
@@ -177,7 +185,11 @@ header:
 ---
 ```
 
-Body = prose + `review.html` includes. Post slug (filename minus date) is what `reviews.yml: post:` must reference.
+Body = prose + `review.html` includes. Post slug (filename minus date) is what `reviews.yml: post:` must reference — a typo in either the filename or `post:` silently breaks the index link.
+
+`drafts/_template.md` is the owner's post template: front matter as above (`categories: Review`, `coming_soon.png` header), a `review.html` include, a Markdown skeleton for porting old-blog reviews (Info / Nosing / Sipping / Comments / Score), a `{{ site.baseurl }}{% post_url … %}` link example, and a theme `gallery` snippet (`gallery_id:` list in front matter + `{% include gallery id="gallery_id" … %}`).
+
+Intended post categories (comment in `_pages/categories.md`): Review, Blind review, Travel, Fairs & Festivals, Experiment, Perspective. Existing posts don't consistently follow this yet.
 
 ## 7. Known issues / observations (not yet fixed)
 
@@ -186,7 +198,16 @@ Body = prose + `review.html` includes. Post slug (filename minus date) is what `
 - `reviews.yml`: some entries use `market_context.price` instead of `estimated_price`.
 - `review-index.md` TOC links `#wold-whiskey` (typo for `#world-whiskey`); duplicate heading ids (`single-malt`, `single-grain` under both Scotch and Irish) so Irish TOC links jump to Scotch.
 - `distillery-index.md` bottler links point to non-existent pages (bottler pages = future task).
-- `index.html` still has placeholder text and three identical feature rows.
+- `index.html`: the disabled feature row is "commented out" with `<!-- … -->` *inside the YAML front matter*. YAML doesn't know HTML comments, so it parses as a junk key `<!-- feature_row`. Harmless, but `#` is the right way to comment there. The `intro:` key is still lorem-ipsum (unused).
+- After the 2026-12 merge (see `agents/check_refs.py` output):
+  - `craigellachie-23-wa` has `post: agentic-craigellachie`, but the file is `_posts/2026-10-07-agentic-cragellachie.md` (typo "cragellachie") → index link broken.
+  - 5 G&M reviews (`tomatin-1964-gm`, `lochside-1965-gm`, `dallas-dhu-1972-gm`, `royal-lochnagar-1970-gm`, `port-ellen-1974-gm`) point to post `yesteryear-gm`, which doesn't exist (yet?).
+  - Posts include reviews not in `reviews.yml`: `clynelish-12-tb` (clynelish-for-the-people), `tobermory-15-mos`, `tutti-frutti`, `laphroaig-10-ad` (autumn-black-box).
+  - `tutti-frutti` bottle has `producer: null`; `clynelish-not-a-blend-cb` has `bottler: compass-box` (no such bottler; producer list has `compass-box-bleded-malt`).
+  - `ben-nevis-peated` line lacks `distillery:` (presumably `ben-nevis`) → its reviews (e.g. `ben-nevis-7-sv-100proof`) sort separately from Ben Nevis in the index.
+  - `bottlers.yml: vintage-malt-co` has `kind: Blender`.
+  - One bottle has a stray top-level `released: { rrp }` block; one review uses `comments.before reveal` (space instead of underscore → won't render).
+  - `drafts/_2026-09-30-autumn-black-box copy.md` duplicates the published post.
 
 Ask the owner before fixing these; some may be deliberate.
 
@@ -194,9 +215,11 @@ Ask the owner before fixing these; some may be deliberate.
 
 - Make the site buildable locally.
 - Bottler pages.
-- Display the (three-tier-2026) score.
+- ~~Display the (three-tier-2026) score.~~ Done by owner (2026-12 merge).
+- Port legacy placeholder posts from the old blog.
 - See also `TODO.md`.
 
 ## 9. Changelog
 
 - **2026-12-22** (session 1): Created this file and `agents/check_refs.py`. Renamed bottler `irish-whiskeys` → `irish-whiskies` (key and name) to match `lady-of-arms-5`; fixed `living-souls` indentation in `bottlers.yml`; blanked 7× `bottler: Distillery Bottling` and mapped `bottler: That Boutique-y Whisky Company` → `tbwc` (`irish-whiskey-21-tbwc`) in `bottles.yml`; fixed `reviews-from-distillery.html` (assigns `_producer`, so line reviews show on the parent distillery page); `make_index.py` now resolves paths from the repo root and writes to `_includes/review-index.html`; regenerated the index; moved test post `_posts/2025-12-26-test-post.md` → `drafts/_2025-12-26-test-post.md`. Owner fixed the swapped Clynelish ages manually.
+- **2026-12-22** (session 1, after the owner merged work from another machine): the merge brought ~55 reviews, ~50 bottles, ~25 producers, a score display, an old-blog index page, the post template and baseurl config (details are spread through this file). Regenerated the review index (the merged one had a duplicated Speyside block). In `bottles.yml`: blanked 7 more `Distillery Bottling` and mapped `Caskhound`/`Signatory Vintage`/`Douglas Laing` → ids. Extended `check_refs.py` (post includes, bottler kind). Remaining issues are listed in §7.

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Check cross-references between the _data files.
 
-review -> bottle, review -> post, bottle -> producer, bottle -> bottler.
+review -> bottle, review -> post, bottle -> producer, bottle -> bottler,
+line -> distillery, bottler entries well-formed, post includes -> review.
 Run: ~/miniforge3/envs/whisky/bin/python agents/check_refs.py   (any cwd)
 """
 import os
+import re
 from pathlib import Path
 
 import yaml
@@ -43,6 +45,15 @@ for k, p in producers.items():
 for k, v in bottlers.items():
     if not isinstance(v, dict) or "kind" not in v:
         problems.append(f"bottler {k}: malformed entry (indentation?)")
+    elif v["kind"] != "bottler":
+        problems.append(f"bottler {k}: kind is {v['kind']!r}, expected 'bottler'")
+
+# Published posts that include a review id missing from reviews.yml
+include_re = re.compile(r'{%-?\s*include\s+review\.html\s+id="([^"]*)"')
+for post in sorted((ROOT / "_posts").glob("*.md")):
+    for rid in include_re.findall(post.read_text(encoding="utf-8")):
+        if rid not in reviews:
+            problems.append(f"post {post.name}: includes unknown review {rid!r}")
 
 print("\n".join(problems) if problems else "All references OK.")
 print(f"{len(problems)} problem(s)")

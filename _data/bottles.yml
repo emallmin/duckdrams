@@ -4207,7 +4207,7 @@ lingdarroch-3-ch:
     age: null
     cask: Amarone
   bottling:
-    bottler: Caskhound
+    bottler: caskhound
     batching: single_cask
     abv: 61.1
     outturn: 125
@@ -4536,7 +4536,7 @@ waterford-cuvee:
     age: 4
     cask: US 1st Fill, US New Oak, French Oak, VDN
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: null
     abv: 50.0
     outturn: 40000
@@ -4652,7 +4652,7 @@ skellig-triple-cask:
     age: null
     cask: Ex-Bourbon, PX-Sherry, peated Cask
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: null
     abv: 43
     outturn: null
@@ -4917,7 +4917,7 @@ clynelish-10-sv-100proof:
     age: 10
     cask: Refill Oloroso Sherry & New Wood Hogshead
   bottling:
-    bottler: Signatory Vintage
+    bottler: signatory
     batching: null
     abv: 57.1
     outturn: null
@@ -5358,7 +5358,7 @@ glasgow-batch01:
     age: null
     cask: Virgin Oak & PX Sherry Finish
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: null
     abv: 60.8
     outturn: 1000
@@ -5387,7 +5387,7 @@ scapa-10:
     age: 10
     cask: American Oak
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: null
     abv: 48.0
     outturn: null
@@ -5538,7 +5538,7 @@ littlemill-25-dl:
     age: 25
     cask: Refill Hogshead
   bottling:
-    bottler: Douglas Laing
+    bottler: douglas-laing
     batching: single_cask
     abv: 56.2
     outturn: 225
