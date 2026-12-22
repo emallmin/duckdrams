@@ -16,6 +16,24 @@ plugins:
 
 include: ["_pages"]
 
+# Keep repo tooling/notes out of the site. GitHub Pages renders *every* .md
+# (jekyll-optional-front-matter), incl. Liquid, so notes with Liquid examples break the build.
+# In Jekyll 3.x this list replaces the default excludes, so those are repeated here.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - agents
+  - CLAUDE.md
+  - README.md
+  - TODO.md
+  - pull_info
+  - distilleries.py
+  - validate.py
+  - _pages/make_index.py
+  - clynliehs_initial.txt
+
 show_categories: true
 show_tags: true
 
