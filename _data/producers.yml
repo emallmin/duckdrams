@@ -62,6 +62,15 @@ royal-brackla:
   category: "Scotch Whisky"
   class: "Single Malt"
 
+tomatin:
+  name: Tomatin
+  kind: distillery
+  status: "Active"
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+
 
 tullibardine:
   name: "Tullibardine"
@@ -120,6 +129,15 @@ ben-wyvis:
   class: "Single Malt"
   peated: no
 
+lochside:
+  name: "Lochside"
+  kind: distillery
+  status: closed
+  region: "Highlands"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  #peated: no
+
 
 ben-nevis:
   name: "Ben Nevis"
@@ -129,6 +147,15 @@ ben-nevis:
   category: "Scotch Whisky"
   class: "Single Malt"
   peated: no
+
+ben-nevis-peated:
+  name: "Ben Nevis"
+  kind: line
+  status: active
+  region: "Highlands"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: yes
 
   
 edradour:
@@ -302,6 +329,16 @@ auchentoshan:
   class: Single Malt
   peated: no
 
+daftmill:
+  name: Daftmill
+  kind: distillery
+  country: Scotland
+  region: Lowlands
+  category: Scotch Whisky
+  class: Single Malt
+  peated: no
+
+
 signatory-blended-malt:
   name: Signatory Vintage
   kind: blender
@@ -384,11 +421,54 @@ cragganmore:
   category: Scotch Whisky
   class : Single Malt
 
+craigellachie:
+  name: "Craigellachie"
+  kind: distillery
+  country: Scotland
+  region: Speyside
+  category: Scotch Whisky
+  class : Single Malt
+
+glencadam:
+  name: "Glencadam"
+  kind: distillery
+  country: Scotland
+  region: Speyside
+  category: Scotch Whisky
+  class : Single Malt
+
 caperdonich:
   name: "Caperdonich"
   kind: distillery
   country: Scotland
   region: Speyside
+  category: Scotch Whisky
+  class : Single Malt
+  status: closed
+
+coleburn:
+  name: "Coleburn"
+  kind: distillery
+  country: Scotland
+  region: Speyside
+  category: Scotch Whisky
+  class : Single Malt
+  status: closed
+
+dallas-dhu:
+  name: "Dallas Dhu"
+  kind: distillery
+  country: Scotland
+  region: Speyside
+  category: Scotch Whisky
+  class : Single Malt
+  status: closed
+
+port-ellen:
+  name: Port Ellen
+  kind: distillery
+  country: Scotland
+  region: Islay
   category: Scotch Whisky
   class : Single Malt
   status: closed
@@ -412,6 +492,24 @@ glenallachie:
   region: Speyside
   peated: no
 
+royal-lochnagar:
+  name: "Royal Lochnagar"
+  kind: distillery
+  category: Scotch Whisky
+  class: Single Malt
+  country: Scotland
+  region: Speyside
+  peated: no
+
+mortlach:
+  name: Mortlach
+  kind: distillery
+  category: Scotch Whisky
+  class: Single Malt
+  country: Scotland
+  region: Speyside
+  peated: no
+
 glenesk:
   name: Glenesk
   kind: distillery
@@ -424,6 +522,17 @@ glenesk:
 
 dornoch:
   name: Dornoch
+  kind: distillery
+  category: Scotch Whisky
+  class: Single Malt
+  country: Scotland
+  region: Highlands
+  peated: no
+  status: active
+
+
+glen-garioch:
+  name: Glen Garioch
   kind: distillery
   category: Scotch Whisky
   class: Single Malt
@@ -551,6 +660,20 @@ glasgow:
   country: Scotland
   region: Lowlands
 
+bladnoch:
+  name: Bladnoch
+  kind: distillery
+  category: Scotch Whisky
+  country: Scotland
+  region: Lowlands
+  peated: no
+
+lingdarroch:
+  name: Lingdarroch
+  kind: line
+  distillery: bladnoch
+  peated: yes
+
 st-magdalene:
   name: St. Magdalene
   kind: distillery
@@ -584,6 +707,14 @@ tbwc-irish-whiskey:
 
 springbank:
   name: Springbank
+  kind: distillery
+  country: Scotland
+  region: Campbeltown
+  category: Scotch Whisky
+  class: Single Malt
+
+glen-scotia:
+  name: Glen Scotia
   kind: distillery
   country: Scotland
   region: Campbeltown
@@ -650,6 +781,14 @@ north-british:
   category: Scotch Whisky
   class: Single Grain
 
+invergordon:
+  name: Invergordon
+  kind: distillery
+  country: Scotland
+  region: Lowlands
+  category: Scotch Whisky
+  class: Single Grain
+
 macallan:
   name: "Macallan"
   kind: distillery
@@ -699,6 +838,14 @@ glenfarclas:
   country: "Scotland"
   category: "Scotch Whisky"
 
+fettercairn:
+  name: Fettercairn
+  kind: distillery
+  status: "Active"
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+
 ardbeg:
   name: Ardbeg
   kind: distillery
@@ -716,6 +863,15 @@ highland-park:
   category: Scotch Whisky
   class: Single Malt
   peated: yes
+
+scapa:
+  name: Scapa
+  kind: distillery
+  country: Scotland
+  region: Islands
+  category: Scotch Whisky
+  class: Single Malt
+  peated: no
 
 littlemill:
   name: Littlemill
@@ -737,6 +893,7 @@ millburn:
   country: Scotland
   region: Highlands
   status: closed
+  style:
 
 banff:
   name: "Banff"
@@ -754,6 +911,7 @@ brora:
   region: "Highlands"
   country: "Scotland"
   category: "Scotch Whisky"
+  style: peated
 
 #----
 
@@ -788,11 +946,48 @@ jlp:
   class: Cognac
   country: France
 
+vallein-tercinier:
+  name: Vallein Tercinier
+  kind: distillery
+  category: Eau-de-vie
+  class: Cognac
+  country: France
+
 gortinore-irish:
   name: Gortinore Distillers & Co. Irish Whiskey
   kind: blender
   country: Ireland
   category: Irish Whiskey
+
+fercullen:
+  name: Fercullen
+  kind: distillery
+  country: Ireland
+  category: Irish Whiskey
+  class: Single Malt
+
+west-cork:
+  name: West Cork Distillers
+  kind: distillery
+  country: Ireland
+  category: Irish Whiskey
+  class: Single Malt
+
+skellig:
+  name: Skellig Six18 Distillery
+  kind: distillery
+  country: Ireland
+  category: Irish Whiskey
+  class: Single Pot Still
+
+waterford:
+  name: Waterford
+  kind: distillery
+  country: Ireland
+  category: Irish Whiskey
+  class: Single Malt
+  status: closed
+
 
 # --- pseudo-producers 
 
@@ -803,6 +998,12 @@ undisclosed-islay:
   region: Islay
   category: Scotch Whisky
   class: Single Malt
+
+irish-whiskey:
+  name: Irish Whiskey
+  kind: undisclosed
+  country: Ireland
+  category: Irish Whiskey
 
 
 home-experiment-spirit-drink:

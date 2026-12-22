@@ -75,6 +75,11 @@ alambic-classique:
   kind: bottler
   country: Germany
 
+maltbarn:
+  name: Maltbarn
+  kind: bottler
+  country: Germany
+
 whisky-jury:
   name: "The Whisky Jury"
   kind: bottler
@@ -106,6 +111,11 @@ wiebers:
 
 north-star-spirits:
   name: North Star Spirits
+  kind: bottler
+  country: UK
+
+carn-mor:
+  name: Càrn Mòr 
   kind: bottler
   country: UK
 
@@ -189,5 +199,15 @@ brave-new-spirits:
 
 caskhound:
   name: The Caskhound
+  kind: bottler
+  country: Germany
+
+vintage-malt-co:
+  name: The Vintage Malt Whisky Co Ltd.
+  kind: Blender
+  country: UK
+
+cask-wizard:
+  name: The Cask Wizard
   kind: bottler
   country: Germany
