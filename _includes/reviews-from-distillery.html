@@ -11,7 +11,8 @@
     {% assign _bottle_id = _review.bottle %}
     {% assign _bottle = _bottles[_bottle_id] %}
     {% assign _producer_id = _bottle.production.producer %}
-    
+    {% assign _producer = _producers[_producer_id] %}
+
     {% if _producer_id == _distillery_key %}
         {% assign _display_review = true %}
     {% elsif _producer.kind == "line" and _producer.distillery == _distillery_key %}

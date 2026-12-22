@@ -4,7 +4,9 @@ import pandas as pd
 from pathlib import Path
 from slugify import slugify
 
-DATA_DIR = Path("_data")
+# Resolve paths relative to the repo root, so the script works from any cwd
+REPO_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = REPO_ROOT / "_data"
 
 def load_yaml(name):
     return yaml.safe_load((DATA_DIR / f"{name}.yml").read_text(encoding="utf-8"))
@@ -269,6 +271,6 @@ def generate_index():
 # 5. Write output file
 # --------------------------------------------------------------------
 
-OUTPUT = Path("review-index.html")
+OUTPUT = REPO_ROOT / "_includes" / "review-index.html"
 OUTPUT.write_text(generate_index(), encoding="utf-8")
 print(f"Wrote {OUTPUT}")

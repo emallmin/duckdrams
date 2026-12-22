@@ -65,8 +65,8 @@ hunter-laing:
   status: Active
   country: UK
 
-irish-whiskeys:
-  name: "Irish Whiskeys"
+irish-whiskies:
+  name: "Irish Whiskies"
   kind: bottler
   country: Germany
 
@@ -172,10 +172,10 @@ whiskysite:
   kind: bottler
   country: The Netherlands
 
-  living-souls:
-    name: Living Souls
-    kind: bottler
-    country: UK
+living-souls:
+  name: Living Souls
+  kind: bottler
+  country: UK
 
 gortinore:
   name: Gortinore Distillers & Co.

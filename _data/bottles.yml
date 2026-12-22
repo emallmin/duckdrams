@@ -910,7 +910,7 @@ glasgow-1770-2018:
     age: 5
     cask: Manzanilla Sherry
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: small-batch
     abv: 59.0
     outturn: 813
@@ -1026,7 +1026,7 @@ irish-whiskey-21-tbwc:
     age: 21
     cask: Rum brls, refill bourbon, PX & Oloroso butt
   bottling:
-    bottler: That Boutique-y Whisky Company
+    bottler: tbwc
     batching: 
     abv: 45.8
     outturn: 
@@ -1487,7 +1487,7 @@ ardbeg-16-pst:
       url: https://static.whiskybase.com/storage/whiskies/2/8/0669/506053-big.jpg
       source: whiskybase
 
-clynelish-24-pst:
+clynelish-21-pst:
   production:
     vintage: 2004
     producer: clynelish
@@ -1516,7 +1516,7 @@ clynelish-24-pst:
       url: https://static.whiskybase.com/storage/whiskies/2/8/2724/511820-big.jpg
       source: whiskybase
 
-clynelish-21-pst:
+clynelish-24-pst:
   production:
     vintage: 2001
     producer: clynelish
@@ -1814,7 +1814,7 @@ bushmills-11:
     age: 9
     cask: Oloroso Sherry + Bourbon + Sauternes Finish
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching:
     abv: 56.3
     outturn:
@@ -2075,7 +2075,7 @@ meikle-toir-7:
     age: 7
     cask: PX Hogshead
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: single_cask
     abv: 60.1
     outturn: 360
@@ -2423,7 +2423,7 @@ laphroaig-1998:
     age: 
     cask: Bourbon Cask
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: single_cask
     abv: 54.9
     outturn: 
@@ -2713,7 +2713,7 @@ edradour-8-cuvee:
     age: 8
     cask: Sherry + Bourbon Casks
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: 
     abv: 46.0
     outturn: 
@@ -3064,7 +3064,7 @@ springbank-5-100proof:
     age: 5
     cask: Bourbon
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: null
     abv: 57.1
     outturn: null
@@ -3589,7 +3589,7 @@ glenfarclas-31-fmcd:
     age: 31
     cask: Oloroso Sherry Casks
   bottling:
-    bottler: Distillery Bottling
+    bottler:
     batching: small_batch
     abv: 46
     outturn: 3600
