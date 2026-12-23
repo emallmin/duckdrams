@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-23 (first trial port: "Jura, again", plus the owner's feedback on it).
+Last updated: 2026-12-24 (third port: "Three Indris").
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -64,6 +64,16 @@ Per bottle, a WP group block:
 - `### Thoughts 💡`: comments, ending with bold grade labels (`**Great Quality** ⭐`,
   `**Personal Favourite** ❤️`).
 - A dotted separator (`hr.is-style-dots`) closes the block; prose after it is the post's outro.
+- **Variant: several dated tastings** (seen 2023-10, Indri Trini): two headings
+  `### Experience ⚡— July 2023` / `### Experience ⚡— October 2023` of the same bottle,
+  and one `Thoughts` that compares them. Choice made: **one review**, each tasting split
+  separately, with a date label in both fields:
+  `nosing: <em>July 2023:</em> … <br><br><em>October 2023:</em> …`, and the same for `sipping`.
+  The comments compare the two tastings, so splitting them into two reviews would cut the
+  comments in half.
+- The spec lines can be copy-paste leftovers (two Indian single casks said `Type: Scotch
+  single malt`). `Type` isn't stored anywhere (the producer gives category/class), so ignore
+  it, but mention it in the report.
 
 ## 4. Bottles (`_data/bottles.yml`)
 
@@ -135,6 +145,13 @@ Per bottle, a WP group block:
   a full `kind: distillery` entry in the right region section, with `category`/`class`/`region`
   strings copied from a sibling (they must match `categories.yml`). Add `owner`/`founded` only if
   you're confident, and list them in the report so the owner can check.
+  - **Brand ≠ distillery** (e.g. "Piccadily (as Indri)"): a `kind: distillery` entry for the
+    company/distillery plus a `kind: line` entry for the brand (`indri` → `piccadily`), as with
+    `ledaig` → `tobermory`. Bottles point at the line, so the header reads "Indri …" and the
+    index "Piccadily: Indri …".
+  - **New World Whiskey country**: add `- type: country` to `categories.yml` (World Whiskey
+    items) **and** add the link by hand to the TOC in `_pages/review-index.md` (line
+    "Sweden, Denmark, …"); the TOC isn't generated. The anchor is the slug of the name (`#india`).
 
 ## 6. The post file
 
@@ -200,6 +217,7 @@ Per bottle, a WP group block:
 |---|---|---|
 | 2026-12-23 | 2023-09-30-jura-again | Trial port. 4 bottles (jura-30-wf, jura-28-lt, jura-8-pure-malt, jura-24-mmd), 4 reviews, categorical-2023. Images from the old blog as a stopgap. Header uploaded by owner as `jura-again.jpeg`. Owner feedback afterwards → rules on typos, tags/categories, WB pages, links in review text (all above). Tags switched to `["Old blog"]`. |
 | 2026-12-23 | 2023-10-08-waiter-theres-a-fly-in-my-balmenach | 4 bottles (balmenach-13-hl, -10-lt, -10-glmo, -18-dl), all from saved WB pages (WB images). New producer `balmenach`. First body gallery (2 fly photos, WP gallery → theme gallery). LT review deliberately ungraded. Old heading said Hunter Laing for the DL 18yo. |
+| 2026-12-24 | 2023-10-11-three-indris | 3 bottles (indri-trini, indri-5-2017, indri-7-2015), all from saved WB pages. New producers `piccadily` (distillery) + `indri` (line); new country India in `categories.yml` and the index TOC. Two dated tastings of the Trini in one review (§3.1 variant). All three `categorical-2023` "Worthwhile and enjoyable ✔️" (post is one day before the 2023-10-12 revision). |
 
 ## 9. Known quirks
 

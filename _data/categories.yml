@@ -54,6 +54,8 @@
       name: Taiwan
     - type: country
       name: The Netherlands
+    - type: country
+      name: India
 
 - type: category
   name: Eau-de-vie

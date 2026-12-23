@@ -671,6 +671,81 @@ balmenach-18-dl:
       system: "categorical-2023"
       score: "Great Quality ⭐"
 
+indri-trini:
+  bottle: indri-trini
+  date: 2023-10-11
+  post: three-indris
+  market_context:
+    availability: "Available for €39 (EU)"
+    estimated_price:
+      amount: 39
+      currency: EUR
+  sample_context:
+    desc: Bottle bought August 2022
+    blind: no
+  review:
+    intro:
+    nosing: >
+      <em>July 2023:</em> The nose is immediately sweet and fruity, with apricot, red grapes, and honey. A strong oak note becomes positively resinous. In the background cooked vegetables and butter.
+      <br><br><em>October 2023:</em> A fresh, sweet nose with cola and orange at the fore. Ginger and lemon grass add to the freshness, and prunes and toffee to the sweetness; red grapes somewhere in between. Some vanilla and sour oak in there too.
+    sipping: >
+      <em>July 2023:</em> On the palate, the alcohol is on the sharp side; peppery and spicy. It’s nonetheless satisfyingly unctuous, and salty-sweet. In terms of flavour, a lot of vanilla (presumably from the bourbon casks) and rather generic sherry notes that fall off too quickly in the finish.
+      <br><br><em>October 2023:</em> It’s a flavour bomb on the palate, sweet grapes, orange cake, coffee; it grows a bit bitter with time. Definitely spicy as well, which is the main impression of the finish.
+    comments: >
+      Fun to compare the tasting notes! Differences are likely a combination of the whisky changing in the bottle due to oxidation, and differences in my own condition and capacity to express my experience. In either case, the descriptions overlap substantially. Red grapes and oak on the nose; sweet and spicy palate. I think now the orange and cola note are indeed very clear. I can surely agree with the past impression of butter, which now got expressed as toffee. The cooked vegetables are perhaps lurking still, but are not so prominent. I think this has to do with time; although the bottle has been open (but at rather high fill) since January already.
+      <br><br>I think this is a good bottle, especially at the very reasonable price asked. To my taste a little too exuberant with sweet, spicy, and a jumble of casks, maybe a bit rushed through its maturation. But it’s certainly so much more fun than many bland Scotch single malts, so I think they’ve done a very credible job here.
+    grade:
+      system: "categorical-2023"
+      score: "Worthwhile and enjoyable ✔️"
+
+indri-5-2017:
+  bottle: indri-5-2017
+  date: 2023-10-11
+  post: three-indris
+  market_context:
+    availability: "€80 (Germany, Oct 2023)"
+    estimated_price:
+      amount: 80
+      currency: EUR
+  sample_context:
+    desc: Sample from Whisky Fair Bad Homburg 2023 (€5 for 3cl)
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Very bourbon-forward. Oodles of vanilla, honey, and an acidic espresso coffee and tropical fruits as well.
+    sipping: >
+      On the palate, very sweet and bourbony, with vanilla, syrupy sponge cake, ripe apricots. The spice and alcohol on the palate demands a large dollop of water, after which more overripe tropical fruits appear on the nose; and the pungency of that ripeness is apparent on the palate (in a good way).
+    comments: >
+      Something of a love it or hate it dram. This is a bourbon cask ‘bomb’, which I find very fun but others might find it overbearing. It is less complex than the Indri Trini, but also more focussed and coherent, and in the end I like it more – after a hefty addition of water!
+    grade:
+      system: "categorical-2023"
+      score: "Worthwhile and enjoyable ✔️"
+
+indri-7-2015:
+  bottle: indri-7-2015
+  date: 2023-10-11
+  post: three-indris
+  market_context:
+    availability: "similar casks around €90"
+    estimated_price:
+      amount: 90
+      currency: EUR
+  sample_context:
+    desc: Sample from Whisky Fair Bad Homburg 2023 (€5 for 3cl)
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Musky, winey, oaky, and with balsamic vinegar and forest fruits: strawberries, blackberries. And… carrots.
+    sipping: >
+      Dense, sweet, and a bit salty to taste. The alcohol is way overpowering, so ample water is needed. Flavours are then of red fruits and crème brûlée. It’s a meaty dram. Long and sticky finish.
+    comments: >
+      This is pretty good! Very intense, but somehow less extreme in profile than the bourbon casks 2017.
+    grade:
+      system: "categorical-2023"
+      score: "Worthwhile and enjoyable ✔️"
+
 bushmills-9:
   bottle: bushmills-9
   date: 2024-06-16

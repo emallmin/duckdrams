@@ -1134,6 +1134,93 @@ kavalan-solist-vinho-71C:
       url: https://static.whiskybase.com/storage/whiskies/2/4/0049/448710-big.jpg
       source: whiskybase
 
+indri-trini:
+  production:
+    vintage:
+    producer: indri
+  maturation:
+    age:
+    cask: ex-bourbon, ex-French wine, and PX sherry casks # WB: 1st Fill Bourbon, ex-French Wine, PX Sherry
+  bottling:
+    bottler:
+    batching: # WB: "Batch 3"
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022 # WB: 05.2022
+    size: 700
+  marketing:
+    series: #
+    name: Trini # WB: "Trini - The Three Wood"
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 212948
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/2948/382736-big.jpg
+      source: whiskybase
+
+indri-5-2017:
+  production:
+    vintage: 2017 # WB: 16.10.2017
+    producer: indri
+  maturation:
+    age: 5
+    cask: ex-bourbon # WB: Ex Bourbon, cask 2932
+  bottling:
+    bottler:
+    batching: single_cask
+    abv: 58.5
+    outturn: 204
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023
+    size: 700
+  marketing:
+    series: Single Cask
+    name: #
+    released: 2023 # check! = WB bottling year
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 236622
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/6622/424588-big.jpg
+      source: whiskybase
+
+indri-7-2015:
+  production:
+    vintage: 2015 # WB: 06.06.2015
+    producer: indri
+  maturation:
+    age: 7 # old post: "just shy of 8yo"
+    cask: Ex-Wine
+  bottling:
+    bottler:
+    batching: single_cask
+    abv: 58.5
+    outturn: 180
+    natural_color: yes # check! WB shows no NC/UCF icons
+    unchillfiltered: yes # check! WB shows no NC/UCF icons
+    bottling_date: 2023 # WB: 05.2023
+    size: 700
+  marketing:
+    series: Single Cask # WB: bottled for Prineus GmbH, market Germany
+    name: #
+    released: 2023 # check! = WB bottling year
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 236353 # old post links this WB entry "or a sister cask"
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/6353/424070-big.jpg
+      source: whiskybase
+
 glasgow-1770-2018:
   production:
     vintage: 2018

@@ -18,7 +18,7 @@ Below is the auto-generated for index for all reviews from late 2025 onward, as 
   - [Blended Scotch Whisky](#blended-scotch-whisky)
 - [Irish Whiskey](#irish-whiskey)
 - [World Whiskey](#wold-whiskey)
-  - [Sweden](#sweden), [Denmark](#denmark), [Finland](#finland), [Taiwan](#taiwan), [Netherlands](#the-netherlands)
+  - [Sweden](#sweden), [Denmark](#denmark), [Finland](#finland), [Taiwan](#taiwan), [Netherlands](#the-netherlands), [India](#india)
 - [Eau-de-vie](#eau-de-vie)
   - [Cognac](#cognac), [Armagnac](#armagnac)
 - [Other](#other)

@@ -951,6 +951,20 @@ stauning:
   country: Denmark
   category: World Whiskey
 
+piccadily:
+  name: Piccadily
+  kind: distillery
+  status: active
+  country: India
+  category: World Whiskey
+  class: Single Malt
+  founded: 2010 # malt distillery commissioned 2010 (old post "Three Indris")
+
+indri:
+  name: Indri
+  kind: line # Piccadily's single malt brand
+  distillery: piccadily
+
 jlp:
   name: Jean-Luc Pasquet
   kind: distillery
