@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import os
 import re
+import sys
 import yaml
 from bs4 import BeautifulSoup
 
@@ -37,7 +38,23 @@ from bs4 import BeautifulSoup
 
 
 
-def parse_whiskybase_html(filename, wb_id):
+CANONICAL_RE = re.compile(r'whiskybase\.com/whiskies/whisky/(\d+)')
+
+
+def wb_id_of(filename):
+    """WB id of a saved page: from a '<id>.html' filename, else from its canonical link."""
+    m = re.match(r"(\d+)\.html$", os.path.basename(filename))
+    if m:
+        return m.group(1)
+    with open(filename, "r", encoding="utf-8", errors="replace") as f:
+        head = f.read(200000)
+    m = re.search(r'rel="canonical" href="https://www\.whiskybase\.com/whiskies/whisky/(\d+)', head)
+    return m.group(1) if m else None
+
+
+def parse_whiskybase_html(filename, wb_id, keep_raw=False):
+    """-> {wb_id: bottle dict}. keep_raw=True adds '_wb': {label: text} with every
+    field of the WB description list (incl. the bottler code in parentheses) and the icons."""
 
     data = {
         wb_id: {
@@ -92,6 +109,9 @@ def parse_whiskybase_html(filename, wb_id):
         print(f"Warning: <dl> not found in whisky-description in {filename}")
         return data
 
+    raw = {}
+    if keep_raw:
+        data[wb_id]["_wb"] = raw
     for dt in dl.find_all("dt"):
         dd = dt.find_next_sibling("dd")
         if not dd:
@@ -99,6 +119,7 @@ def parse_whiskybase_html(filename, wb_id):
 
         label = dt.get_text(strip=True)
         value = dd.get_text(" ", strip=True)
+        raw[label] = value
 
         # Map labels to your YAML schema
         if label == "Distillery":
@@ -132,6 +153,8 @@ def parse_whiskybase_html(filename, wb_id):
     icon_dd = dl.find_all("dd")[-1]  # the last <dd> usually has icons
     if icon_dd:
         for img in icon_dd.find_all("img"):
+            if img.get("title"):
+                raw.setdefault("icons", []).append(img.get("title"))
             title = img.get("title", "").lower()
             if "uncolored" in title:
                 data[wb_id]["bottling"]["natural_color"] = True
@@ -165,23 +188,33 @@ def parse_whiskybase_html(filename, wb_id):
     return data
 
 def main():
-    # Collect all .html files in current folder
-    files = [f for f in os.listdir(".") if f.endswith(".html")]
+    """pull_info.py                  -> all <id>.html in cwd, writes ./out.yml (original behaviour)
+    pull_info.py FILE... [-o OUT] -> the given saved WB pages (any filename), writes OUT (default ./out.yml)"""
+    args = sys.argv[1:]
+    out = "out.yml"
+    if "-o" in args:
+        i = args.index("-o")
+        out = args[i + 1]
+        del args[i:i + 2]
+    if args:
+        files = args
+    else:
+        files = [f for f in os.listdir(".") if re.match(r"\d+\.html$", f)]
     all_data = {}
 
     for file in files:
-        m = re.match(r"(\d+)\.html", file)
-        if not m:
+        wb_id = wb_id_of(file)
+        if not wb_id:
+            print(f"Warning: no Whiskybase id found in {file}")
             continue
-        wb_id = m.group(1)
         entry = parse_whiskybase_html(file, wb_id)
         all_data.update(entry)
 
     # Write YAML
-    with open("out.yml", "w", encoding="utf-8") as f:
+    with open(out, "w", encoding="utf-8") as f:
         yaml.dump(all_data, f, sort_keys=False, allow_unicode=True)
 
-    print(f"Processed {len(all_data)} files. Output written to out.yml")
+    print(f"Processed {len(all_data)} files. Output written to {out}")
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,217 @@
+# Porting posts from the old blog (for agents)
+
+Playbook for moving posts from the old WordPress blog (duckdrams.com) into this
+Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add to
+this file whenever a port teaches you something; mark guesses with **(?)**, and
+add a line to the port log (§8) for every post you port.
+
+Last updated: 2026-12-23 (first trial port: "Jura, again", plus the owner's feedback on it).
+`agents/port_cache/` is git-ignored (regenerable scratch space).
+
+---
+
+## 1. Division of labour
+
+| Step | Who |
+|---|---|
+| Fetch the old post, HTML → Markdown, split into prose / review blocks, pull out spec lines, WB ids, images, internal links, map old links → new posts | **script** `agents/old_blog.py` |
+| Choose bottle/review keys, fill `bottles.yml` + `reviews.yml`, split tasting text into nosing/sipping, map the grade, write the post body, list doubts | **agent** (needs judgement) |
+| Bottle images + missing specs from Whiskybase (bookmarklet), upload header image to R2, proofread, commit | **owner** |
+
+Whiskybase can't be fetched by script (Cloudflare), see MAINTAINER §5. The old blog
+**can**: its WordPress REST API is open (`/wp-json/wp/v2/posts?slug=…`), so no manual
+page download is needed.
+
+## 2. Workflow for one post
+
+1. `~/miniforge3/envs/whisky/bin/python agents/old_blog.py fetch _posts/<placeholder>.md`
+   → writes `agents/port_cache/<old-slug>.port.md` (plus the raw API JSON). Read the sheet;
+   open the raw JSON only if the sheet looks wrong. `--refresh` re-downloads.
+2. For each REVIEW BLOCK in the sheet:
+   - If the WB id is already in `bottles.yml` (the sheet says so), reuse that bottle.
+   - Else add a bottle (§4) next to its distillery siblings in `bottles.yml`. If the owner
+     saved the WB page (see §4), the sheet includes its data.
+   - Add the review (§5) to `reviews.yml` next to reviews from the same era/distillery.
+3. Rewrite the placeholder post in place (same filename, so URL and date stay put) (§6).
+4. Run `agents/check_refs.py`, `_pages/make_index.py`, and `agents/make_bookmarklet.py`
+   (the bookmarklet's "already exists" warnings use the bottle keys and WB ids). If you added a
+   producer, also run `distilleries.py` (repo root; works from any cwd) to create its page.
+5. Report to the owner **in the chat** (not in a file):
+   - the header image to upload (old filename → new filename, §6);
+   - every typo you corrected (old → new), so the owner can review them;
+   - suspected inconsistencies: old post vs WB page, contradictory numbers, headings vs
+     text, odd sentences;
+   - remaining `# check!` items.
+   Add a line to the port log (§8).
+
+`old_blog.py status` writes `agents/port_cache/status.md`: every old post and whether its
+new counterpart is ported, still a placeholder, or missing. Use it to pick work.
+
+## 3. The old blog's formats
+
+The old blog's layout and scoring changed over time. Record each format here as you
+meet it.
+
+### 3.1 "Experience ⚡ / Thoughts 💡" format (seen 2023-09)
+
+Per bottle, a WP group block:
+- `h2` heading `Jura 30yo (1991) *Bottler*` (centered, blue background).
+- Left column: bottle photo. Right column: spec lines `**Type:**`, `**Alcohol:**`,
+  `**Cask info:**`, `**Bottling info:**`, `**Price and availability:**`, `🔗 WhiskyBase` link,
+  then an italic sample line.
+- `### Experience ⚡`: optional italic one-liner (→ `intro`), then one paragraph that
+  runs nose → palate (→ split into `nosing` / `sipping` at the first palate sentence).
+- `### Thoughts 💡`: comments, ending with bold grade labels (`**Great Quality** ⭐`,
+  `**Personal Favourite** ❤️`).
+- A dotted separator (`hr.is-style-dots`) closes the block; prose after it is the post's outro.
+
+## 4. Bottles (`_data/bottles.yml`)
+
+- Key: `<distillery>-<age>-<bottler abbrev>` (MAINTAINER §3.1); for official bottlings,
+  a name instead of the abbreviation (`jura-8-pure-malt`). Check the key is free.
+- **Source order: 1. the old post, 2. the saved WB page, 3. `#` placeholder.** Fill what the post
+  states (ABV, cask, vintage, single cask, NC/UCF, bottling year). Fill gaps from the WB page
+  if there is one. Where post and WB disagree, keep the post's value and add
+  `# check! WB: <value>`, then list it in the report. Derived guesses (`vintage + age` →
+  bottling year) get `# check!` or a comment, not a silent value.
+- **Saved WB pages**: the owner sometimes puts Whiskybase pages (any filename; the id is
+  read from the page's canonical link) into `agents/port_cache/`. `old_blog.py fetch` then
+  parses them with `pull_info/pull_info.py` (also usable standalone:
+  `pull_info.py FILE... -o OUT`) and shows the raw WB fields plus a proposal with producer and
+  bottler mapped to ids. Rerun `fetch` after the owner adds pages. Caveats:
+  - WB "Distillery" can be the parent distillery (Inchmurrin → "Loch Lomond"). Use our
+    producer/line id (`inchmurrin`), not the mapped one.
+  - pull_info turns WB's "Added on" into `released` (marked `# check!`). That's the date the
+    entry was added to WB, not a release date. Use it only if nothing better exists.
+  - With a WB page you also get the real WB image URL. Use it instead of the old-blog stopgap.
+- **Image**: the owner wants the WB hotlink (`static.whiskybase.com/...-big.jpg`), but
+  its filename can't be derived from the WB id, and we can't fetch WB. Until the owner has run
+  the bookmarklet, use the old-blog image as a stopgap:
+  ```yaml
+  image: # TODO: old-blog copy; replace with WB image (bookmarklet)
+    url: https://duckdrams.com/wp-content/uploads/YYYY/MM/<file>
+    source: old-blog
+  ```
+  (The sheet gives the original upload URL with the `i0.wp.com` proxy stripped; keep the
+  original filename. The owner has OK'd this stopgap.) Don't leave
+  `image:` with an empty `url`: `review.html` then renders a broken `<img>`.
+- Old posts sometimes link a "comparable batch" on WB. Use that id, with a comment.
+
+## 5. Reviews (`_data/reviews.yml`)
+
+- Key = bottle key (add `-YYYY` if that bottle already has a review).
+- `date:` = old post date. `post:` = new post slug (filename minus date), **not** the old
+  WP slug (they differ for ~15 posts; the sheet shows the new filename).
+- `market_context.availability` = the "Price and availability" line as written;
+  `estimated_price` = the number in it (first/most relevant price, EUR if €).
+- `sample_context.desc` = the italic sample line, without the italics. `blind: no` unless blind.
+- `intro` / `nosing` / `sipping` / `comments`: **copy the owner's prose verbatim** (keep curly
+  quotes). Only split, never reword. Strip the grade labels out of `comments`.
+- **Typos**: correct obvious ones (misspellings, "to"/"too", doubled words), in the post body too,
+  and list every correction in the chat report. Leave style, British spelling and odd but
+  deliberate words alone. A broken sentence isn't a typo: keep it and flag it.
+- Text in these fields is output **as raw HTML**: Markdown isn't rendered and Liquid isn't
+  evaluated. **Ignore links inside review text** (owner's decision): keep the link text as plain
+  text, drop the URL. Use `<em>` for italics.
+- Use `>` folded scalars as the existing entries do.
+- **Grade**: keep the legacy system and its label verbatim (MAINTAINER §3.5). The owner hides
+  old-system scores on purpose and displays only the heart. The data is kept in the YAML anyway;
+  don't flag the missing display. Mapping by date **(?)**, refine as you learn more:
+
+  | old post date | system | example |
+  |---|---|---|
+  | 2023-03 – 2023-04 | `original-2023` (score label, `heart`, `wb_score`, `punchline`) | linkwood-24-glmo-2023 |
+  | 2023-07 – 2023-09 | `categorical-2023` | jura-12, cambus-*, jura-30-wf |
+  | 2023-10-12 → | `categorical-2023-10` (after "Revising scoring again") | bushmills-9 |
+  | 2024-03 **(?)** | `march-2024` | |
+  | 2024-08-11 → | `stoplight-2024` (after "New stop-light scoring system") | |
+  | 2025 | `onlyheart-2025`, `multidim-2025` | |
+
+  The scoring-explanation posts (2023-05-23, 2023-09-14, 2023-10-12, 2024-08-11) are the
+  sources of truth for these. `❤️ Personal Favourite` → add `heart: yes`. If the old review has
+  no grade label at all (the owner sometimes withheld one on purpose), keep the system and leave
+  `score:` empty with a comment saying why.
+- **New producers**: when the producer isn't in `producers.yml` (the sheet's NOTE says so), add
+  a full `kind: distillery` entry in the right region section, with `category`/`class`/`region`
+  strings copied from a sibling (they must match `categories.yml`). Add `owner`/`founded` only if
+  you're confident, and list them in the report so the owner can check.
+
+## 6. The post file
+
+- Keep the placeholder's filename and `date:`.
+- **Tags**: exactly `tags: ["Old blog"]`. Drop the old WP tags entirely, no comment; the owner
+  will tag posts by hand later.
+- **Categories**: one, sometimes more, of: `Review`, `Blind review`, `Fairs & Festivals`,
+  `Perspective`, `Travel`, `Experiment`, chosen by content (e.g. a festival post with reviews
+  → `[Review, "Fairs & Festivals"]`; quote values containing `&`). Mention your choice in the
+  report when it isn't obvious. Post URLs are `/:year/:month/:day/:title/` (`permalink:` in
+  `_config.yml`, set 2026-12-23), so categories don't affect URLs.
+- **Header image**: the old featured image, **under its original filename** (from the sheet):
+  `https://files.emilmallmin.com/<original filename>`. The owner needs the original name to find
+  the file locally; they then rename it, upload it to R2, and fix the front matter themselves.
+  Don't rename it yourself. Name the file in the report. Until it's uploaded the header is
+  broken, so don't push before then.
+- Body: prose paragraphs in Markdown, one `{% include review.html id="…" %}` per review block,
+  in the old order. Drop the old per-bottle layout (heading, photo, specs); `review.html`
+  renders it from the data.
+- Links to old posts: use the mapping in the sheet, `{{ site.baseurl }}{% post_url <stem> %}`.
+  **Only for targets that exist in `_posts/`**: a `post_url` to a missing file breaks the whole
+  GitHub build. A target that is still a placeholder is fine (it links on to the old blog).
+  Links with no new target keep the duckdrams.com URL.
+- **Images in the body** (outside review blocks; bottle photos in review blocks are dropped,
+  since `review.html` shows the bottle image). Same R2 rule as the header: original filename at
+  `https://files.emilmallmin.com/<original filename>`, listed in the report for the owner to
+  rename and upload. The sheet marks WP galleries (`<!-- GALLERY start/end -->`) and gives each
+  image's original size.
+  - **2+ images, or a WP gallery → theme gallery**, the pattern already used in published posts
+    (Limburg 2025, Copenhagen). A list in the front matter, one per gallery, with a descriptive id:
+    ```yaml
+    fly_gallery:
+      - url: https://files.emilmallmin.com/img_4578.jpeg
+        image_path: https://files.emilmallmin.com/img_4578.jpeg
+        alt:
+        title:
+    ```
+    and in the body, where the images were: `{% include gallery id="fly_gallery" %}` (add
+    `caption="…"` if the old post had a caption). 2 images → side by side; 3+ → thirds. Click opens
+    a lightbox (`url` = full image, `image_path` = thumbnail).
+  - **Single image → theme figure**: `{% include figure image_path="https://files.emilmallmin.com/<file>" alt="" caption="…" %}`
+    **(?)** not yet used on this site. The alternative is a plain Markdown image `![alt](url)`,
+    which works too but can't take a caption.
+  - Leave `alt`/`title` empty unless the old post had them. Don't describe photos you can't see.
+  - Old phone photos are often 3024×4032. Galleries load the full file as the thumbnail, so suggest
+    downscaling (~1600 px) before upload.
+- No Liquid examples or `{%` in notes; `agents/` is excluded from the build, but stay careful.
+
+## 7. Running many posts (subagents)
+
+- `bottles.yml` and `reviews.yml` are shared, hand-edited files. Parallel agents editing them
+  will conflict. Suggested split **(?)**, not yet tried:
+  subagents only *propose*: they write `agents/port_cache/<slug>.bottles.yml`,
+  `<slug>.reviews.yml`, `<slug>.post.md`, `<slug>.notes.md`; one session then merges them
+  into `_data/` and `_posts/` serially, then runs check_refs/make_index/make_bookmarklet once.
+- Port oldest posts first: later posts link back to earlier ones, and grading eras run in order.
+- The owner's bookmarklet pass on WB can be batched: collect all `source: old-blog` bottles
+  (`grep -n "source: old-blog" _data/bottles.yml`) and do them in one sitting.
+
+## 8. Port log
+
+| date | post | notes |
+|---|---|---|
+| 2026-12-23 | 2023-09-30-jura-again | Trial port. 4 bottles (jura-30-wf, jura-28-lt, jura-8-pure-malt, jura-24-mmd), 4 reviews, categorical-2023. Images from the old blog as a stopgap. Header uploaded by owner as `jura-again.jpeg`. Owner feedback afterwards → rules on typos, tags/categories, WB pages, links in review text (all above). Tags switched to `["Old blog"]`. |
+| 2026-12-23 | 2023-10-08-waiter-theres-a-fly-in-my-balmenach | 4 bottles (balmenach-13-hl, -10-lt, -10-glmo, -18-dl), all from saved WB pages (WB images). New producer `balmenach`. First body gallery (2 fly photos, WP gallery → theme gallery). LT review deliberately ungraded. Old heading said Hunter Laing for the DL 18yo. |
+
+## 9. Known quirks
+
+- `status`: three 2023-03-23 posts don't match (old slugs `goodbye-to-a-well-aged-friend-linkwood-24yo`,
+  `ben-nevis-bottle-kill`, `trio-of-old-grain-…`). They are already ported under shorter
+  slugs; three posts on one date defeat the date fallback.
+- Old internal links use the old slug; `old_blog.py` maps them through the old URL stored
+  in each placeholder (exact), else through the new filename slug, else a unique date (flagged).
+- WP inserts `&nbsp;` and trailing spaces; the script normalises them.
+- WB pages saved from Windows come with `<file>:Zone.Identifier` companions (download marks).
+  They're harmless and ignored by the scripts (git-ignored with the rest of `port_cache/`).
+- WP image filenames can be wrong (the LT Balmenach photo was named `balmenach_10_hl.jpg`). Trust
+  the post text and WB, not image filenames.
+- Bottler quotes (e.g. "the bottler's tasting notes: …") are someone else's text: keep their
+  typos, and put them in `comments` after a `<br><br>`, with the quote in `<em>`.

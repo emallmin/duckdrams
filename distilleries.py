@@ -5,9 +5,10 @@ Creates a <producers>.md file that displays all reviews
 import yaml
 from pathlib import Path
 
-# Paths
-DATA_FILE = Path("_data/producers.yml")
-OUTPUT_DIR = Path("_pages/distilleries")
+# Paths (relative to the repo root, so the script runs from any cwd)
+ROOT = Path(__file__).resolve().parent
+DATA_FILE = ROOT / "_data/producers.yml"
+OUTPUT_DIR = ROOT / "_pages/distilleries"
 
 # Ensure output directory exists
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
