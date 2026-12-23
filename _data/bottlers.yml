@@ -1,17 +1,20 @@
 chorlton:
   name: "Chorlton"
+  wb_code: ChWh
   kind: bottler
   status: "active"
   country: "UK"
 
 liquid-treasures:
   name: "Liquid Treasures"
+  wb_code: LT
   kind: bottler
   status: "active"
   country: "Netherlands"
 
 gleann-mor:
   name: "Gleann Mór"
+  wb_code: GlMo
   kind: bottler
   status: "Active"
   country: "UK"
@@ -31,6 +34,7 @@ flickenschild:
 
 signatory:
   name: "Signatory Vintage"
+  wb_code: SV
   kind: bottler
   status: "Active"
   country: "UK"
@@ -49,12 +53,14 @@ gordon-macphail:
 
 murray-mcdavid:
   name: "Murray McDavid"
+  wb_code: MM
   kind: bottler
   status: "Active"
   country: "UK"
 
 douglas-laing:
   name: "Douglas Laing"
+  wb_code: DL
   kind: bottler
   status: Active
   country: UK
@@ -66,12 +72,14 @@ hunter-laing:
   country: UK
 
 irish-whiskies:
-  name: "Irish Whiskies"
+  name: "Irish Whiskeys"
+  wb_code: IW
   kind: bottler
   country: Germany
 
 alambic-classique:
   name: "Alambic Classique"
+  wb_code: AC
   kind: bottler
   country: Germany
 
@@ -87,16 +95,19 @@ whisky-jury:
 
 james-eadie:
   name: "James Eadie"
+  wb_code: JE
   kind: bottler
   country: UK
 
 tbwc:
   name: That Boutique-y Whisky Company
+  wb_code: TBWC
   kind: bottler
   country: UK
 
 master-of-malt:
   name: Master of Malt
+  wb_code: MoM
   kind: bottler
   country: UK
 
@@ -159,16 +170,19 @@ duncan-taylor:
 
 thompson-bros:
   name: Thompson Bros.
+  wb_code: PST
   kind: bottler
   country: UK
 
 ian-macleod:
   name: Ian Macleod
+  wb_code: IM
   kind: bottler
   country: UK
 
 lombard:
   name: Lombard
+  wb_code: Lb
   kind: bottler
   country: UK
 

@@ -409,6 +409,122 @@ jura-superstition:
       url: https://static.whiskybase.com/storage/whiskies/1/0/3147/165622-big.jpg
       source: whiskybase
 
+jura-30-wf:
+  production:
+    vintage: 1991
+    producer: jura
+  maturation:
+    age: 30
+    cask: Bourbon Barrel
+  bottling:
+    bottler: whisky-fair
+    batching: single_cask
+    abv: 43.6
+    outturn: 160
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: 2021
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 208553
+    image: 
+      url: https://static.whiskybase.com/storage/whiskies/2/0/8553/368640-big.jpg
+      source: whiskybase
+
+jura-28-lt:
+  production:
+    vintage: 1992
+    producer: jura
+  maturation:
+    age: 28
+    cask: Barrel
+  bottling:
+    bottler: liquid-treasures
+    batching: single_cask # check!
+    abv: 49.7
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2020
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 167327
+    image:
+      url: "https://static.whiskybase.com/storage/whiskies/1/6/7327/287316-big.jpg"
+      source: whiskybase
+
+jura-8-pure-malt:
+  production:
+    vintage: #
+    producer: jura
+  maturation:
+    age: 8
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 1980s # "allegedly bottled around 1980"
+    size: 757
+  marketing:
+    series: #
+    name: Pure Malt
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 6781 # comparable batch, not necessarily this exact bottling
+    image:
+      url: "https://static.whiskybase.com/storage/whiskies/6/7/81/60624-big.jpg"
+      source: whiskybase
+
+jura-24-mmd:
+  production:
+    vintage: 1997
+    producer: jura
+  maturation:
+    age: 24
+    cask: Bourbon Hogshead, 1st fill Port & PX Sherry finish
+  bottling:
+    bottler: murray-mcdavid
+    batching: small_batch # vatting of two casks
+    abv: 49.7 # check! old post gives 49.7 for both this and jura-28-lt
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700 # check!
+  marketing:
+    series: Mission Gold - Limited Release
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 219669
+    image:
+      url: "https://static.whiskybase.com/storage/whiskies/2/1/9669/389084-big.jpg"
+      source: whiskybase
+
 lady-of-arms-5:
   production:
     vintage: 2017

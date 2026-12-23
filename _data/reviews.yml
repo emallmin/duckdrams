@@ -475,6 +475,105 @@ jura-22-dl:
       system: "categorical-2023"
       score: "Great Quality ⭐"
 
+jura-30-wf:
+  bottle: jura-30-wf
+  date: 2023-09-30
+  post: jura-again
+  market_context:
+    availability: "€300 (Germany, 2023)"
+    estimated_price:
+      amount: 300
+      currency: EUR
+  sample_context:
+    desc: Review sample bought at Whisky Fair Bad Homburg (€15 for 2cl)
+    blind: no
+  review:
+    intro:
+    nosing: >
+      On the nose, tropical fruits race to the fore: papaya, underripe mangoes, apricots. Secondary impressions include sweet white wine, fresh pine wood, light oak spice, perhaps even a little wood glue.
+    sipping: >
+      The palate is spicier and less sweet than I had anticipated, the texture quite light. Not sour, nor do tannins assert themselves. Flavourwise I find milk chocolate, banana, vanilla, oak spice.
+    comments: >
+      A light and well-integrated spirit, dominated by tropical fruits and fine wood notes.
+      I do like this, especially the nose, but with such a light palate I’d need some more distinct flavours to be entirely satisfied.
+
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+jura-28-lt:
+  bottle: jura-28-lt
+  date: 2023-09-30
+  post: jura-again
+  market_context:
+    availability: "Not available, estimated ~€300 at release"
+    estimated_price:
+      amount: 300
+      currency: EUR
+  sample_context:
+    desc: Review sample bought at Whisky Fair Bad Homburg (€13.50 for 3cl)
+    blind: no
+  review:
+    intro:      
+    nosing: >
+      The nose is intense and complex: vinuous, woodsy, minerally, fruity. There is a cognac-like fragrancy, apple juice, pine resin, sour oak, walnuts, caramelized butter. Wonderfully characterful, almost confusing but not discordant.
+    sipping: >
+      On the palate, all the fundamental tastes are there in exquisite balance. The savoury-salty-sweet drives the experience, with sour and bitter only providing highlights. Generously flavoured with buttered popcorn, mild tobacco, toasted walnuts, heather, and a medium-light herbal peat that blooms over a few seconds with every sip, subsiding into a finish that hits a sweet grapefruit note.
+    comments: >
+      Wonderfully complex and characterful, dense and savoury with herbal peat. After my first Jura tasting I went on a mission to find the perfect Jura. This could be it. It has the pine, walnuts, and herbal peat characteristic of Jura. Outstanding!
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+      heart: yes
+
+jura-8-pure-malt:
+  bottle: jura-8-pure-malt
+  date: 2023-09-30
+  post: jura-again
+  market_context:
+    availability: "Maybe around €200 at auction, probably €30 (today’s equivalent) in its time"
+    estimated_price:
+      amount: 200
+      currency: EUR
+  sample_context:
+    desc: Sample from Wisky Fair Bad Homburg (3cl for €7.50)
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The nose is elegant, citrussy, and slightly minerally. There’s orange oil, canned peach, pumpernickel, a floral impression with subtle lavender and coriander seed, apple cider vinegar (but without the sharpness), a slightly buttery coconut note, and fresh mint.
+    sipping: >
+      Sweet and oily on the palate, the flavours consistent with the nose, mostly accentuating the fruits. The finish is mostly on the side on the tongue with a malty impression. Overall, very soft and harmonious, but the sweetness becomes a bit sugary in the long run. No trace of peat or smoke whatsoever.
+    comments: >
+      How would this have tasted in 1980? It’s been in that bottle for over 40 years. I don’t know how it’s been stored, when it was finally opened, how long it’s been oxidizing. What I can say is that it tastes great still. It does have some perfumey and slightly dull quality that I’ve come to associate with yesteryear bottles, but does not venture into the sharp vinegar territory. It doesn’t tick the boxes on what I’ve come to know as Jura characteristics, being to sweet and neither piney nor herbally peaty.
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+jura-24-mmd:
+  bottle: jura-24-mmd
+  date: 2023-09-30
+  post: jura-again
+  market_context:
+    availability: "€280 (Germany 2023), probably somewhat lower at release"
+    estimated_price:
+      amount: 280
+      currency: EUR
+  sample_context:
+    desc: I bought the remainder of a bottle, ~10cl, for €15 at Whisky Fair Bad Homburg
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Buttery-fruity, with stewed pears, orange peel, and coconut. Some dusty oak, dried grass and tobacco leaf as well.
+    sipping: >
+      On the palate quite sweet and savoury, with a blooming herbal peat.
+    comments: >
+      Overall, there are many similarities with the 28yo from LT, but this one’s a bit too sweet and not as complex. By comparison it falls short but is nonetheless a good rendition of Jura. Were the cask finishes really necessary?
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
 bushmills-9:
   bottle: bushmills-9
   date: 2024-06-16
