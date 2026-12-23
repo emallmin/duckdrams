@@ -5,9 +5,9 @@ date: 2023-10-11
 categories: Review
 tags: ["Old blog"]
 header:
-  overlay_image: https://files.emilmallmin.com/img_4587.jpeg
+  overlay_image: https://files.emilmallmin.com/three-indris.jpeg
   overlay_filter: 0.5
-  teaser: https://files.emilmallmin.com/img_4587.jpeg
+  teaser: https://files.emilmallmin.com/three-indris.jpeg
 ---
 *[India, incredible India.](https://www.youtube.com/watch?v=8Sn_jFlcSYw&ab_channel=VineethCM)* This melodically sung slogan for Indian tourism got etched into my brain over a decade ago. Will it be *Indi, incredible Indri* next?
 
