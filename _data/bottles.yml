@@ -525,6 +525,122 @@ jura-24-mmd:
       url: "https://static.whiskybase.com/storage/whiskies/2/1/9669/389084-big.jpg"
       source: whiskybase
 
+balmenach-13-hl:
+  production:
+    vintage: 2004
+    producer: balmenach
+  maturation:
+    age: 13
+    cask: Refill Barrel
+  bottling:
+    bottler: hunter-laing
+    batching: single_cask
+    abv: 50
+    outturn: 264
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2018
+    size: 700
+  marketing:
+    series: The Old Malt Cask
+    name: #
+    released: 2018
+    rrp:
+      amount: 60 # "estimated" in the old post
+      currency: GBP
+  meta:
+    whiskybase_id: 120448
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/2/0448/214809-big.jpg
+      source: whiskybase
+
+balmenach-10-lt:
+  production:
+    vintage: 2012
+    producer: balmenach
+  maturation:
+    age: 10
+    cask: Refill Sherry Hogshead
+  bottling:
+    bottler: liquid-treasures
+    batching: single_cask
+    abv: 50.8
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: Autumn Edition 2022 # bottled for Espirits Whisky
+    name: #
+    released: 2022
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 222663
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/2663/395249-big.jpg
+      source: whiskybase
+
+balmenach-10-glmo:
+  production:
+    vintage: 2011
+    producer: balmenach
+  maturation:
+    age: 10
+    cask: Bourbon Cask
+  bottling:
+    bottler: gleann-mor
+    batching: single_cask
+    abv: 51.2
+    outturn: 172
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: Rare Find # for Royal Mile Whiskies, celebrating 20 years of Sandy Alexander's service
+    name: #
+    released: 2021
+    rrp:
+      amount: 56.95
+      currency: GBP
+  meta:
+    whiskybase_id: 186678
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/8/6678/325137-big.jpg
+      source: whiskybase
+
+balmenach-18-dl:
+  production:
+    vintage: 2003
+    producer: balmenach
+  maturation:
+    age: 18
+    cask: Sherry Butt
+  bottling:
+    bottler: douglas-laing # check! old post heading says Hunter Laing; specs ("Old Particular") and WB say Douglas Laing
+    batching: single_cask
+    abv: 48.4
+    outturn: 666
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: Old Particular
+    name: #
+    released: 2022
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 217240
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/7240/412014-big.jpg
+      source: whiskybase
+
 lady-of-arms-5:
   production:
     vintage: 2017

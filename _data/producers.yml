@@ -53,6 +53,18 @@ benrinnes:
   class: "Single Malt"
   owner: "Diageo"
 
+balmenach:
+  name: "Balmenach"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+  owner: "Inver House Distillers"
+  founded: 1824
+
 royal-brackla:
   name: "Royal Brackla"
   kind: distillery

@@ -3,8 +3,7 @@ layout: single
 title: "Jura, again"
 date: 2023-09-30
 categories: Review
-tags: [legacy]
-# old blog tags: 20-24yo, 25-29yo, 30-39yo, 70s, island, jura, single malt
+tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/jura-again.jpeg
   overlay_filter: 0.5

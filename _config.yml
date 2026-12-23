@@ -4,6 +4,7 @@ remote_theme: mmistakes/minimal-mistakes
 
 url: "http://emilmallmin.com"
 baseurl: "/duckdrams"
+permalink: /:year/:month/:day/:title/   # same pattern as the old blog; independent of categories
 
 
 # Optional: Markdown and posts

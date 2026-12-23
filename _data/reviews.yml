@@ -516,7 +516,7 @@ jura-28-lt:
   review:
     intro:      
     nosing: >
-      The nose is intense and complex: vinuous, woodsy, minerally, fruity. There is a cognac-like fragrancy, apple juice, pine resin, sour oak, walnuts, caramelized butter. Wonderfully characterful, almost confusing but not discordant.
+      The nose is intense and complex: vinous, woodsy, minerally, fruity. There is a cognac-like fragrancy, apple juice, pine resin, sour oak, walnuts, caramelized butter. Wonderfully characterful, almost confusing but not discordant.
     sipping: >
       On the palate, all the fundamental tastes are there in exquisite balance. The savoury-salty-sweet drives the experience, with sour and bitter only providing highlights. Generously flavoured with buttered popcorn, mild tobacco, toasted walnuts, heather, and a medium-light herbal peat that blooms over a few seconds with every sip, subsiding into a finish that hits a sweet grapefruit note.
     comments: >
@@ -536,7 +536,7 @@ jura-8-pure-malt:
       amount: 200
       currency: EUR
   sample_context:
-    desc: Sample from Wisky Fair Bad Homburg (3cl for €7.50)
+    desc: Sample from Whisky Fair Bad Homburg (3cl for €7.50)
     blind: no
   review:
     intro:
@@ -545,7 +545,7 @@ jura-8-pure-malt:
     sipping: >
       Sweet and oily on the palate, the flavours consistent with the nose, mostly accentuating the fruits. The finish is mostly on the side on the tongue with a malty impression. Overall, very soft and harmonious, but the sweetness becomes a bit sugary in the long run. No trace of peat or smoke whatsoever.
     comments: >
-      How would this have tasted in 1980? It’s been in that bottle for over 40 years. I don’t know how it’s been stored, when it was finally opened, how long it’s been oxidizing. What I can say is that it tastes great still. It does have some perfumey and slightly dull quality that I’ve come to associate with yesteryear bottles, but does not venture into the sharp vinegar territory. It doesn’t tick the boxes on what I’ve come to know as Jura characteristics, being to sweet and neither piney nor herbally peaty.
+      How would this have tasted in 1980? It’s been in that bottle for over 40 years. I don’t know how it’s been stored, when it was finally opened, how long it’s been oxidizing. What I can say is that it tastes great still. It does have some perfumey and slightly dull quality that I’ve come to associate with yesteryear bottles, but does not venture into the sharp vinegar territory. It doesn’t tick the boxes on what I’ve come to know as Jura characteristics, being too sweet and neither piney nor herbally peaty.
     grade:
       system: "categorical-2023"
       score: "Great Quality ⭐"
@@ -570,6 +570,103 @@ jura-24-mmd:
       On the palate quite sweet and savoury, with a blooming herbal peat.
     comments: >
       Overall, there are many similarities with the 28yo from LT, but this one’s a bit too sweet and not as complex. By comparison it falls short but is nonetheless a good rendition of Jura. Were the cask finishes really necessary?
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+balmenach-13-hl:
+  bottle: balmenach-13-hl
+  date: 2023-10-08
+  post: waiter-theres-a-fly-in-my-balmenach
+  market_context:
+    availability: "No longer available. Estimated £60 RRP."
+    estimated_price:
+      amount: 60
+      currency: GBP
+  sample_context:
+    desc: Sample from Ardnahoe distillery bar (25ml, £3.50)
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The nose is moderately fruity, with pears, citrus (clementine), and coconut. Also fresh cream, a waft of cinnamon bark. There is a (white) winey, perfumy kind of character permeating the nosing experience.
+    sipping: >
+      Powerful on the palate, with heavy and meaty mouthfeel, yet quite clean flavours: orchard fruits, cake icing, just a bit of smoked ham. The tiniest hint of mini-bottle defect, but not compromising. Some raw sugar and citrus in the finish, like an Ipanema.
+    comments: >
+      Very spirit driven malt, with some character and potency thanks to the heavy style. Definitely enjoyable, and quite well balanced with what it offers. But on the whole lacks the level of complexity and breadth that would make it truly memorable.
+      <br><br>For reference, here are the bottler’s tasting notes: <em>“Nose: full bodied with peaches, ginger bread, and almonds. Palate: ripe peaches topped and nutty flavours topped with white pepper. Finish: long with sweet & spicey notes leading to a dry mouth feel.”</em>
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+balmenach-10-lt:
+  bottle: balmenach-10-lt
+  date: 2023-10-08
+  post: waiter-theres-a-fly-in-my-balmenach
+  market_context:
+    availability: "€75 (Germany, 2023)"
+    estimated_price:
+      amount: 75
+      currency: EUR
+  sample_context:
+    desc: Sample from bottler at Bad Homburg Whisky Fair 2023 (3cl, €4.50)
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Heavily sherried nose, but rather unusual: there’s coffee, butter, dried cranberries, blueberries and… sweaty shoe sole. Not just “sort of” but very precisely so. Along these lines there is (not too intensely) rubber and burnt hair. Hints that we are in sulphur territory; but it is not conjuring up the rotten note that completely kills the experience for me.
+    sipping: >
+      The palate rather confirms the nose. Moderately sweet, a little salty, definitely savoury, meaty and mouth filling. Tobacco notes, biltong, Greek syrup-drenched pastry. The finish leaves me with the feeling of having had some Belgian Quadrupel and then smoked a cigar; fortunately not of having licked that shoe sole.
+    comments: >
+      I’m here confronted with a scoring dilemma. Are the sulphur notes simply off-notes or the source of interest and character? This will be completely and utterly a matter of taste; the intensity of these aromas is not overpowering, nor are they unignorable. The relative complexity and balance of tastes are the signs of a quality malt. For me personally, though, the shoe sole association, whilst interesting, has a bit too much negative connotation.
+    grade:
+      system: "categorical-2023"
+      score: # no grade given in the old post (the "scoring dilemma")
+
+balmenach-10-glmo:
+  bottle: balmenach-10-glmo
+  date: 2023-10-08
+  post: waiter-theres-a-fly-in-my-balmenach
+  market_context:
+    availability: "Unavailable. Sold by RMW for £56.95"
+    estimated_price:
+      amount: 56.95
+      currency: GBP
+  sample_context:
+    desc: Bottle bought from RMW in 2021.
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Vanilla, sponge cake, icing sugar. Citrus and a little bit of pecorino cheese. Much more subtly, and after a dollop of water, geranium bushes, birch sap.
+    sipping: >
+      Feisty! I’d have guessed at 60%, but no. A new-makey, robust and honied flavour. Nothing betrays the marinated fruit fly…
+    comments: >
+      Nice, but a bit too feisty for my liking. Again, the heaviness of the spirit is there with all its potential, but it needs either more time or a different kind of cask to soar.
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+balmenach-18-dl:
+  bottle: balmenach-18-dl
+  date: 2023-10-08
+  post: waiter-theres-a-fly-in-my-balmenach
+  market_context:
+    availability: "Limited availability, ~€165 (EU, 2023)"
+    estimated_price:
+      amount: 165
+      currency: EUR
+  sample_context:
+    desc: Bottle bought from whisky.de (€138.50, June 2023)
+    blind: no
+  review:
+    intro:
+    nosing: >
+      A lovely orange note on the nose, highlighted by jasmine tea and the sweetness of sponge cake. Some oak wood, but the overall feeling is fresh and lively.
+    sipping: >
+      On the palate, rather sweet and unctuous; the spirit is also quite meaty without being too phenolic. Water tames the alcohol well. Flavours of fruit “punsch”, oloroso sherry, and orange peel. A slight bitterness in the finish, along with sweet plums and dried mulberries.
+    comments: >
+      A very competent if not so complex sherried malt. I like the orange note very much, and the heaviness of the spirit carries the sherry well. However, when I spent my hard earned cash on a full bottle I was hoping for something more extraordinary, and in particular a certain degree of oiliness, that’s different from either the “meatiness” of spirit or the viscosity of high sugar content.
     grade:
       system: "categorical-2023"
       score: "Great Quality ⭐"
