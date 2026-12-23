@@ -24,7 +24,7 @@ I had never heard about Balmenach until 2021 when an independently bottled versi
 
 {% include gallery id="fly_gallery" %}
 
-A fruit fly has surrendered its spirit to this spirit. Some kind of precipitate has also accumulated at the bottle. I really don’t know if this is related to the fruit fly or not. I’ve seen worse gunk in some unfiltered bottles, but it is suspiciously dark. Well, whatever it is I’m sure the alcohol has sterilized it well.
+A fruit fly has surrendered its spirit to this spirit. Some kind of precipitate has also accumulated at the bottom. I really don’t know if this is related to the fruit fly or not. I’ve seen worse gunk in some unfiltered bottles, but it is suspiciously dark. Well, whatever it is I’m sure the alcohol has sterilized it well.
 
 I sampled some more Balmenach at Whisky Fringe 2022, and came to the conclusion that here can be found a really oily and meaty whisky under the right circumstances. A less hyped alternative to Mortlach? So, I’ve been gathering some samples. And indeed, another bottle of an 18yo from a sherry butt that I had high hopes for. Here are my thoughts.
 
