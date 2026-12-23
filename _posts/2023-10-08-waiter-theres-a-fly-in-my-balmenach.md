@@ -5,16 +5,16 @@ date: 2023-10-08
 categories: Review
 tags: ["Old blog"]
 header:
-  overlay_image: https://files.emilmallmin.com/img_4582.jpeg
+  overlay_image: https://files.emilmallmin.com/balmenach-fly.jpeg
   overlay_filter: 0.5
-  teaser: https://files.emilmallmin.com/img_4582.jpeg
+  teaser: https://files.emilmallmin.com/balmenach-fly.jpeg
 fly_gallery:
-  - url: https://files.emilmallmin.com/img_4578.jpeg
-    image_path: https://files.emilmallmin.com/img_4578.jpeg
+  - url: https://files.emilmallmin.com/balmenach-gunk-1.jpeg
+    image_path: https://files.emilmallmin.com/balmenach-gunk-1.jpeg
     alt:
     title:
-  - url: https://files.emilmallmin.com/img_4579.jpeg
-    image_path: https://files.emilmallmin.com/img_4579.jpeg
+  - url: https://files.emilmallmin.com/balmenach-gunk-2.jpeg
+    image_path: https://files.emilmallmin.com/balmenach-gunk-2.jpeg
     alt:
     title:
 ---
