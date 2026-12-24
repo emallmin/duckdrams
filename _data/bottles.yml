@@ -1617,7 +1617,7 @@ ben-nevis-9-eld-xmas:
     bottling_date: 2021
     size: 30
   marketing:
-    series: Single Malt of Scotland
+    series: The Single Malts of Scotland
     name: 
     released:
     rrp:
@@ -3029,6 +3029,531 @@ glen-elgin-24-am:
       source: whiskybase
 
 
+#--- Summer Nevises
+
+ben-nevis-8-eld:
+  production:
+    vintage: 2013
+    producer: ben-nevis
+  maturation:
+    age: 8
+    cask: # post: "Vatting of three casks", no cask type ("there’s no info on casks"); WB: none
+  bottling:
+    bottler: elixir
+    batching: small_batch # vatting of three casks
+    abv: 48
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: The Single Malts of Scotland - Reserve Casks
+    name: # WB: bottled for Kirsch Import (Germany)
+    released: #
+    rrp:
+      amount: 50 # "€50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 224165
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/4165/399134-big.jpg
+      source: whiskybase
+
+ben-nevis-15-doug:
+  production:
+    vintage: 1996 # WB: 06.1996
+    producer: ben-nevis
+  maturation:
+    age: 15
+    cask: # WB: cask 96/750, no type
+  bottling:
+    bottler:
+    batching: single_cask # cask 96/750
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2011 # WB: 11.2011
+    size: 700
+  marketing:
+    series: Single Cask
+    name: Bottled for Doug Humphries
+    released: #
+    rrp:
+      amount: #
+      currency: GBP
+  meta:
+    whiskybase_id: 119628
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/1/9628/201907-big.jpg
+      source: whiskybase
+
+ben-nevis-5-sv:
+  production:
+    vintage: 2019
+    producer: ben-nevis-peated # WB label: "Heavily Peated - White Label"
+  maturation:
+    age: 5
+    cask: Refill Oloroso Sherry Butts
+  bottling:
+    bottler: signatory
+    batching: small_batch # several butts
+    abv: 57.1
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 22.05.2024
+    size: 700
+  marketing:
+    series: "100 Proof - Edition #17"
+    name: #
+    released: #
+    rrp:
+      amount: 44 # "€44" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 257776
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/7776/462571-big.jpg
+      source: whiskybase
+
+#--- Ardnamurchan: Masters of the Multisensory Illusion
+ardnamurchan-ad:
+  production:
+    vintage: # WB: "2016 & 2017"
+    producer: ardnamurchan
+  maturation:
+    age:
+    cask: Bourbon barrels & Oloroso sherry butts
+  bottling:
+    bottler:
+    batching: # batch AD/04.24:02? (from the WB slug "ad042402"; not on the WB page) check!
+    abv: 46.8
+    outturn: 6732
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 07.05.2024
+    size: 700
+  marketing:
+    series: #
+    name: AD/
+    released: #
+    rrp:
+      amount: 50 # "€50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 259144
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/9144/467829-big.jpg
+      source: whiskybase
+
+ardnamurchan-ad10:
+  production:
+    vintage: #
+    producer: ardnamurchan
+  maturation:
+    age: 10
+    cask: Ex-Bourbon barrels and Paul Launois barriques # old post: "Lanois"; WB: Paul Launois
+  bottling:
+    bottler:
+    batching: #
+    abv: 50
+    outturn: 16746
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: 10th Anniversary Edition
+    name: AD/10
+    released: #
+    rrp:
+      amount: 68 # "€68" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 261836
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/1836/483071-big.jpg
+      source: whiskybase
+
+ardnamurchan-sherry-2024:
+  production:
+    vintage: #
+    producer: ardnamurchan
+  maturation:
+    age:
+    cask: unpeated PX, unpeated / peated Oloroso
+  bottling:
+    bottler:
+    batching: #
+    abv: 50
+    outturn: 21000
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 06.08.2024
+    size: 700
+  marketing:
+    series: # WB has "Sherry Cask Release" as the series
+    name: Sherry Cask Release
+    released: #
+    rrp:
+      amount: 64 # "€64" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 264138
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/4138/477700-big.jpg
+      source: whiskybase
+
+ardnamurchan-sauternes-2016:
+  production:
+    vintage: 2016
+    producer: ardnamurchan
+  maturation:
+    age: # 2016/2024: 7 or 8 years, not stated (WB neither)
+    cask: Ex-Bourbon with Sauternes finish
+  bottling:
+    bottler:
+    batching: #
+    abv: 50
+    outturn: 5990
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: # WB has "Sauternes Cask Release" as the series
+    name: Sauternes Cask Release
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 259461
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/9461/467476-big.jpg
+      source: whiskybase
+
+ardnamurchan-mezcal-2017:
+  production:
+    vintage: 2017
+    producer: ardnamurchan
+  maturation:
+    age: # 2017/2025: 7 or 8 years, not stated (WB neither)
+    cask: Bourbon Barrel / Mezcal Barrel Finish # from WB; the old post's "Bourbon and etc casks" is a copy-paste leftover
+  bottling:
+    bottler:
+    batching: #
+    abv: 55
+    outturn: 4968
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025
+    size: 700
+  marketing:
+    series: # WB has "Mezcal Cask Release" as the series
+    name: Mezcal Cask Release
+    released: #
+    rrp:
+      amount: 65 # "€65" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 272964
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/7/2964/495292-big.jpg
+      source: whiskybase
+
+ardnamurchan-rum:
+  production:
+    vintage: #
+    producer: ardnamurchan
+  maturation:
+    age:
+    cask: Bourbon and Caribbean rum casks # WB: "Ex-Bourbon, Finish Rum from Karibik"
+  bottling:
+    bottler:
+    batching: #
+    abv: 50
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 50 # WB entry is the 5cl from a gift pack
+  marketing:
+    series: #
+    name: Rum Cask Release
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 261663
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/1663/469157-big.jpg
+      source: whiskybase
+
+#--- Black Box July
+
+cotswolds-signature:
+  production:
+    vintage: #
+    producer: cotswolds
+  maturation:
+    age:
+    cask: First Fill Bourbon and Red Wine
+  bottling:
+    bottler:
+    batching: small_batch
+    abv: 46
+    outturn: 6200
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700
+  marketing:
+    series: Small Batch Release
+    name: Signature
+    released: #
+    rrp:
+      amount: 40 # "€40" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 208223
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/8223/465678-big.jpg
+      source: whiskybase
+
+benromach-15:
+  production:
+    vintage: #
+    producer: benromach
+  maturation:
+    age: 15
+    cask: First-fill sherry and bourbon casks # WB: "Bourbon & Sherry"
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: yes
+    unchillfiltered: #
+    bottling_date: 2023 # WB: 14-21.03.2023
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 238921
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/8921/427887-big.jpg
+      source: whiskybase
+
+balblair-17-1995:
+  production:
+    vintage: 1995
+    producer: balblair
+  maturation:
+    age: 17 # check! WB: no stated age (1995/2012)
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: #
+    unchillfiltered: yes
+    bottling_date: 2012
+    size: 1000
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 33350
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/3/3/350/74461-big.jpg
+      source: whiskybase
+
+raasay-na-sia-19:
+  production:
+    vintage: 2019
+    producer: raasay
+  maturation:
+    age:
+    cask: First Fill Chinkapin Oak
+  bottling:
+    bottler:
+    batching: single_cask # cask 19/52; WB label "Peated Spirit"
+    abv: 61.8
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700
+  marketing:
+    series: Na Sia Single Cask Series
+    name: "#19/52"
+    released: #
+    rrp:
+      amount: 90 # "€90" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 223099
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/3099/396441-big.jpg
+      source: whiskybase
+
+linkwood-11-je:
+  production:
+    vintage: 2013 # WB: 28.01.2013
+    producer: linkwood
+  maturation:
+    age: 11
+    cask: Re-Charred Hogshead
+  bottling:
+    bottler: james-eadie
+    batching: small_batch # casks 301827 + 830 + 834
+    abv: 46
+    outturn: 1064
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: Small Batch
+    name: #
+    released: #
+    rrp:
+      amount: 50 # "€50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 262967
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/2967/472426-big.jpg
+      source: whiskybase
+
+glengoyne-8-1970s:
+  production:
+    vintage: #
+    producer: glengoyne
+  maturation:
+    age: 8
+    cask: Bourbon and etc casks # check! copy-paste leftover in the old post? WB: no cask info
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: #
+    unchillfiltered: yes # check! from the post, same doubt as cask; WB: not stated
+    bottling_date: 1973
+    size: 750
+  marketing:
+    series: Malt - Black Label
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 10517
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/0/517/81905-big.jpg
+      source: whiskybase
+
+benrinnes-24-hl:
+  production:
+    vintage: 1996 # WB: 09.1996
+    producer: benrinnes
+  maturation:
+    age: 24
+    cask: Refill hogshead
+  bottling:
+    bottler: hunter-laing
+    batching: single_cask # cask HL 17812
+    abv: 50
+    outturn: 316
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2020 # WB: 12.2020
+    size: 700
+  marketing:
+    series: The Old Malt Cask
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 176114
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/7/6114/349238-big.jpg
+      source: whiskybase
+
+highland-park-10-eld-xmas:
+  production:
+    vintage: 2011 # WB: 21.06.2011
+    producer: highland-park
+  maturation:
+    age: 10
+    cask: Butt
+  bottling:
+    bottler: elixir
+    batching: single_cask # cask 5
+    abv: 50.9
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # check! derived from 2011 + 10 (WB: not stated)
+    size: 30 # Christmas calendar sample, never released as a full bottle
+  marketing:
+    series: The Single Malts of Scotland - Gift Set # Christmas calendar
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 248160
+    image: # no photo in the old post (blog logo) nor on WB
+
+port-askaig-2014-eld:
+  production:
+    vintage: 2014
+    producer: undisclosed-islay
+  maturation:
+    age: # 2014/2023 gives 8 or 9; not stated (WB neither)
+    cask: Refill American Oak Hogsheads + Sherry Hogshead
+  bottling:
+    bottler: elixir
+    batching: small_batch
+    abv: 57.1
+    outturn: 1296
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 17.03.2023
+    size: 700
+  marketing:
+    series: Port Askaig
+    name: Sherry Cask Quarter # WB "Bottling series"; WB: bottled for Kirsch Import (Germany)
+    released: #
+    rrp:
+      amount: 75 # "€75" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 232790
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/2790/416734-big.jpg
+      source: whiskybase
+
 highland-19-wf:
   production: 
     vintage: 2000
@@ -3689,7 +4214,7 @@ benrinnes-15-eld-xmas:
     bottling_date: #
     size: 30
   marketing:
-    series: Single Malt of Scotland #Single Cask #800214
+    series: The Single Malts of Scotland #Single Cask #800214
     name: #
     released: #
     rrp:

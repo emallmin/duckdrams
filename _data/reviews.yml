@@ -3062,6 +3062,543 @@ glen-elgin-24-am:
       mark: ❤️
       punchline: Glorious Glen Elgin
 
+#--- Summer Nevises
+
+ben-nevis-8-eld:
+  bottle: ben-nevis-8-eld
+  date: 2025-06-26
+  post: summer-nevises
+  market_context:
+    availability: €50
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Smells strongly of a rather sulphurous wine (port) cask: red apples, rhubarb, match stick, and rubber. It is a bit strange but not in a bad way. Autumn leaves and yeasty beer with extra lactic fermentation, but also sweet honey, buttered burnt toast, oatmeal and spices. So there’s lots going on, both cask and spirit-wise, though not an aged kind of complexity.
+    sipping: >
+      Sugary sweetness and brine, and a chewiness. A breakfast with pancakes, smoked bacon, red berry jam, toasted pistachios, all doused in syrup. Some minerality too.
+    comments: >
+      For the price there’s a lot of whisky to discover here. I must say I expected something different; rather fresher and bourbon-cask exclusive (there’s no info on casks). Overall it’s a bit weird, but it works, bound together by a nice sweetness.<br><br>Not sure what I’ll do with the full bottle I have. My first reaction was, I’ll sell it, but the dram grew on me. It’s maybe one to use in a tasting in the future. It’s a fun whisky to experience and hear the reactions to.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫⚫🟢"
+      value: "⚫⚫🟢"
+      mark:
+      punchline: Sweet and salty breakfast
+
+ben-nevis-15-doug:
+  bottle: ben-nevis-15-doug
+  date: 2025-06-26
+  post: summer-nevises
+  market_context:
+    availability: £120 at auction
+    estimated_price:
+      amount: 120
+      currency: GBP
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      It’s clear this is more towards the austere than the frivolous: lots of minerality, some shy fruits (papaya, plums, lime), various slightly pungent flowers and bitter herbs, that yeasty and lactic note, finished off with oak and vanilla. The age shows on the nose, which is well integrated.
+    sipping: >
+      Sits somewhere between sweet and dry. Sprinkle of salt. Malt- and spirit-driven, with barley sugar, some not-yet-ripe apricots and other stone fruits, and whiffs of smoke, ash, and minerality in finish.
+    comments: >
+      Minerally with some barley sugar and shy yellow and green fruits. To me this is rather typical of Ben Nevis when it does not venture whole-heartedly into the tropical fruit direction. That is, I like it a lot, but not as much as when the mangoes are flying in all directions.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "" # N/A in the old post
+      mark:
+      punchline: Straight up, non-tropical ‘Nevis
+
+ben-nevis-5-sv:
+  bottle: ben-nevis-5-sv
+  date: 2025-06-26
+  post: summer-nevises
+  market_context:
+    availability: €44
+    estimated_price:
+      amount: 44
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Crispy bacon, caramel popcorn or even grilled corn, nori (dried seaweed), mangoes, and cream.
+    sipping: >
+      Works dangerously well neat. Medium+ sweet, with a saltiness and savouriness, and very creamy mouthfeel. Is grilled and salted apricots a thing? Or fried pork with vanilla custard? It’s the common combo of sherry and peat, but it’s balanced and it works a treat. More of the minerality, seaweed, and even some tobacco in the finish.
+    comments: >
+      This is the perfect bottle to include on a whisky tasting to represent the heavy peat, without the predictability of going for an Islay.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫⚫🟢"
+      mark:
+      punchline: Bacon Nevis
+
+#--- Ardnamurchan: Masters of the Multisensory Illusion
+ardnamurchan-ad:
+  bottle: ardnamurchan-ad
+  date: 2025-07-11
+  post: ardnamurchan-masters-of-the-multisensory-illusion
+  market_context:
+    availability: €50
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from last 1/4 of a bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Medium peaty and maritime, with a freshness of lemon, papaya, and melon, blending with earthiness of peat and hay, a savouriness of salami and pickled cucumber and lard. Add to that vanilla pod, dry sandal wood, and spices like clove. There’s a lot of interesting and well-balanced notes to discover here.
+    sipping: >
+      In a word <em>briny</em>; salty, savoury and barley-sugar sweet. Quite drying and earthy from the vegetal peat, with a farmy character. Some grilled lemons and ripe stone fruits. The finish is oily, smoked, and carries the fruit forward.
+    comments: >
+      I would say this could amount to a characterful modern classic.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡🟢"
+      value: "⚫⚫🟢"
+      mark: "⭐ Great Value"
+      punchline: A modern classic
+
+ardnamurchan-ad10:
+  bottle: ardnamurchan-ad10
+  date: 2025-07-11
+  post: ardnamurchan-masters-of-the-multisensory-illusion
+  market_context:
+    availability: €68
+    estimated_price:
+      amount: 68
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Compared to the AD/: less elemental and earthy, and less peat especially (actually, this is an unpeated expression). Instead, fruitier, and brimming with honey, beeswax and oils. There’s a citric as well as lactic acidity, even some meadow flowers, keeping it fresh and vibrant.
+    sipping: >
+      Rich, oily, and decadent, still towards the briny, and with lots of honey, malt, toasted nuts and sultanas. This all is undergirded by a robust, slightly fusile spirit (I’m getting vibes of Benrinnes or unpeated Bruichladdich), and smokiness in the finish.
+    comments: >
+      <em>This is good whisky.</em> That waxy, oily, rich base is what one pays a premium for in coveted malts like Clynelish. Overall it forges less of a unique path than the regular AD/. I’d like to try the experiment of blending some AD/ with AD/10 to introduce a bit of peat and earthiness for added complexity.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫🟡🟢"
+      mark:
+      punchline: Rich, oily, and decadent – oh yeah!
+
+ardnamurchan-sherry-2024:
+  bottle: ardnamurchan-sherry-2024
+  date: 2025-07-11
+  post: ardnamurchan-masters-of-the-multisensory-illusion
+  market_context:
+    availability: €64
+    estimated_price:
+      amount: 64
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      On first acquaintance there are dates, cookie dough, chocolate (sherry forward), with maritime and briny notes seeping through. With time turns more musty (like wet leaves), acidic, oily and vinous. I also come to notice more of the baking spices.
+    sipping: >
+      Much sweeter than the previous two expressions. Red fruits, especially blackcurrant jam, and pickles, as a condiment to broiled meat. A finish that leads in some tobacco and leather.
+    comments: >
+      It is a little odd, this sherry + musty/briny profile, but I think it’s rather tasty.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫🟡⚫"
+      mark:
+      punchline: Musty brine
+
+ardnamurchan-sauternes-2016:
+  bottle: ardnamurchan-sauternes-2016
+  date: 2025-07-11
+  post: ardnamurchan-masters-of-the-multisensory-illusion
+  market_context:
+    availability: €70
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Concentrated fruitiness on the nose: tinned peaches, baked apples, orange liqueur, raisins… Definitely a honied sense of wine mead, along with ginger ale and vanilla. A little bit of varnish, and intermittently wafts of floral, perfumy notes.
+    sipping: >
+      The brininess is there, but plays supporting role to the sweetness. A dense and sticky texture pointing straight towards the wine casks. Flavour-wise very concordant with the nose: loads of fruit syrup, ginger ale, toasted coffee. Some leather in the later finish, cigar smoke, and a slightly drying, oaky sensation.
+    comments: >
+      This is a really juicy, opulent and moreish dram. The cask influence is driving the experience and very obvious, but that’s no problem because it’s just very tasty, and carried well by the briny spirit. By the way, definitely no peat here.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫🟡🟢"
+      value: "⚫🟡⚫"
+      mark:
+      punchline: Sauternes me on!
+
+ardnamurchan-mezcal-2017:
+  bottle: ardnamurchan-mezcal-2017
+  date: 2025-07-11
+  post: ardnamurchan-masters-of-the-multisensory-illusion
+  market_context:
+    availability: €65
+    estimated_price:
+      amount: 65
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Most prominently a dry minerality and tarry smokiness, then some vanilla and custard, bitterness of grapefruit rind and pine needles, with something fermented or cheesy to boot. Not completely unalike an Islay, say Caol Ila, but without a pronounced Islay peat. With time becomes more sour, somewhere between lime and dishcloth (but mildly).
+    sipping: >
+      Briny and a bit dry, rather vibrantly spirit-y, and young-tasting. Underripe stone fruits, like nectarine, and Indian tonic. There’s a woody (but not oaky) and distinctly herbal taste, besides.
+    comments: >
+      Does it smell or taste like Mezcal? I have never tried Mezcal, so I don’t know, but I’d imagine yes. Is it good? Nothing is off, this finish does work, but does not get me worked up; a bit too introverted, if that makes sense.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫🟡🟢"
+      value: "⚫🟡⚫"
+      mark:
+      punchline: Mezcal? If you say so
+
+ardnamurchan-rum:
+  bottle: ardnamurchan-rum
+  date: 2025-07-11
+  post: ardnamurchan-masters-of-the-multisensory-illusion
+  market_context:
+    availability: €70
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Sea spray and pudding (vanilla and butter). A little tropical with coconut and demerara sugar, but not overtly rummy. A campfire just getting started, cedar wood. With time I’m getting more fatty, porky aromas.
+    sipping: >
+      Clearly Ardnamurchan, with that briny aspect. Rather dry, with a smokiness that’s mildly peaty, lots of sea spray minerality, some yellow fruits and sultanas.
+    comments: >
+      I had expected a thick rum overcoat, but in a blind tasting I would not have mentioned rum at all. In fact, this might be somewhat better than the AD/, I’m surprised to say.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡🟢"
+      value: "⚫🟡⚫"
+      mark:
+      punchline: Subtle rum at work
+
+#--- Black Box July
+
+cotswolds-signature:
+  bottle: cotswolds-signature
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: €40
+    estimated_price:
+      amount: 40
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      The immediate impression was buttery bourbon and toffee, then some fruits, papaya, orange, sour cherries, ginger, a bit of yeast, and gingerbread spice.
+    sipping: >
+      Very full, and flavourful, brimming with ripe orchard and tropical fruits, brine, spices, and a touch of tobacco, old furniture, and smoke in the finish.
+    comments:
+      before_reveal: >
+        The nose is nice enough, though a little on the acidic sherry side. The palate on the other hand is really great. Quaffable! If I’m correct in thinking this is a mixed bourbon-sherry matured core range product at 46%, I must surely buy it. Could it actually be the new Scapa 10?
+      after_reveal: >
+        Big surprise. I really cannot remember what prompted me to get this sample. But I’m glad I did. [I ended up buying a bottle!]
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫⚫🟢"
+      mark: "⭐" # big ⭐ under the table, no label (first ⭐ in the data)
+      punchline: Quaffability defined
+
+benromach-15:
+  bottle: benromach-15
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: €70
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Warming, nutty, toasted, and spicy, with some dried fruits and a subtle farm-cheese vibe. Sundry notes: pecan pie, dried apricot, pine wood and resin, soil and heather, cheddar cheese powder, peat.
+    sipping: >
+      Mouthcoating, salty-sweet, like salted caramel on a pecan pie. Weighty spirit underneath. Clearly peated, but not overwhelming.
+    comments:
+      before_reveal: >
+        It’s a solid dram. Perhaps, for me, after a while it gets too heavy on the toasted oak, and would need something a little fresh to sustain the appetite. ABV is difficult, on the nose I thought 48%, but drinking it feels it could be a little lower. Maybe it’s a Benromach?
+      after_reveal: >
+        Ah, indeed it was. I’m surprised that it’s only 43%.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫🟡⚫"
+      mark:
+      punchline: Peaty Pecan Pie
+
+balblair-17-1995:
+  bottle: balblair-17-1995
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: €90 at auction
+    estimated_price:
+      amount: 90
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Orchard fruits (apples, pears), some banana, lots of vanilla, like ice cream melt, and a dusting of cinnamon.
+    sipping: >
+      Not so sweet, rather malty, with a grassy bitterness and spice. Some dried herbs, ginger, dried mango. Some notes of used dishcloth in the empty glass.
+    comments:
+      before_reveal: >
+        Tastes like a rather generic (but decent) Highland malt in the 10yo range. Perhaps Fettercairn? Tastes like mostly bourbon casks but with some sherry in the mix.
+      after_reveal: >
+        Ah, somewhat more “special” on paper than what I thought. Not a great performance, then.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫🟡⚫"
+      value: "🔴🟡⚫"
+      mark:
+      punchline: Decent but forgettable
+
+raasay-na-sia-19:
+  bottle: raasay-na-sia-19
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: €90
+    estimated_price:
+      amount: 90
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Most prominently, a dry, woody, and farmy impression (dry juniper wood, and juniper berries, sun-dried dung, burning peat, mustard), behind which red fruits and geranium hide.
+    sipping: >
+      Very dry, and strong, at first sip. Savoury; hickory-smoked bacon, or dried ham from feeding on acorns. Trailing sweetness, and more balance with water.
+    comments:
+      before_reveal: >
+        It’s fun, because I can’t remember buying any sample that I’d imagine to be this heavy-peated profile, unless it’s a new distillery. To me, it’s a highland peat, relatively young, and just shy of 60%. Probably some European oak casks.
+      after_reveal: >
+        Confirming this is a new distillery, sense is once again made. And virgin oak is really what went through my mind, though I did not think of the rather unusual American Chinkapin variety (Quercus Muehlenbergii).
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "🔴🟡⚫"
+      mark:
+      punchline: Dry smoke
+
+linkwood-11-je:
+  bottle: linkwood-11-je
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: €50
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      An overall dry impression, with dry wood and herbs (rosemary), stony minerality, some yellow fruits, not yet ripe, a hint of citrus, and vanilla. Slightly soapy.
+    sipping: >
+      Thin in the immediate mouthfeel, then a medium sweetness. Mostly barley sugar, lots of dry oak, and wood smoke. The soapiness lurks in the background. Growing bitterness in the finish.
+    comments:
+      before_reveal: >
+        Overall it doesn’t feel very balanced or generous. The palate just lacks some liveliness. I’m guessing this is a rather old bottling of some (at the time) rather standard whisky at 43%. Probably there’s no cask info, but let’s say refill sherry butt.
+      after_reveal: >
+        Wow, I know you won’t believe me, but I did think, what if this is a Linkwood, how sad that would be. And such is indeed the case. I’m an avid fan of both the distillery and the bottler, but here it’s gone wrong. Perhaps my sample is off? I actually think not, and that these re-charred hogsheads were just too tired to lift the Linkwood.
+    grade:
+      system: stoplight-2024
+      deliciousness: "🔴🟡⚫"
+      fun_factor: "⚫🟡⚫"
+      value: "🔴🟡⚫"
+      mark:
+      punchline: A tired disappointment
+
+glengoyne-8-1970s:
+  bottle: glengoyne-8-1970s
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: €250 at auction 💎
+    estimated_price:
+      amount: 250
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Main impressions of orchard fruits, petrichor, and something a little savoury/sour. Mealy apples, pears, Turkish delights, lemon zest, cinnamon, heather, and perhaps a little parmesan cheese.
+    sipping: >
+      Reasonably mouth-filling, and on the sweeter end with lots of honey and biscuits, some tinned fruits. Turns more ashy and tonic bitter in finish, with hints of smoke and mint.
+    comments:
+      before_reveal: >
+        I’ll be damned if it’s another Linkwood! No, I think not; some Highlander, instead. There’s something a little “sweaty” in here, which I imagine comes from (re-)conditioned sherry casks.
+      after_reveal: >
+        Sure, makes sense.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫🟡⚫"
+      value: "🔴⚫⚫"
+      mark:
+      punchline: Old but young
+
+benrinnes-24-hl:
+  bottle: benrinnes-24-hl
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: € ? – Unavailable
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 2cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Lovely, sherbet-y nose, with fruits (notably ripe grapefruits, raspberries), garden flowers, coffee with cream, and a definite chalkiness, even some soot. The empty glass offers more lactic, yeasty, even mushroomy notes.
+    sipping: >
+      Medium sweet, and there are balanced hints of all of saltiness, savouriness, and bitter. Medium to light in texture, but big flavours and with a very robust spirit at the base, subtly enhanced by the cask influence with mature notes of tobacco and leather that bloom out over a long development, over a backdrop of fruit salad (grapefruit, pear, nectarine) and a hint of soot or burnt fat. Fruits and dried berries in the finish.
+    comments:
+      before_reveal: >
+        Right up my alley, this is. Which is probably why I bought this sample, whatever it may be. Glenlossie perhaps? With a subtle sherry influence, but mostly spirit character and bourbon maturation shining through. I don’t think this needs to be very old, but it is wise beyond its years. The nose plays more to summery and pleasantly fruity, and the palate delivers a more ‘adult’ profile. This is absolutely excellent. If it’s not something very expensive, I’ll have to get a bottle.
+      after_reveal: >
+        Makes absolute sense for this to be a Benrinnes. It was quite old, though. And not available anywhere. One to look out for on the auctions, though I shouldn’t get my hopes too high.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫⚫🟢"
+      value: "" # N/A in the old post
+      mark: "❤️"
+      punchline: Beautiful Benrinnes
+
+highland-park-10-eld-xmas:
+  bottle: highland-park-10-eld-xmas
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: € ?
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 3cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Chocolate fondant with maraschino cherries, freshly squeezed orange, some herbal notes (dry herbs [edit: this is probably the peat influence], and fresh mint), dry oak.
+    sipping: >
+      Sweet and salty: salted caramel, strawberry coulis, and an earthiness with leather, tobacco, and a hint of smoked bacon. Popcorn in the finish.
+    comments:
+      # the old post has no "Before reveal" label for this one, but does have "After reveal"
+      before_reveal: >
+        As already signalled by the colour, this must be a full-on sherry maturation. And it tastes like a quality sherry cask, carried well by good spirit. It’s been a while since I was really enjoying a sherry-heavy maturation this much. Could be any of a number of Highland or Speyside distilleries. Probably in the upper 50% range, but quite drinkable neat.
+      after_reveal: >
+        What went through my mind as I was peeling off the label – it’s probably going to be Highland Park or something not caught in the wide net of my Highland/Speyside hedge. But I’m not familiar with drinking HP, so it did not feel right to make an official guess for it. I’d be quite happy to buy a bottle of this for, say, €70, but this cask was never released as a bottle. It’s coming from the Single Malts of Scotland Christmas calendar.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "" # N/A in the old post
+      mark:
+      punchline: A proper sherry maturation
+
+port-askaig-2014-eld:
+  bottle: port-askaig-2014-eld
+  date: 2025-07-31
+  post: black-box-july
+  market_context:
+    availability: €75
+    estimated_price:
+      amount: 75
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 2cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Coconut and Pina Colada, lemon sorbet and green apples; but these fruity notes are equally matched by maritime notes, iodine, hay, and smoked bacon.
+    sipping: >
+      Strong! Really dry, almost making the mouth curl, but not without a sort of sweetness from the smoke and peat and lots of dried seaweed (lingering in the finish), earthy tobacco. Bitterness creeps in towards the end.
+    comments:
+      before_reveal: >
+        It’s pretty good, if a bit extreme in its dryness. One has to be in the right mood, such as at the end of a tasting to kill off the finish of a sherry monster. I would tend to think this is Laphroaig, but in any case an Islay, for sure.
+      after_reveal: >
+        Islay, guaranteed, but the distillery is not disclosed. Caol Ila seems to be the predominant guess, and that is sensible. But I’m really not getting much of the sherry cask.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫🟡⚫"
+      mark:
+      punchline: Licking a peat bog
+
 #--unleash Clynelish ---------------------------
 
 cataibh-10-ch:

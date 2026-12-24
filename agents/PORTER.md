@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-24 (ports 4–6, the first done by parallel subagents: §7).
+Last updated: 2026-12-24 (ports 7–9, second subagent batch; merge script `agents/merge_port.py`, §7).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -103,6 +103,20 @@ Variant of §3.2 a few weeks later:
 - Bold headings **Nosing**, **Sipping**, **Overall**; Nosing/Sipping may open with an italic
   one-line summary, kept as `<em>…</em>` inside the field. Overall → `comments`.
 - Same stoplight table and optional ❤️ as §3.2.
+- Seen again 2025-06 – 2025-07 (Summer Nevises, Ardnamurchan, Black Box July). Variations:
+  - "Overall" can be called **Final thoughts**; it still maps to `comments`. Several paragraphs → `<br><br>`.
+  - The WB link can be `[WB](…)🔗` instead of `[WB🔗](…)`.
+  - A big **⭐** can sit under the table, with or without an italic label ("⭐ *Great Value*").
+    Store it verbatim in `mark:` (`"⭐"`, `"⭐ Great Value"`). Only ❤️ is displayed.
+  - Spec fields can be copy-paste leftovers ("Bourbon and etc casks" appears for both the
+    Ardnamurchan Mezcal and the 1970s Glengoyne 8): keep with `# check!`.
+  - The bottle photo can be the blog logo (`logo_v1_notext.png`): no stopgap then; leave `image:`
+    null (`review.html` skips the figure when `image` is empty).
+- **Blind variant** (Black Box July, 2025-07): sample line "*Blind tasting notes from a 5cl sample
+  bottle*", italic *Before reveal*, then Nosing / Sipping / Overall, then italic *After reveal* + a
+  short paragraph. Map: `blind: yes`, Overall → `comments.before_reveal`, After reveal →
+  `comments.after_reveal` (template: "Blind stoplight" comment at the end of `reviews.yml`). The
+  *Before reveal* label can be missing (HP 10): same mapping.
 
 ## 4. Bottles (`_data/bottles.yml`)
 
@@ -137,6 +151,9 @@ Variant of §3.2 a few weeks later:
 - Old posts sometimes link a "comparable batch" on WB. Use that id, with a comment.
 - Some bottles were entered from WB before their post was ported (e.g. the 2025 ghost-safari
   ones). The sheet then says "ALREADY IN bottles.yml": compare, don't re-add.
+- Elixir's range is written **`The Single Malts of Scotland`** (owner, 2026-12-24): with "The",
+  plural "Malts", as on WB; sub-series stay after a dash
+  (`The Single Malts of Scotland - Reserve Casks`). The advent-calendar samples use `-eld-xmas` keys.
 - Official Diageo Special Releases: key `<distillery>-<age>-sr<year>` (`glen-elgin-18-sr2017`),
   `bottler:` empty, `series: Diageo Special Releases <year>`.
 - No cask-number field: put the cask number in a comment on `batching:` (or in `cask:` if no
@@ -254,8 +271,14 @@ Variant of §3.2 a few weeks later:
      `<slug>.bottlers.yml` (only if needed), `<slug>.post.md`, `<slug>.notes.md` (the report,
      plus drafts for PORTER §3/§8). Each YAML entry is preceded by `# insert after: <key>`, and
      the subagent validates its YAML and key references itself.
-  3. The supervisor reviews the files and merges them serially with a small script that strips
-     the `# insert after` lines and inserts each block before a unique anchor line. Then it runs
+  3. The supervisor reviews the files and merges them with **`agents/merge_port.py`** (text-level,
+     comments survive):
+     `merge_port.py section _data/bottles.yml "<anchor line start>" A.bottles.yml B.bottles.yml …`
+     inserts the files (in date order, `# insert after` lines dropped) before the unique anchor
+     line, i.e. the first key/comment of the section that follows; `merge_port.py entries
+     _data/producers.yml A.producers.yml …` inserts each entry after the key named in its
+     `# insert after:` line. `--dry` prints instead of writing. For section files, the subagents can
+     write `# insert after: SECTION-START`; only the anchor matters. Then it runs
      check_refs / make_index / make_bookmarklet (/ distilleries.py) once, updates the docs, and
      relays the notes to the owner.
   Tell each subagent about posts going to the same spot (e.g. consecutive dates), so it knows
@@ -275,6 +298,10 @@ Variant of §3.2 a few weeks later:
 | 2026-12-24 | 2025-06-01-ghost-safari-colebank-dhu | Subagent port. First §3.2 format. 3 bottles already in bottles.yml (rosebank-1983-sv, coleburn-1983-sv, dallas-dhu-1981-sv; match WB), 3 reviews, stoplight-2024, no hearts. Found: `rosebank` producer lacks category/class (drops from the index). |
 | 2026-12-24 | 2025-06-18-maggie | Subagent port, §3.2 format. 3 bottles (st-magdalene-1964-gm, -1981-gm, -1982-sv) from saved WB pages. ❤️ on the 1981. 1981 age 18 from the post (WB: no stated age). SV is "Linlithgow" on WB. |
 | 2026-12-24 | 2025-06-21-glorious-glen-elgin | Subagent port, first §3.3 format. 2 bottles (glen-elgin-18-sr2017, glen-elgin-24-am) from saved WB pages. New producer `glen-elgin`, new bottler `asta-morris` (AM). ❤️ on the AM. Punchline "Glourious" kept verbatim. |
+| 2026-12-24 | 2025-06-26-summer-nevises | Subagent port, §3.3. 3 bottles (ben-nevis-8-eld, -15-doug, -5-sv), no WB pages (old-blog images). 15yo = official single cask "bottled for Doug Humphreis" (in `marketing.name`); 5yo SV on the `ben-nevis-peated` line. No hearts. |
+| 2026-12-24 | 2025-07-11-ardnamurchan-masters-of-the-multisensory-illusion | Subagent port, §3.3 ("Final thoughts"). 6 official bottles (ardnamurchan-ad, -ad10, -sherry-2024, -sauternes-2016, -mezcal-2017, -rum), old-blog images. New producer `ardnamurchan`. First ⭐ mark ("⭐ Great Value", AD/). |
+| 2026-12-24 | 2025-07-31-black-box-july | Subagent port, §3.3 blind variant. 9 bottles/reviews, old-blog images (HP 10: none, the post showed the logo). New producers `benromach`, `raasay`, `cotswolds` + new country England (categories.yml + TOC). ❤️ Benrinnes 24 HL, ⭐ Cotswolds. Port Askaig → `undisclosed-islay`, series "Port Askaig". |
+| 2026-12-24 | (the three above) | Owner saved the 18 WB pages afterwards; bottles updated from them (WB images, outturns, series, exact bottling years, cask numbers). Lesson: a WB page settles copy-paste leftovers in the post (Mezcal cask → WB value, post text in a comment). HP 10 has no image on WB either. |
 
 ## 9. Known quirks
 

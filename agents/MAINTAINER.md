@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-22.
+Last updated: 2026-12-24.
 
 ---
 
@@ -53,7 +53,7 @@ Last updated: 2026-12-22.
 | `validate.py` | Small checker: lists reviews with an empty `post:`. |
 | `pull_info/` | Whiskybase scraper (see §5). |
 | `TODO.md` | Owner's todo list. |
-| `agents/` | Agent notes (this file, `PORTER.md`) and helper scripts (`check_refs.py`, `old_blog.py`, bookmarklet). |
+| `agents/` | Agent notes (this file, `PORTER.md`) and helper scripts (`check_refs.py`, `old_blog.py`, `merge_port.py` (merges subagent port proposals into `_data/`, PORTER §7), bookmarklet). |
 | `agents/port_cache/` | Output of `old_blog.py`: raw old-blog JSON, port sheets, `status.md`; also WB pages the owner saves for ports. Git-ignored, regenerable. |
 
 ## 3. Data model
@@ -155,6 +155,7 @@ review-id:
 All work from any cwd unless noted; use the `whisky` env python.
 
 - **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery then age, `<br>` between producers, lines shown as `Distillery: Line`, hrefs via `review-href.html`, stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
+  - Heading ids are slugs of the names; a repeated name gets its parent's slug as prefix (`irish-whiskey-single-malt`, `irish-whiskey-single-grain`). The TOC in `_pages/review-index.md` is hand-written: keep its anchors in sync when adding categories/classes/countries.
   - Lines whose `distillery:` is missing are sorted as "no distillery" (end of their section, no `Distillery:` prefix).
 - **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks review→bottle/post, bottle→producer/bottler, line→distillery, malformed/odd bottler entries, and `review.html` includes in `_posts/` pointing at unknown review ids. Run after data edits and pulls. Some hits are expected work-in-progress (reviews still in `reviews_draft.yml`, posts not yet published).
 - **Distillery pages**: `~/miniforge3/envs/whisky/bin/python distilleries.py` writes `_pages/distilleries/<id>.md` for every producer (overwrites; pure template output). Paths resolve from the script's location since 2026-12-23, so it runs from any cwd. Run it after adding producers.
@@ -200,7 +201,6 @@ Intended post categories (comment in `_pages/categories.md`): Review, Blind revi
 - `producers.yml`: `glasgow-1770` (line) has no `distillery:` (should presumably be `glasgow`); `zuidam`, `kavalan` have no `kind`; World category spelled `World Whisky` (zuidam, kavalan) vs `World Whiskey` in `categories.yml`; Glenfarclas region `Highlands` (normally Speyside); `caol-ila` is `peated: no`; `royal-brackla`/`tullibardine`/`wolfburn` sit under the Speyside comment but say Highland(s); `"Highland"` vs `"Highlands"` inconsistency (the index uses `Highlands`); `compass-box-bleded-malt` typo.
 - `bottles.yml`: `inchmurrin-23-lt` has `souce:` typo in `meta.image`; `jura-superstition` series "Supersition"; `size` sometimes `"700 ml"`; `batching` values mixed (`single_cask`, `small_batch`, `small-batch`, `small batch`, `Core Range`).
 - `reviews.yml`: some entries use `market_context.price` instead of `estimated_price`.
-- `review-index.md` TOC links `#wold-whiskey` (typo for `#world-whiskey`); duplicate heading ids (`single-malt`, `single-grain` under both Scotch and Irish) so Irish TOC links jump to Scotch.
 - `distillery-index.md` bottler links point to non-existent pages (bottler pages = future task).
 - `index.html`: the disabled feature row is "commented out" with `<!-- … -->` *inside the YAML front matter*. YAML doesn't know HTML comments, so it parses as a junk key `<!-- feature_row`. Harmless, but `#` is the right way to comment there. The `intro:` key is still lorem-ipsum (unused).
 - After the 2026-12 merge (see `agents/check_refs.py` output):
@@ -217,6 +217,7 @@ Intended post categories (comment in `_pages/categories.md`): Review, Blind revi
   `rosebank`, `millburn` lacked `category`/`class` and dropped out of the index (fixed). **PyYAML
   silently keeps the last copy of a duplicate key and `check_refs.py` doesn't catch it**: a
   duplicate-key check would be a cheap addition **(?)**.
+
 
 Ask the owner before fixing these; some may be deliberate.
 
@@ -238,3 +239,4 @@ Ask the owner before fixing these; some may be deliberate.
 - **2026-12-23**: Ported "Waiter, there's a fly in my Balmenach!" (see PORTER.md log). Added producer `balmenach`. `distilleries.py` made cwd-independent and run: 58 producers that had no page got one (existing 64 unchanged).
 - **2026-12-24**: Ported "Three Indris" (see PORTER.md log). Added producers `piccadily` + line `indri`, country India (`categories.yml` + hand-written TOC in `_pages/review-index.md`). Noticed: Taiwan/The Netherlands index sections are empty because `kavalan`/`zuidam` say `World Whisky` (§7). `old_blog.py fetch` timed out once at the proxy; a retry worked.
 - **2026-12-24** (later): Ported three June 2025 posts (Ghost Safari: Colebank Dhu, Maggie, Glorious Glen Elgin) with three parallel subagents that wrote proposals to `agents/port_cache/`, merged by the supervisor (workflow in PORTER.md §7). Added 5 bottles, 8 reviews, producer `glen-elgin`, bottler `asta-morris`; index, bookmarklet and distillery pages regenerated. Moved 8 WB pages the owner had saved in `agents/` to `agents/port_cache/`. New known issues in §7 (duplicate keys, producers without category).
+- **2026-12-24** (evening): Second subagent batch: Summer Nevises, Ardnamurchan, Black Box July (PORTER log). 18 bottles, 18 reviews; producers `ardnamurchan`, `benromach`, `raasay`, `cotswolds`; country England added to `categories.yml` and the index TOC. New `agents/merge_port.py` for the merge step. Index, bookmarklet, distillery pages regenerated (4 new pages). First ⭐ marks in `stoplight-2024` (stored in `mark:`, not displayed). Then updated the 18 bottles from WB pages the owner saved; no `source: old-blog` images remain in `bottles.yml`.

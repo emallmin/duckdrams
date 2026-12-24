@@ -53,6 +53,17 @@ benrinnes:
   class: "Single Malt"
   owner: "Diageo"
 
+benromach:
+  name: "Benromach"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: yes # lightly peated house style; old post marks the 15yo "Peated 🔥"
+  owner: "Gordon & MacPhail"
+
 balmenach:
   name: "Balmenach"
   kind: distillery
@@ -196,6 +207,18 @@ ballechin:
   kind: line
   distillery: edradour
   peated: yes
+
+ardnamurchan:
+  name: "Ardnamurchan"
+  kind: distillery
+  status: active
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: # both peated and unpeated spirit (old post)
+  owner: Adelphi # from the old post
+  founded: 2014 # from the old post ("sits Ardnamurchan distillery since 2014")
 
 
 ## Islay
@@ -897,6 +920,16 @@ scapa:
   class: Single Malt
   peated: no
 
+raasay:
+  name: "Isle of Raasay"
+  kind: distillery
+  status: "Active"
+  region: "Islands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 2017
+
 littlemill:
   name: Littlemill
   kind: distillery
@@ -982,6 +1015,15 @@ indri:
   name: Indri
   kind: line # Piccadily's single malt brand
   distillery: piccadily
+
+cotswolds:
+  name: "Cotswolds"
+  kind: distillery
+  status: "Active"
+  country: England
+  category: World Whiskey
+  class: Single Malt
+  founded: 2014
 
 jlp:
   name: Jean-Luc Pasquet

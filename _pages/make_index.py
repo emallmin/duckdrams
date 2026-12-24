@@ -253,18 +253,30 @@ def generate_index():
     out = []
     out.append('<div class="review-index">')
 
+    # Heading ids must be unique (Scotch and Irish both have "Single Malt", ...).
+    # The first use keeps the plain slug; later ones get the parent's slug as prefix,
+    # e.g. "irish-whiskey-single-malt".
+    used_ids = set()
+
+    def heading_id(name, parent):
+        hid = slugify(name)
+        if hid in used_ids:
+            hid = f"{slugify(parent)}-{hid}"
+        used_ids.add(hid)
+        return hid
+
     for category in categories:
         cat_name = category["name"]
-        out.append(f'<h2 id="{slugify(cat_name)}">{cat_name}</h2>')
+        out.append(f'<h2 id="{heading_id(cat_name, "")}">{cat_name}</h2>')
 
         for item in category["items"]:
             item_name = item["name"]
-            out.append(f'<h3 id="{slugify(item_name)}">{item_name}</h3>')
+            out.append(f'<h3 id="{heading_id(item_name, cat_name)}">{item_name}</h3>')
 
             if "items" in item:
                 for subitem in item["items"]:
                     sub_name = subitem["name"]
-                    out.append(f'<h4 id="{slugify(sub_name)}">{sub_name}</h4>')
+                    out.append(f'<h4 id="{heading_id(sub_name, item_name)}">{sub_name}</h4>')
 
                     subset = table[
                         table["category_path"] == (cat_name, item_name, sub_name)
