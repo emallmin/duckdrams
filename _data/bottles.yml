@@ -2879,6 +2879,156 @@ ben-nevis-27-twj:
       url: https://static.whiskybase.com/storage/whiskies/2/2/6580/412100-big.jpg
       source: whiskybase
 
+#--- Maggie
+
+st-magdalene-1964-gm:
+  production:
+    vintage: 1964
+    producer: st-magdalene
+  maturation:
+    age: 18
+    cask:
+  bottling:
+    bottler: gordon-macphail
+    batching:
+    abv: 40.0
+    outturn:
+    natural_color:
+    unchillfiltered:
+    bottling_date: # ~1982 by vintage + age; not stated on the post or WB
+    size: 750
+  marketing:
+    series: Connoisseurs Choice # WB label: Brown Label
+    name:
+    released:
+    rrp:
+      amount:
+      currency: EUR
+  meta:
+    whiskybase_id: 16290
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/6/290/359215-big.jpg
+      source: whiskybase
+
+st-magdalene-1981-gm:
+  production:
+    vintage: 1981
+    producer: st-magdalene
+  maturation:
+    age: 18 # check! old post heading says 18yo; WB has no stated age (vintage 1981, bottled 1999)
+    cask:
+  bottling:
+    bottler: gordon-macphail
+    batching:
+    abv: 40.0
+    outturn:
+    natural_color:
+    unchillfiltered:
+    bottling_date: 1999
+    size: 700
+  marketing:
+    series: Spirit of Scotland
+    name:
+    released:
+    rrp:
+      amount:
+      currency: EUR
+  meta:
+    whiskybase_id: 38347
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/3/8/347/443240-big.jpg
+      source: whiskybase
+
+st-magdalene-1982-sv:
+  production:
+    vintage: 1982 # WB: 15.12.1982
+    producer: st-magdalene
+  maturation:
+    age: 17
+    cask: Cask 2999 # WB: cask number only, no cask type
+  bottling:
+    bottler: signatory
+    batching: single_cask
+    abv: 43.0
+    outturn:
+    natural_color: true # WB icon
+    unchillfiltered: true
+    bottling_date: 2000 # WB: 21.07.2000
+    size: 700
+  marketing:
+    series: The Un-Chillfiltered Collection
+    name: # WB lists it under the brand "Linlithgow" (WB title "Linlithgow 1982 SV")
+    released:
+    rrp:
+      amount:
+      currency: EUR
+  meta:
+    whiskybase_id: 38334
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/3/8/334/146773-big.jpg
+      source: whiskybase
+
+#--- glorious Glen Elgin
+
+glen-elgin-18-sr2017:
+  production:
+    vintage: #
+    producer: glen-elgin
+  maturation:
+    age: 18
+    cask: Ex-Bodega European oak butts
+  bottling:
+    bottler:
+    batching: #
+    abv: 54.8
+    outturn: 5352
+    natural_color: #
+    unchillfiltered: yes
+    bottling_date: 2017
+    size: 700 # check! WB: 700 ml 750 ml
+  marketing:
+    series: Diageo Special Releases 2017
+    name: #
+    released: 2017 # from the series name
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 95721
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/9/5/721/185276-big.jpg
+      source: whiskybase
+
+glen-elgin-24-am:
+  production:
+    vintage: 1995
+    producer: glen-elgin
+  maturation:
+    age: 24
+    cask: ex Bourbon cask
+  bottling:
+    bottler: asta-morris
+    batching: single_cask # cask AM 137
+    abv: 49.1
+    outturn: 170
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2020
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: 2020
+    rrp:
+      amount: 145 # "€145 but now sold out" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 159541
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/5/9541/268238-big.jpg
+      source: whiskybase
+
+
 highland-19-wf:
   production: 
     vintage: 2000
@@ -5611,34 +5761,6 @@ glen-scotia-double-cask:
       url: https://static.whiskybase.com/storage/whiskies/2/1/2772/396032-big.jpg
       source: whiskybase
 
-islay-10-mom:
-  production:
-    vintage: 2012
-    producer: undisclosed-islay
-  maturation:
-    age: 10
-    cask: null
-  bottling:
-    bottler: master-of-malt
-    batching: null
-    abv: 51.1
-    outturn: null
-    natural_color: true
-    unchillfiltered: true
-    bottling_date: 2023
-    size: 700
-  marketing:
-    series:
-    name: null
-    released:
-    rrp:
-      amount: null
-      currency: EUR
-  meta:
-    whiskybase_id: 229801
-    image:
-      url: https://static.whiskybase.com/storage/whiskies/2/2/9801/412136-big.jpg
-      source: whiskybase
 
 glen-grant-12-1970s:
   production:

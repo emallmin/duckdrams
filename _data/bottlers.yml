@@ -93,6 +93,13 @@ whisky-jury:
   kind: bottler
   country: Belgium
 
+asta-morris:
+  name: "Asta Morris"
+  wb_code: AM
+  kind: bottler
+  status: "Active"
+  country: Belgium
+
 james-eadie:
   name: "James Eadie"
   wb_code: JE

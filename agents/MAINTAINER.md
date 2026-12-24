@@ -75,7 +75,7 @@ bottle-id:
 ```
 
 - **`bottler:` empty means official bottling.** Keep it that way (no `distillery-bottling` pseudo-bottler for now). A value like `Distillery Bottling` is a Whiskybase-import artifact → blank it. Likewise display names (`Signatory Vintage`, `Douglas Laing`, `Caskhound`) are import artifacts → map to the bottler id. New bottles keep arriving with these; run `agents/check_refs.py` after every pull.
-- Bottler abbreviations in ids: `sv` Signatory Vintage, `mmd`/`mm` Murray McDavid, `pst` Thompson Bros, `tbwc` That Boutique-y, `mom` Master of Malt, `bbr` Berry Bros, `bwh` Brühler Whiskyhaus, `twj` The Whisky Jury, `nss` North Star, `eld` Elixir, `ch`/`chwh` Chorlton, `ca` Cadenhead's, `gm` G&M, `dl` Douglas Laing, `hl` Hunter Laing, `ad` Adelphi, `je` James Eadie, `dt` Duncan Taylor, `jw` Jack Wiebers, `wm` Wilson & Morgan, `mos` Malts of Scotland.
+- Bottler abbreviations in ids: `sv` Signatory Vintage, `mmd`/`mm` Murray McDavid, `pst` Thompson Bros, `tbwc` That Boutique-y, `mom` Master of Malt, `bbr` Berry Bros, `bwh` Brühler Whiskyhaus, `twj` The Whisky Jury, `nss` North Star, `eld` Elixir, `ch`/`chwh` Chorlton, `ca` Cadenhead's, `gm` G&M, `dl` Douglas Laing, `hl` Hunter Laing, `ad` Adelphi, `je` James Eadie, `dt` Duncan Taylor, `jw` Jack Wiebers, `wm` Wilson & Morgan, `mos` Malts of Scotland, `am` Asta Morris. Official Diageo Special Releases: `-sr<year>`.
 
 ### 3.2 `producers.yml`
 
@@ -212,6 +212,11 @@ Intended post categories (comment in `_pages/categories.md`): Review, Blind revi
   - `bottlers.yml: vintage-malt-co` has `kind: Blender`.
   - One bottle has a stray top-level `released: { rrp }` block; one review uses `comments.before reveal` (space instead of underscore → won't render).
   - `drafts/_2026-09-30-autumn-black-box copy.md` duplicates the published post.
+- Found and fixed 2026-12-24: duplicate top-level keys (the ghost-safari quintet twice in
+  `reviews.yml`, `islay-10-mom` twice in `bottles.yml`; fixed by the owner); `littlemill`,
+  `rosebank`, `millburn` lacked `category`/`class` and dropped out of the index (fixed). **PyYAML
+  silently keeps the last copy of a duplicate key and `check_refs.py` doesn't catch it**: a
+  duplicate-key check would be a cheap addition **(?)**.
 
 Ask the owner before fixing these; some may be deliberate.
 
@@ -232,3 +237,4 @@ Ask the owner before fixing these; some may be deliberate.
 - **2026-12-23**: Started porting old-blog posts. Created `agents/PORTER.md` and `agents/old_blog.py` (the old blog's REST API is fetchable, unlike WB). Trial port of "Jura, again": 4 bottles + 4 reviews added, post rewritten, index and bookmarklet regenerated. Bottle images are stopgap old-blog URLs (`source: old-blog`). After the owner's feedback: PORTER.md rules updated; `pull_info.py` now takes file arguments (any filename, id from the canonical link) and `-o`, and is importable (`keep_raw=True`); `old_blog.py fetch` includes saved WB pages; `agents/port_cache/` added to `.gitignore`. Set `permalink: /:year/:month/:day/:title/` in `_config.yml` (post URLs no longer contain categories; the old blog used the same pattern; all links between posts use `post_url`/`relative_url`, so they follow).
 - **2026-12-23**: Ported "Waiter, there's a fly in my Balmenach!" (see PORTER.md log). Added producer `balmenach`. `distilleries.py` made cwd-independent and run: 58 producers that had no page got one (existing 64 unchanged).
 - **2026-12-24**: Ported "Three Indris" (see PORTER.md log). Added producers `piccadily` + line `indri`, country India (`categories.yml` + hand-written TOC in `_pages/review-index.md`). Noticed: Taiwan/The Netherlands index sections are empty because `kavalan`/`zuidam` say `World Whisky` (§7). `old_blog.py fetch` timed out once at the proxy; a retry worked.
+- **2026-12-24** (later): Ported three June 2025 posts (Ghost Safari: Colebank Dhu, Maggie, Glorious Glen Elgin) with three parallel subagents that wrote proposals to `agents/port_cache/`, merged by the supervisor (workflow in PORTER.md §7). Added 5 bottles, 8 reviews, producer `glen-elgin`, bottler `asta-morris`; index, bookmarklet and distillery pages regenerated. Moved 8 WB pages the owner had saved in `agents/` to `agents/port_cache/`. New known issues in §7 (duplicate keys, producers without category).

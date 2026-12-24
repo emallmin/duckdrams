@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-24 (third port: "Three Indris").
+Last updated: 2026-12-24 (ports 4–6, the first done by parallel subagents: §7).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -75,6 +75,35 @@ Per bottle, a WP group block:
   single malt`). `Type` isn't stored anywhere (the producer gives category/class), so ignore
   it, but mention it in the report.
 
+### 3.2 "Emoji spec lines / stoplight table" format (seen 2025-06)
+
+Per bottle, a WP group block:
+- `h2` heading `St. Magdalene | 18yo (1964) | 40% |Gordon & MacPhail` (distillery | age (vintage) |
+  ABV | bottler).
+- Spec lines with emoji labels, each emoji on its own line followed by its value: 🌐 type (ignore,
+  as in §3.1), 🪵 cask, 🔆 bottling info (e.g. "unchillfiltered"), 💲 price/availability,
+  🔗 Whiskybase link. "no info" means nothing stated → leave the field empty.
+- Italic sample line → `sample_context.desc`.
+- `### 🗒️ Tasting notes` with italic sub-labels *Nosing* / *Sipping* → `nosing` / `sipping`
+  directly (no splitting needed). `intro` empty.
+- `### 💭 Comments` → `comments` (several paragraphs joined with `<br><br>`).
+- A table: labels Deliciousness / Fun factor / Value for money / **Punchline**, then the values in
+  the same order (the sheet prints all labels first, then all values). Optionally a big ❤️
+  paragraph below the table. Map to `stoplight-2024`, see §5.
+- **The sheet's "grade labels (bold text)" line is wrong for this format**: it pairs "Punchline"
+  with the first row of dots. Read the rows from the Text block.
+
+### 3.3 "Bullet spec line / Nosing / Sipping / Overall" format (seen 2025-06, Glen Elgin)
+
+Variant of §3.2 a few weeks later:
+- Heading `Glen Elgin • 24yo (1995) • 49.1% • Asta Morris`.
+- **One spec line joined by "•"**: type • cask • [bottling info] • price/availability • `WB🔗`.
+- Italic sample line ("Tasting notes from a 5cl sample bottle over two sittings") →
+  `sample_context.desc` verbatim.
+- Bold headings **Nosing**, **Sipping**, **Overall**; Nosing/Sipping may open with an italic
+  one-line summary, kept as `<em>…</em>` inside the field. Overall → `comments`.
+- Same stoplight table and optional ❤️ as §3.2.
+
 ## 4. Bottles (`_data/bottles.yml`)
 
 - Key: `<distillery>-<age>-<bottler abbrev>` (MAINTAINER §3.1); for official bottlings,
@@ -106,6 +135,14 @@ Per bottle, a WP group block:
   original filename. The owner has OK'd this stopgap.) Don't leave
   `image:` with an empty `url`: `review.html` then renders a broken `<img>`.
 - Old posts sometimes link a "comparable batch" on WB. Use that id, with a comment.
+- Some bottles were entered from WB before their post was ported (e.g. the 2025 ghost-safari
+  ones). The sheet then says "ALREADY IN bottles.yml": compare, don't re-add.
+- Official Diageo Special Releases: key `<distillery>-<age>-sr<year>` (`glen-elgin-18-sr2017`),
+  `bottler:` empty, `series: Diageo Special Releases <year>`.
+- No cask-number field: put the cask number in a comment on `batching:` (or in `cask:` if no
+  cask type is known). WB "Size" can list several sizes ("700 ml 750 ml"): pick one, `# check!`.
+- WB sometimes files a distillery under a brand name (St. Magdalene as "Linlithgow"; the WB
+  slug then says `linlithgow-…`). Use the distillery producer and mention the brand.
 
 ## 5. Reviews (`_data/reviews.yml`)
 
@@ -138,7 +175,12 @@ Per bottle, a WP group block:
   | 2025 | `onlyheart-2025`, `multidim-2025` | |
 
   The scoring-explanation posts (2023-05-23, 2023-09-14, 2023-10-12, 2024-08-11) are the
-  sources of truth for these. `❤️ Personal Favourite` → add `heart: yes`. If the old review has
+  sources of truth for these. `❤️ Personal Favourite` → add `heart: yes`.
+  **`stoplight-2024` fields** (2024-08 – 2025-06 at least): `deliciousness`, `fun_factor`, `value`
+  as quoted dot strings copied verbatim (`"⚫🟡🟢"`; `value: ""` when the post says N/A),
+  `punchline` as written, `mark: "❤️"` only when a ❤️ is shown under the table (else `mark:`
+  empty). No `heart:` key (`review.html` already reads `mark`). Example: the 2025-05-31 Jury
+  reviews (`glenrothes-36-twj` …). If the old review has
   no grade label at all (the owner sometimes withheld one on purpose), keep the system and leave
   `score:` empty with a comment saying why.
 - **New producers**: when the producer isn't in `producers.yml` (the sheet's NOTE says so), add
@@ -203,10 +245,22 @@ Per bottle, a WP group block:
 ## 7. Running many posts (subagents)
 
 - `bottles.yml` and `reviews.yml` are shared, hand-edited files. Parallel agents editing them
-  will conflict. Suggested split **(?)**, not yet tried:
-  subagents only *propose*: they write `agents/port_cache/<slug>.bottles.yml`,
-  `<slug>.reviews.yml`, `<slug>.post.md`, `<slug>.notes.md`; one session then merges them
-  into `_data/` and `_posts/` serially, then runs check_refs/make_index/make_bookmarklet once.
+  will conflict. **Tried 2026-12-24 with 3 posts, worked well:**
+  1. The supervisor runs `old_blog.py fetch` for each post first (one file per call; it takes
+     only one argument), so the subagents start from finished sheets.
+  2. Each subagent reads MAINTAINER/PORTER + its sheet, must not touch `_data/`, `_posts/`,
+     `_pages/`, `_includes/` or the docs, and runs no generators. It writes to
+     `agents/port_cache/`: `<slug>.bottles.yml`, `<slug>.reviews.yml`, `<slug>.producers.yml`,
+     `<slug>.bottlers.yml` (only if needed), `<slug>.post.md`, `<slug>.notes.md` (the report,
+     plus drafts for PORTER §3/§8). Each YAML entry is preceded by `# insert after: <key>`, and
+     the subagent validates its YAML and key references itself.
+  3. The supervisor reviews the files and merges them serially with a small script that strips
+     the `# insert after` lines and inserts each block before a unique anchor line. Then it runs
+     check_refs / make_index / make_bookmarklet (/ distilleries.py) once, updates the docs, and
+     relays the notes to the owner.
+  Tell each subagent about posts going to the same spot (e.g. consecutive dates), so it knows
+  the merge order. `bottles.yml` and `reviews.yml` are grouped by post in date order: give each
+  post its own `#---` section comment.
 - Port oldest posts first: later posts link back to earlier ones, and grading eras run in order.
 - The owner's bookmarklet pass on WB can be batched: collect all `source: old-blog` bottles
   (`grep -n "source: old-blog" _data/bottles.yml`) and do them in one sitting.
@@ -218,6 +272,9 @@ Per bottle, a WP group block:
 | 2026-12-23 | 2023-09-30-jura-again | Trial port. 4 bottles (jura-30-wf, jura-28-lt, jura-8-pure-malt, jura-24-mmd), 4 reviews, categorical-2023. Images from the old blog as a stopgap. Header uploaded by owner as `jura-again.jpeg`. Owner feedback afterwards → rules on typos, tags/categories, WB pages, links in review text (all above). Tags switched to `["Old blog"]`. |
 | 2026-12-23 | 2023-10-08-waiter-theres-a-fly-in-my-balmenach | 4 bottles (balmenach-13-hl, -10-lt, -10-glmo, -18-dl), all from saved WB pages (WB images). New producer `balmenach`. First body gallery (2 fly photos, WP gallery → theme gallery). LT review deliberately ungraded. Old heading said Hunter Laing for the DL 18yo. |
 | 2026-12-24 | 2023-10-11-three-indris | 3 bottles (indri-trini, indri-5-2017, indri-7-2015), all from saved WB pages. New producers `piccadily` (distillery) + `indri` (line); new country India in `categories.yml` and the index TOC. Two dated tastings of the Trini in one review (§3.1 variant). All three `categorical-2023` "Worthwhile and enjoyable ✔️" (post is one day before the 2023-10-12 revision). |
+| 2026-12-24 | 2025-06-01-ghost-safari-colebank-dhu | Subagent port. First §3.2 format. 3 bottles already in bottles.yml (rosebank-1983-sv, coleburn-1983-sv, dallas-dhu-1981-sv; match WB), 3 reviews, stoplight-2024, no hearts. Found: `rosebank` producer lacks category/class (drops from the index). |
+| 2026-12-24 | 2025-06-18-maggie | Subagent port, §3.2 format. 3 bottles (st-magdalene-1964-gm, -1981-gm, -1982-sv) from saved WB pages. ❤️ on the 1981. 1981 age 18 from the post (WB: no stated age). SV is "Linlithgow" on WB. |
+| 2026-12-24 | 2025-06-21-glorious-glen-elgin | Subagent port, first §3.3 format. 2 bottles (glen-elgin-18-sr2017, glen-elgin-24-am) from saved WB pages. New producer `glen-elgin`, new bottler `asta-morris` (AM). ❤️ on the AM. Punchline "Glourious" kept verbatim. |
 
 ## 9. Known quirks
 
@@ -227,6 +284,9 @@ Per bottle, a WP group block:
 - Old internal links use the old slug; `old_blog.py` maps them through the old URL stored
   in each placeholder (exact), else through the new filename slug, else a unique date (flagged).
 - WP inserts `&nbsp;` and trailing spaces; the script normalises them.
+- The owner sometimes saves WB pages into `agents/` instead of `agents/port_cache/`;
+  `old_blog.py` only looks in `port_cache/` and `pull_info/`. Move them before fetching.
+- `old_blog.py fetch` takes one placeholder per call (extra arguments are silently ignored).
 - WB pages saved from Windows come with `<file>:Zone.Identifier` companions (download marks).
   They're harmless and ignored by the scripts (git-ignored with the rest of `port_cache/`).
 - WP image filenames can be wrong (the LT Balmenach photo was named `balmenach_10_hl.jpg`). Trust

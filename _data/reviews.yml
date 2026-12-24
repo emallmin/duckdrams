@@ -2827,10 +2827,240 @@ laphroaig-32-twj:
     grade:
       system: stoplight-2024
       deliciousness: "⚫⚫🟢"
-      fun_factor: "⚫🟢"
+      fun_factor: "⚫⚫🟢"
       value: ""
       mark: ❤️
       punchline: King Frog
+
+#---- Ghost safari: Colebank Dhu
+
+rosebank-1983-sv:
+  bottle: rosebank-1983-sv
+  date: 2025-06-01
+  post: ghost-safari-colebank-dhu
+  market_context:
+    availability: Very rare; estimated €500 at auction
+    estimated_price:
+      amount: 500
+      currency: EUR
+  sample_context:
+    desc: from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Caramel notes, like cola sauce, brown sugar, and some orange and strawberry, and some floral notes, against wood and greased leather.
+    sipping: >
+      Texture like a quite oily dram, but diluted. The flavours arrive with a delay but in force: milk chocolate, almond macaroon, figs, leather, with warming spiciness. Very long finish.
+    comments: >
+      Nice, old-school sherry profile, perhaps making the Rosebank floral notes less noticeable. A tad higher strength and we’d be home.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡🟢"
+      value: ""
+      mark:
+      punchline: Sherry-forward Rosie
+
+coleburn-1983-sv:
+  bottle: coleburn-1983-sv
+  date: 2025-06-01
+  post: ghost-safari-colebank-dhu
+  market_context:
+    availability: €250 at auction
+    estimated_price:
+      amount: 250
+      currency: EUR
+  sample_context:
+    desc: from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Intense vanilla, some green notes (grass, unripe fruit), floral notes, liquorice, and a bit lactic.
+    sipping: >
+      On the sweet side, with a slight bitter grassiness, and at first a bit flat, but then kicks into gear in the development: maltiness, shortbread, perhaps some pears and waxy orchard fruit, and smoked ham (no peat, though).
+    comments: >
+      The nose and early palate aren’t too interesting, a bit flat even, but then there’s quite an interesting development. Makes me really interested to try a slightly older cask-strength version.<br><br>It’s interesting to see how different people’s opinions are. One blogger says “<em>Wow. This is the best Speyside I’ve ever had, if for no other reason than I doubt I’ll ever come across some of these flavours ever again.</em>” giving it a 90 score. Another says “<em>an immediate and unstoppable floral element appears that quickly goes into overdrive towards soap. By the second sip, you are ready to blow bubbles. Yikes!</em>” giving it a scathing 73. Me, I’m somewhere in between.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫🟡🟢"
+      value: "⚫⚫⚫"
+      mark:
+      punchline: Dividing opinions, and noses
+
+dallas-dhu-1981-sv:
+  bottle: dallas-dhu-1981-sv
+  date: 2025-06-01
+  post: ghost-safari-colebank-dhu
+  market_context:
+    availability: ~€250 at auction
+    estimated_price:
+      amount: 250
+      currency: EUR
+  sample_context:
+    desc: from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Lots of ripe yellow fruits (apples, mangoes, lemons), some dunnage, Portuguese egg tart, a waxy note lingers in the empty glass.
+    sipping: >
+      In line with the nose, with delicious yellow fruits and wine gums, primarily, some vanilla, and a hint of leather, tobacco, chilli and spice.
+    comments: >
+      I really like the nose, and the palate makes it quaffable. Happy that my second round of Dallas Dhu did not end in disappointment.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: ""
+      mark:
+      punchline: If at first you fail, try again
+
+#---- Maggie
+
+st-magdalene-1964-gm:
+  bottle: st-magdalene-1964-gm
+  date: 2025-06-18
+  post: maggie
+  market_context:
+    availability: €720 in the last auction
+    estimated_price:
+      amount: 720
+      currency: EUR
+  sample_context:
+    desc: from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Orange peel and apples, with a floral note as well as some liquorice. Thereto caramel / brown sugar, leather and vague musky/meaty and dusty notes.
+    sipping: >
+      Sweet, round and rich, with malty notes, caramel, candied orange and milk chocolate, a dash of baking spices, and some smoky and woody undertones. A hint of the old-bottle “cardboard” note, growing stronger towards the end of the dram. Dried, sweet fruits (sultanas, gooseberries) in the relatively long finish.
+    comments: >
+      Not very complex, but well-balanced and a well-integrated sherry profile. It certainly exceeds the expectations I would have of almost any modern 18yo at 40%, but seriously, the 91.43 score with 100 votes on Whiskybase can’t be taken at face value. Though the whisky guru Serge gave it a whopping 92, waxing lyrical about shoe polish and metallic notes. Doesn’t at all sound like we drank the same thing…
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡🟢"
+      value: ""
+      mark:
+      punchline: 60s success
+
+st-magdalene-1981-gm:
+  bottle: st-magdalene-1981-gm
+  date: 2025-06-18
+  post: maggie
+  market_context:
+    availability: ~€350 at auction last year
+    estimated_price:
+      amount: 350
+      currency: EUR
+  sample_context:
+    desc: from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Bright lemons, and some tropical and orchard fruit, turning towards lightly funky fermentation notes, along with heaps of grass and some flowers, shortbread, and even a coastal saltiness. And soot, to boot. Plenty going on and it comes together really nicely.
+    sipping: >
+      A well-balanced brine of sweet, salty and umami; oily texture, and I couldn’t really tell the ABV is so low. Lots of honey, perhaps glazed ham, orchard fruits, and a bit of smokiness.
+    comments: >
+      The nose is like a fusion of tropical-fruity-and-funky malts like Craigellachie and Springbank with floral or grassy malts like Rosebank, Tullibardine, Teaninich… and briny and coastal like a Clynelish. Very good! Here, I think we can legitimately talk 90 points but on Whiskybase it’s got 85.40 with 17 votes. One of the best drams this year! If this was something modern and not exorbitantly priced, I would for sure get a bottle or two. Actually, something like this bottle is what I’d like to have as the “house dram”.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫⚫🟢"
+      value: ""
+      mark: "❤️"
+      punchline: My house malt (if only!)
+
+st-magdalene-1982-sv:
+  bottle: st-magdalene-1982-sv
+  date: 2025-06-18
+  post: maggie
+  market_context:
+    availability: estimated €300+ at auction
+    estimated_price:
+      amount: 300
+      currency: EUR
+  sample_context:
+    desc: from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Citrus, green apple, and other “green” notes of grass and rather unripe fruits, with some glue. More towards the sweeter side there’s some cotton candy, vanilla, coffee, and a quite clear cardamom note. A lot of minerality and soot.
+    sipping: >
+      Towards the salty, sour side and at most medium-sweet. There’s a decisive, though not intrusive bitterness too, in a herbal and medicinal kind of way; this is the main direction of the flavours, adding also some unripe stone fruits, paraffin, and sootiness.
+    comments: >
+      The reviews on this one are quite cool: 82.92 with 15 votes on WB. It is much more austere than the other two, but also the most unique. I quite like it, especially as a malt to analyse. It’s not unlike a young Ben Nevis.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫🟡🟢"
+      value: ""
+      mark:
+      punchline: Bitter Aunt Maggie
+
+#--glorious Glen Elgin ---------------------------
+
+glen-elgin-18-sr2017:
+  bottle: glen-elgin-18-sr2017
+  date: 2025-06-21
+  post: glorious-glen-elgin
+  market_context:
+    availability: ~€250 online
+    estimated_price:
+      amount: 250
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle over two sittings
+    blind: no
+  review:
+    intro:
+    nosing: >
+      <em>Floral, fruity, and custardy, with some exotic elements</em>. There is grassiness and flowers, lemon grass, fruits in the form of conserved pears and mild banana, some white wine, honey, and pudding, as well as nuts, a drop of sesame oil, a tiny hint of grilled, fatty meat, and some oakiness towards the end. Very juicy and summery, and I really enjoy it.
+    sipping: >
+      <em>Juicy oak with lots of sweet pear.</em> Sweet palate with substantial mouthfeel, some bitterness adds structure. Flavourwise, leans heavily on the pear aromas (“Piggelin” ice cream), and throw in some winegums too. But it is yummy. Some mild leather and tobacco notes whizz past.
+    comments: >
+      Really tasty, fruity, oak juice, but less special than other vintage GEs.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫🟡🟢"
+      value: "🔴🟡⚫"
+      mark:
+      punchline: Piggelin
+
+glen-elgin-24-am:
+  bottle: glen-elgin-24-am
+  date: 2025-06-21
+  post: glorious-glen-elgin
+  market_context:
+    availability: €145 but now sold out
+    estimated_price:
+      amount: 145
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from the last two drams of a 70cl bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Crisp, grassy, fruity and singular. It has a particular floral aroma that I’ve only experienced in another 1995 Glen Elgin cask — I could spot it in a blind tasting with any other whisky I ever had. The best I can do to describe it is to list various things: elderflower, cracked coriander, grass, clementines, pina colada, granny smith apples, trace of minerality. This nose touches me deeply.
+    sipping: >
+      More than medium sweet, with engagement from a grassy bitterness that just brings the palate to life. Malty, even a bit toasty/smoky, and lots of juicy oak.
+    comments: >
+      This is <em>my</em> whisky.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫🟡🟢"
+      value: "⚫⚫🟢"
+      mark: ❤️
+      punchline: Glorious Glen Elgin
 
 #--unleash Clynelish ---------------------------
 
@@ -3577,137 +3807,6 @@ glenfarclas-31-fmcd:
       system: "Legacy"
       score: ###
 
-#---- safari quintet
-
-rosebank-19-dl:
-  bottle: rosebank-19-dl
-  date: 2026-05-03
-  post: ghost-safari-blind-quintet
-  market_context:
-    availability: ###
-    estimated_price:
-      amount: ###
-      currency: ###
-  sample_context:
-    desc: from a 2cl sample bottle
-    blind: yes
-  review:
-    intro: null
-    nosing: >
-      Quite gingery and peppery, but otherwise fruit-drive, with orchard fruits like apples and pears, some melon. Some coffe beans, and fresh cream.
-    sipping: >
-      Sweet, full-bodied and densely flavoured along the lines of the nose: dried peach and mango to the fore, then lots of spicy oak and considerable grassiness; the pepperiness of a virgin olive oil. Rather savoury, umami-laden, actually, but in fruity and malty way; it's a very "clean" profile, though some mildly leathery notes are hinted at in the finish, and just a bit bitter.  
-    comments:
-      before_reveal: >
-        All the signs of a 20 or even 30yo "slow matured" Speyside or Lowland whisky. I'd go for a mellow (possibly refill) sherry cask, though it could be ex-bourbon. I'm very partial to that profile, and this is a delicious dram, though no where near the upper echelons; the pepperiness is a bit much, and there really is rather little otherwise distinctive about this within the old & slow category.
-
-        I'm hoping it's not the Littlemill, because I'm hoping for one that will melt my heart, and this one doesn't. Could be Rosebank.
-      after_reveal:
-    grade:
-      system: "three-tier-2026"
-      score: ###
-
-banff-23-imcl:
-  bottle: banff-23-imcl
-  date: 2026-05-03
-  post: ghost-safari-blind-quintet
-  market_context:
-    availability: ###
-    estimated_price:
-      amount: ###
-      currency: ###
-  sample_context:
-    desc: from a 2cl sample bottle
-    blind: yes
-  review:
-    intro: null
-    nosing: >
-      Sweet nose, cola sauce, honey, fruit-tea, polished hardwood. A slightly musty-sour Oloroso sherry note.
-    sipping: >
-      Balanced profile, with sweetness, oily texture, and soft smokiness but not overtly peated. Toasted bread with butter and marmalade, dried fruits like prunes and apricots, and toasted and sugared almonds. Drier and a bit bitter, even herbal, in the early-mid finish, but in the long run settles on oily and toasted.  
-    comments:
-      before_reveal:
-        Great old dram. I would have to guess Banff or Millburn.
-      after_reveal:
-    grade:
-      system: "three-tier-2026"
-      score: ###
-
-littlemill-16-mmd:
-  bottle: littlemill-16-mmd
-  date: 2026-05-03
-  post: ghost-safari-blind-quintet
-  market_context:
-    availability: ###
-    estimated_price:
-      amount: ###
-      currency: ###
-  sample_context:
-    desc: from a 2cl sample bottle
-    blind: yes
-  review:
-    intro: null
-    nosing: >
-      Well-integrated nose with confectionary and fruity themes: ginger ale, orange marmalade, pecan nut pie, a little banana. Not heavily vanilla-laden, though. A little seaside air to add.
-    sipping: >
-      Very silky and luxurious texture; boozy and prickly elements are thankfully restrained. Pancakes with maple syrup, orange chocolate, and old-school sherry armoas of leather arm couch, rancio, and somwhere a fragrant cigar is fuming. More tropical fruits; dried mango and the like in the late finish.  
-    comments:
-      before_reveal: >
-        This is very close to the archetype of a well-matured old-school single malt. Say around 25 years, perfectly integrated sherry cask. Alcohol could be anywhere from 43-50%, but whatever it is, is just where it should be. I did not add any water. There is really nothing bad to say about this whisky. Though if it is close to an archetype, it is also not very unique, but not every whisky needs to be. Maybe Banff or Millburn?
-      after_reveal: 
-    grade:
-      system: "three-tier-2026"
-      score: ⁎⁎
-
-millburn-17-sv:
-  bottle: millburn-17-sv
-  date: 2026-05-03
-  post: ghost-safari-blind-quintet
-  market_context:
-    availability: ###
-    estimated_price:
-      amount: ###
-      currency: ###
-  sample_context:
-    desc: from a 2cl sample bottle
-    blind: yes
-  review:
-    intro: null
-    nosing: >
-      Citric or even a bit lactic on first contact. Green grapes (not quite ripe), chalk and minerality, and (oh yes!) there is beeswax, and some vanilla.
-    sipping: >
-      Full-bodied, slightly sour and medium sweet, with grilled pineapple, honey glaze, and well-integrated voluminous peat, and a drying finish. Not meaty, ashy, or iodine, though!
-    comments:
-      before_reveal: >
-        <em>Completely</em> blindly, I would have placed a lot of money on Bowmore. This is unquestionably the Brora of the bunch. It's very delicious, it's flawless, I'd lap up a bottle of this in no time. But is it the Brora to end all Broras? I think not. That is, I'm not floored, even though I'm purring.  
-    grade:
-      system: "three-tier-2026"
-      score: ⁎
-
-brora-21-lombard:
-  bottle: brora-21-lombard
-  date: 2026-05-03
-  post: ghost-safari-blind-quintet
-  market_context:
-    availability: ###
-    estimated_price:
-      amount: ###
-      currency: ###
-  sample_context:
-    desc: from a 2cl sample bottle
-    blind: yes
-  review:
-    intro: null
-    nosing: >
-      Fresh, rather grassy, some citrus zest and passion fruit curd, touch of hessian or perhaps dunnage. After a moment I start noticing more floral impressions, like lavender.
-    sipping: >
-      Very muscular spirit, with authority of age. Malty, with savoury parmesan cheese, crunchy pear, toasty, borderline smoky notes, strong nuttiness, but also grassy/herbal. Upon swallowing there is this blooming tobacco. Very complex.   
-    comments:
-      before_reveal: >
-        I'm a bit confused, because I can't quite make up my mind whether this is peated or not. Old bourbon cask. I'm guessing this is the Rosebank.
-    grade:
-      system: "three-tier-2026"
-      score: ⁎⁎
 
 #----- Chorlton
 
