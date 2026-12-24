@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-24 (ports 7–9, second subagent batch; merge script `agents/merge_port.py`, §7).
+Last updated: 2026-12-25 (de-quirked `old_blog.py`: multi-fetch, aliases, WB pages in `agents/`).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -208,8 +208,8 @@ Variant of §3.2 a few weeks later:
     company/distillery plus a `kind: line` entry for the brand (`indri` → `piccadily`), as with
     `ledaig` → `tobermory`. Bottles point at the line, so the header reads "Indri …" and the
     index "Piccadily: Indri …".
-  - **New World Whiskey country**: add `- type: country` to `categories.yml` (World Whiskey
-    items) **and** add the link by hand to the TOC in `_pages/review-index.md` (line
+  - **New World Whisky country**: add `- type: country` to `categories.yml` (World Whisky
+    items; category string `World Whisky` since 2026-12-25) **and** add the link by hand to the TOC in `_pages/review-index.md` (line
     "Sweden, Denmark, …"); the TOC isn't generated. The anchor is the slug of the name (`#india`).
 
 ## 6. The post file
@@ -263,8 +263,8 @@ Variant of §3.2 a few weeks later:
 
 - `bottles.yml` and `reviews.yml` are shared, hand-edited files. Parallel agents editing them
   will conflict. **Tried 2026-12-24 with 3 posts, worked well:**
-  1. The supervisor runs `old_blog.py fetch` for each post first (one file per call; it takes
-     only one argument), so the subagents start from finished sheets.
+  1. The supervisor runs `old_blog.py fetch` for all posts first (it takes several placeholders
+     in one call since 2026-12-25), so the subagents start from finished sheets.
   2. Each subagent reads MAINTAINER/PORTER + its sheet, must not touch `_data/`, `_posts/`,
      `_pages/`, `_includes/` or the docs, and runs no generators. It writes to
      `agents/port_cache/`: `<slug>.bottles.yml`, `<slug>.reviews.yml`, `<slug>.producers.yml`,
@@ -305,15 +305,15 @@ Variant of §3.2 a few weeks later:
 
 ## 9. Known quirks
 
-- `status`: three 2023-03-23 posts don't match (old slugs `goodbye-to-a-well-aged-friend-linkwood-24yo`,
-  `ben-nevis-bottle-kill`, `trio-of-old-grain-…`). They are already ported under shorter
-  slugs; three posts on one date defeat the date fallback.
+- Three 2023-03-23 posts were ported under shorter slugs, and three posts on one date defeat the
+  date fallback. `old_blog.py` maps them through its `ALIASES` table (old slug → new stem). Add
+  other such cases there.
 - Old internal links use the old slug; `old_blog.py` maps them through the old URL stored
   in each placeholder (exact), else through the new filename slug, else a unique date (flagged).
 - WP inserts `&nbsp;` and trailing spaces; the script normalises them.
-- The owner sometimes saves WB pages into `agents/` instead of `agents/port_cache/`;
-  `old_blog.py` only looks in `port_cache/` and `pull_info/`. Move them before fetching.
-- `old_blog.py fetch` takes one placeholder per call (extra arguments are silently ignored).
+- The owner sometimes saves WB pages into `agents/` instead of `agents/port_cache/`.
+  `old_blog.py` finds them there too, and prints a note asking you to move them to `port_cache/`.
+- New bottles: `batching: single-cask` / `small-batch` (hyphens) and an integer `size` (MAINTAINER §3.1).
 - WB pages saved from Windows come with `<file>:Zone.Identifier` companions (download marks).
   They're harmless and ignored by the scripts (git-ignored with the rest of `port_cache/`).
 - WP image filenames can be wrong (the LT Balmenach photo was named `balmenach_10_hl.jpg`). Trust

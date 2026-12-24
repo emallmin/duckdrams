@@ -225,10 +225,15 @@ caskhound:
 
 vintage-malt-co:
   name: The Vintage Malt Whisky Co Ltd.
-  kind: Blender
+  kind: bottler
   country: UK
 
 cask-wizard:
   name: The Cask Wizard
   kind: bottler
   country: Germany
+
+compass-box:
+  name: Compass Box
+  kind: bottler
+  country: UK

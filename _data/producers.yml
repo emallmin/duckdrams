@@ -1,9 +1,4 @@
 
-# Scotch Single Malt
-
-## Speyside
-
-
 convalmore:
   name: "Convalmore"
   kind: distillery
@@ -111,7 +106,7 @@ tullibardine:
   name: "Tullibardine"
   kind: distillery
   status: "Active"
-  region: "Highland"
+  region: "Highlands"
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
@@ -120,12 +115,10 @@ wolfburn:
   name: "Wolfburn"
   kind: distillery
   status: "Active"
-  region: "Highland"
+  region: "Highlands"
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
-
-## Highland
 
 loch-lomond:
   name: "Loch Lomond"
@@ -186,6 +179,7 @@ ben-nevis:
 ben-nevis-peated:
   name: "Ben Nevis"
   kind: line
+  distillery: ben-nevis
   status: active
   region: "Highlands"
   category: "Scotch Whisky"
@@ -220,8 +214,6 @@ ardnamurchan:
   owner: Adelphi # from the old post
   founded: 2014 # from the old post ("sits Ardnamurchan distillery since 2014")
 
-
-## Islay
 
 bruichladdich:
   name: "Bruichladdich"
@@ -345,7 +337,7 @@ caol-ila:
   region: Islay
   category: Scotch Whisky
   class: Single Malt
-  peated: no
+  peated: yes
 
 bunnahabhain:
   name: Bunnahabhain
@@ -413,6 +405,12 @@ great-northern-single-malt:
   distillery: great-northern
   kind: line
   class: Single Malt
+
+great-northern-single-pot-still:
+  name: "The Great Northern Distillery (Single Pot Still)"
+  distillery: great-northern
+  kind: line
+  class: Single Pot Still
 
 bushmills:
   name: Bushmills
@@ -679,15 +677,27 @@ thompson-bros-blended-malt:
   category: Scotch Whisky
   class: Blended Malt
 
-compass-box-bleded-malt:
+compass-box:
   name: Compass Box
   kind: blender
   country: Scotland
   category: Scotch Whisky
+
+compass-box-blend:
+  name: Compass Box
+  kind: line
+  distillery: compass-box
   class: Blended Scotch Whisky
+
+compass-box-blended-malt:
+  name: Compass Box
+  kind: line
+  distillery: compass-box
+  class: Blended Malt
 
 zuidam:
   name: Zuidam Distillery
+  kind: distillery
   country: The Netherlands
   category: World Whisky
   class: Single Malt
@@ -696,6 +706,7 @@ zuidam:
 
 kavalan:
   name: Kavalan
+  kind: distillery
   category: World Whisky
   class: Single Malt
   country: Taiwan
@@ -704,6 +715,7 @@ glasgow:
   name: The Glasgow Distillery Co.
   kind: distillery
   category: Scotch Whisky
+  class: Single Malt
   country: Scotland
   region: Lowlands
 
@@ -711,6 +723,7 @@ bladnoch:
   name: Bladnoch
   kind: distillery
   category: Scotch Whisky
+  class: Single Malt
   country: Scotland
   region: Lowlands
   peated: no
@@ -733,6 +746,7 @@ st-magdalene:
 glasgow-1770:
   name: Glasgow 1770
   kind: line
+  distillery: glasgow
   class: Single Malt
   region: Lowlands
 
@@ -876,6 +890,7 @@ clynelish:
   region: "Highlands"
   country: "Scotland"
   category: "Scotch Whisky"
+  class: "Single Malt"
 
 glenfarclas:
   name: Glenfarclas
@@ -884,6 +899,7 @@ glenfarclas:
   region: "Highlands"
   country: "Scotland"
   category: "Scotch Whisky"
+  class: "Single Malt"
 
 fettercairn:
   name: Fettercairn
@@ -892,6 +908,7 @@ fettercairn:
   region: "Highlands"
   country: "Scotland"
   category: "Scotch Whisky"
+  class: "Single Malt"
 
 ardbeg:
   name: Ardbeg
@@ -974,6 +991,7 @@ brora:
   region: "Highlands"
   country: "Scotland"
   category: "Scotch Whisky"
+  class: "Single Malt"
   style: peated
 
 #----
@@ -982,32 +1000,32 @@ teerenpeli:
   name: Teerenpeli
   kind: distillery
   country: Finland
-  category: World Whiskey
+  category: World Whisky
 
 smogen:
   name: Smögen
   kind: distillery
   country: Sweden
-  category: World Whiskey
+  category: World Whisky
 
 thy:
   name: Thy Whisky Distillery
   kind: distillery
   country: Denmark
-  category: World Whiskey
+  category: World Whisky
 
 stauning:
   name: Stauning
   kind: distillery
   country: Denmark
-  category: World Whiskey
+  category: World Whisky
 
 piccadily:
   name: Piccadily
   kind: distillery
   status: active
   country: India
-  category: World Whiskey
+  category: World Whisky
   class: Single Malt
   founded: 2010 # malt distillery commissioned 2010 (old post "Three Indris")
 
@@ -1021,7 +1039,7 @@ cotswolds:
   kind: distillery
   status: "Active"
   country: England
-  category: World Whiskey
+  category: World Whisky
   class: Single Malt
   founded: 2014
 
@@ -1044,6 +1062,7 @@ gortinore-irish:
   kind: blender
   country: Ireland
   category: Irish Whiskey
+  class: Blended Irish Whiskey
 
 fercullen:
   name: Fercullen
@@ -1082,6 +1101,13 @@ undisclosed-islay:
   kind: undisclosed
   country: Scotland
   region: Islay
+  category: Scotch Whisky
+  class: Single Malt
+
+undisclosed-single-malt:
+  name: Undisclosed Single Malt
+  kind: undisclosed
+  country: Scotland # check! assumed Scotch (tutti-frutti)
   category: Scotch Whisky
   class: Single Malt
 

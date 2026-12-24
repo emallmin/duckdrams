@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-24.
+Last updated: 2026-12-25.
 
 ---
 
@@ -74,6 +74,7 @@ bottle-id:
   meta:         { whiskybase_id, image: { url, source } }   # source: whiskybase | self
 ```
 
+- Value conventions (owner, 2026-12-25): `batching:` is `single-cask`, `small-batch` or empty (hyphens, not underscores); `size:` is an integer in ml (`700`, `30` for samples), no unit; reviews use `market_context.estimated_price`, never `price`. `pull_info.py` and the bookmarklet emit these spellings.
 - **`bottler:` empty means official bottling.** Keep it that way (no `distillery-bottling` pseudo-bottler for now). A value like `Distillery Bottling` is a Whiskybase-import artifact → blank it. Likewise display names (`Signatory Vintage`, `Douglas Laing`, `Caskhound`) are import artifacts → map to the bottler id. New bottles keep arriving with these; run `agents/check_refs.py` after every pull.
 - Bottler abbreviations in ids: `sv` Signatory Vintage, `mmd`/`mm` Murray McDavid, `pst` Thompson Bros, `tbwc` That Boutique-y, `mom` Master of Malt, `bbr` Berry Bros, `bwh` Brühler Whiskyhaus, `twj` The Whisky Jury, `nss` North Star, `eld` Elixir, `ch`/`chwh` Chorlton, `ca` Cadenhead's, `gm` G&M, `dl` Douglas Laing, `hl` Hunter Laing, `ad` Adelphi, `je` James Eadie, `dt` Duncan Taylor, `jw` Jack Wiebers, `wm` Wilson & Morgan, `mos` Malts of Scotland, `am` Asta Morris. Official Diageo Special Releases: `-sr<year>`.
 
@@ -83,7 +84,9 @@ Key = producer id. `kind` is one of:
 - `distillery` – has `category`, `class`, `region`, `country`, `status` (active/closed), `peated`, optional `owner`, `founded`, `style`.
 - `line` – a sub-brand/style of a distillery (e.g. `ledaig` → `tobermory`, `bruichladdich-unpeated` → `bruichladdich`). Has `distillery: <id>` and usually only `peated`/`style`; **category/class/region/country are inherited from the parent distillery** (logic in `category-class-country-region.html` and `make_index.py: resolve_cccr`). A distillery's page also lists its lines' reviews.
 - `blender` – blends/blended malts (e.g. `johnnie-walker-blend`, `tbwc-blended-grain`).
-- `undisclosed` – pseudo-producer (e.g. `undisclosed-islay`).
+- `undisclosed` – pseudo-producer (e.g. `undisclosed-islay`, `undisclosed-single-malt` for a Scotch single malt with no known region).
+- A line's parent may also be a `blender`: `compass-box` (blender) has lines `compass-box-blend` (Blended Scotch Whisky) and `compass-box-blended-malt` (Blended Malt); a line's own `class` overrides the parent's. Compass Box *single malts* keep the distillery as producer, with `bottler: compass-box` (owner, 2026-12-25).
+- `producers.yml` has no section comments any more (the old ones were outdated); entries are in no particular order.
 
 The `category`/`class`/`region`/`country` **strings must match `categories.yml` exactly** or the review silently falls out of the index. `status: closed` (any case) shows a 💀 in the review header.
 
@@ -93,7 +96,7 @@ Key = bottler id → `{ name, wb_code?, kind: bottler, status, country }`. `wb_c
 
 ### 3.4 `categories.yml`
 
-List of `type: category` items; each has `items` of `type: class` (Scotch, Irish, Eau-de-vie, Other) or `type: country` (World Whiskey). Scotch Single Malt further has `type: region` sub-items. Order here = order in the review index.
+List of `type: category` items; each has `items` of `type: class` (Scotch, Irish, Eau-de-vie, Other) or `type: country` (`World Whisky`, spelled so since 2026-12-25; anchor `#world-whisky`). Scotch Single Malt further has `type: region` sub-items. Order here = order in the review index.
 
 ### 3.5 `reviews.yml`
 
@@ -157,7 +160,7 @@ All work from any cwd unless noted; use the `whisky` env python.
 - **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery then age, `<br>` between producers, lines shown as `Distillery: Line`, hrefs via `review-href.html`, stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
   - Heading ids are slugs of the names; a repeated name gets its parent's slug as prefix (`irish-whiskey-single-malt`, `irish-whiskey-single-grain`). The TOC in `_pages/review-index.md` is hand-written: keep its anchors in sync when adding categories/classes/countries.
   - Lines whose `distillery:` is missing are sorted as "no distillery" (end of their section, no `Distillery:` prefix).
-- **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks review→bottle/post, bottle→producer/bottler, line→distillery, malformed/odd bottler entries, and `review.html` includes in `_posts/` pointing at unknown review ids. Run after data edits and pulls. Some hits are expected work-in-progress (reviews still in `reviews_draft.yml`, posts not yet published).
+- **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks duplicate keys at any level in all `_data` YAML files incl. `reviews_draft.yml` (with line numbers), that each review's resolved category/class/country/region matches `categories.yml` (i.e. the review lands in the index), review→bottle/post, bottle→producer/bottler, line→distillery, malformed/odd bottler entries, and `review.html` includes in `_posts/` pointing at unknown review ids. Run after data edits and pulls. Some hits are expected work-in-progress (reviews still in `reviews_draft.yml`, posts not yet published).
 - **Distillery pages**: `~/miniforge3/envs/whisky/bin/python distilleries.py` writes `_pages/distilleries/<id>.md` for every producer (overwrites; pure template output). Paths resolve from the script's location since 2026-12-23, so it runs from any cwd. Run it after adding producers.
 - **Legacy placeholder posts**: `_posts/make_post.py` reads `_posts/input.txt` (lines `YYYY-MM-DD "Title"`) and writes placeholder posts linking to the old blog.
 - **Whiskybase bookmarklet** (preferred way to make new bottle entries, added 2026-12-23): `agents/wb_bookmarklet.js` (source) → `agents/make_bookmarklet.py` (inserts producer/bottler names, bottle keys and WB ids from `_data/`, minifies) → `agents/wb_bookmarklet.html` (install page with a draggable link; open from Windows at `\\wsl.localhost\Ubuntu-20.04\home\mallmin\private\duckdrams\agents\wb_bookmarklet.html`). Clicking it on a WB bottle page shows a `bottles.yml` entry in a panel and copies it: key `<producer>-<age|vintage>-<WB bottler abbrev>`, names mapped to ids, `Distillery Bottling` → empty, icons → `natural_color`/`unchillfiltered`/`single_cask`, `# check!` comments where unsure, a warning if the WB id or key already exists, and commented skeletons for new producers/bottlers. **Rebuild after data changes** (the matching tables are baked in) and replace the bookmark. Source rules for the minifier: whole-line `//` comments only, and every statement ends with `;`. No JS runtime exists in the dev env, so test by opening a saved page from `pull_info/html_done/` in a browser and clicking the bookmark. Bottler matching order: WB name = `bottlers.yml` `name` (case/accents/"The" ignored) → WB code = `wb_code` → slug of WB name = bottler id; otherwise it proposes a new bottler (skeleton includes `wb_code`). The owner does **not** want the bookmarklet to get file-system access (it would be granted to whiskybase.com), so output stays panel + clipboard only.
@@ -198,26 +201,18 @@ Intended post categories (comment in `_pages/categories.md`): Review, Blind revi
 
 ## 7. Known issues / observations (not yet fixed)
 
-- `producers.yml`: `glasgow-1770` (line) has no `distillery:` (should presumably be `glasgow`); `zuidam`, `kavalan` have no `kind`; World category spelled `World Whisky` (zuidam, kavalan) vs `World Whiskey` in `categories.yml`; Glenfarclas region `Highlands` (normally Speyside); `caol-ila` is `peated: no`; `royal-brackla`/`tullibardine`/`wolfburn` sit under the Speyside comment but say Highland(s); `"Highland"` vs `"Highlands"` inconsistency (the index uses `Highlands`); `compass-box-bleded-malt` typo.
-- `bottles.yml`: `inchmurrin-23-lt` has `souce:` typo in `meta.image`; `jura-superstition` series "Supersition"; `size` sometimes `"700 ml"`; `batching` values mixed (`single_cask`, `small_batch`, `small-batch`, `small batch`, `Core Range`).
-- `reviews.yml`: some entries use `market_context.price` instead of `estimated_price`.
+Reviewed with the owner 2026-12-25; everything below is **deliberately left for now**, unless marked "open question".
+
+- **Expected `check_refs.py` hits** (owner's work in progress, leave alone):
+  - 5 G&M reviews (`tomatin-1964-gm`, `lochside-1965-gm`, `dallas-dhu-1972-gm`, `royal-lochnagar-1970-gm`, `port-ellen-1974-gm`) point to post `yesteryear-gm`, not written yet.
+  - Posts include reviews not yet in `reviews.yml`: `clynelish-12-tb` (clynelish-for-the-people), `tobermory-15-mos`, `tutti-frutti`, `laphroaig-10-ad` (autumn-black-box). Recent posts, not finished.
 - `distillery-index.md` bottler links point to non-existent pages (bottler pages = future task).
 - `index.html`: the disabled feature row is "commented out" with `<!-- … -->` *inside the YAML front matter*. YAML doesn't know HTML comments, so it parses as a junk key `<!-- feature_row`. Harmless, but `#` is the right way to comment there. The `intro:` key is still lorem-ipsum (unused).
-- After the 2026-12 merge (see `agents/check_refs.py` output):
-  - `craigellachie-23-wa` has `post: agentic-craigellachie`, but the file is `_posts/2026-10-07-agentic-cragellachie.md` (typo "cragellachie") → index link broken.
-  - 5 G&M reviews (`tomatin-1964-gm`, `lochside-1965-gm`, `dallas-dhu-1972-gm`, `royal-lochnagar-1970-gm`, `port-ellen-1974-gm`) point to post `yesteryear-gm`, which doesn't exist (yet?).
-  - Posts include reviews not in `reviews.yml`: `clynelish-12-tb` (clynelish-for-the-people), `tobermory-15-mos`, `tutti-frutti`, `laphroaig-10-ad` (autumn-black-box).
-  - `tutti-frutti` bottle has `producer: null`; `clynelish-not-a-blend-cb` has `bottler: compass-box` (no such bottler; producer list has `compass-box-bleded-malt`).
-  - `ben-nevis-peated` line lacks `distillery:` (presumably `ben-nevis`) → its reviews (e.g. `ben-nevis-7-sv-100proof`) sort separately from Ben Nevis in the index.
-  - `bottlers.yml: vintage-malt-co` has `kind: Blender`.
-  - One bottle has a stray top-level `released: { rrp }` block; one review uses `comments.before reveal` (space instead of underscore → won't render).
-  - `drafts/_2026-09-30-autumn-black-box copy.md` duplicates the published post.
-- Found and fixed 2026-12-24: duplicate top-level keys (the ghost-safari quintet twice in
-  `reviews.yml`, `islay-10-mom` twice in `bottles.yml`; fixed by the owner); `littlemill`,
-  `rosebank`, `millburn` lacked `category`/`class` and dropped out of the index (fixed). **PyYAML
-  silently keeps the last copy of a duplicate key and `check_refs.py` doesn't catch it**: a
-  duplicate-key check would be a cheap addition **(?)**.
-
+- `drafts/_2026-09-30-autumn-black-box copy.md` duplicates the published post.
+- `review-string.html` is unused and outdated (owner: leave it).
+- Deliberate, don't "fix": Glenfarclas `region: Highlands` (it markets itself as Highland). Lines named like their parent (`ben-nevis-peated`, `glenallachie-peated`, `compass-box-*`) show as "Ben Nevis: Ben Nevis" in the index.
+- A bottle may have several reviews with different review keys (e.g. `irish-21-tbwc` and `irish-whiskey-21-tbwc`, two tastings in two posts, one bottle). That's fine; don't "deduplicate" reviews.
+- The `irish-whiskey` pseudo-producer has no class and is currently unused.
 
 Ask the owner before fixing these; some may be deliberate.
 
@@ -240,3 +235,5 @@ Ask the owner before fixing these; some may be deliberate.
 - **2026-12-24**: Ported "Three Indris" (see PORTER.md log). Added producers `piccadily` + line `indri`, country India (`categories.yml` + hand-written TOC in `_pages/review-index.md`). Noticed: Taiwan/The Netherlands index sections are empty because `kavalan`/`zuidam` say `World Whisky` (§7). `old_blog.py fetch` timed out once at the proxy; a retry worked.
 - **2026-12-24** (later): Ported three June 2025 posts (Ghost Safari: Colebank Dhu, Maggie, Glorious Glen Elgin) with three parallel subagents that wrote proposals to `agents/port_cache/`, merged by the supervisor (workflow in PORTER.md §7). Added 5 bottles, 8 reviews, producer `glen-elgin`, bottler `asta-morris`; index, bookmarklet and distillery pages regenerated. Moved 8 WB pages the owner had saved in `agents/` to `agents/port_cache/`. New known issues in §7 (duplicate keys, producers without category).
 - **2026-12-24** (evening): Second subagent batch: Summer Nevises, Ardnamurchan, Black Box July (PORTER log). 18 bottles, 18 reviews; producers `ardnamurchan`, `benromach`, `raasay`, `cotswolds`; country England added to `categories.yml` and the index TOC. New `agents/merge_port.py` for the merge step. Index, bookmarklet, distillery pages regenerated (4 new pages). First ⭐ marks in `stoplight-2024` (stored in `mark:`, not displayed). Then updated the 18 bottles from WB pages the owner saved; no `source: old-blog` images remain in `bottles.yml`.
+- **2026-12-25**: Went through §7 with the owner. Owner fixed the Craigellachie post filename. Fixed: `World Whiskey` → `World Whisky` everywhere (categories, producers, TOC); `kind` for zuidam/kavalan; `distillery:` for `ben-nevis-peated`/`glasgow-1770`; Caol Ila peated; `Highland` → `Highlands`; removed outdated section comments in `producers.yml`; Compass Box restructured (parent + 2 lines + bottler, see §3.2; old `compass-box-bleded-malt` page deleted); new `undisclosed-single-malt` for `tutti-frutti`; `vintage-malt-co` kind; `souce`, "Supersition", stray `released`, `before reveal`; batching/size/price normalised (§3.1), plus 2 bottles with `small_batch` in `series:` moved to `batching:`. **Added class `Single Malt` to clynelish, glenfarclas, fettercairn, brora, bladnoch: 26 reviews had been missing from the index.** `check_refs.py`: duplicate-key + classification checks. `old_blog.py`: several posts per `fetch`, WB pages in `agents/` found too, aliases for the three 2023-03-23 posts. Index, distillery pages, bookmarklet regenerated.
+  Follow-up: class for `glasgow` (Single Malt) and `gortinore-irish` (Blended Irish Whiskey); new line `great-northern-single-pot-still` (Lady of Arms). Deleted the duplicate bottle `irish-whiskey-21-tbwc` (same WB id 274046); both of its reviews now use `irish-21-tbwc` (producer `tbwc-irish-whiskey`; release year and RRP copied over). Renamed `tullibaridine-malaga` → `tullibardine-malaga` (bottle, review, post include). `clynelish-10-eld` size 3 → 30; `benrinnes-15-eld-xmas` `outturn: yes` → `natural_color: yes`; "way string" → "way strong". `check_refs.py` is down to the expected work-in-progress hits.

@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 #     cask: #
 #   bottling:
 #     bottler: #
-#     batching: # single_cask, small_batch
+#     batching: # single-cask, small-batch
 #     abv: #
 #     outturn: #
 #     natural_color: #
@@ -142,7 +142,13 @@ def parse_whiskybase_html(filename, wb_id, keep_raw=False):
         elif label == "Bottled":
             data[wb_id]["bottling"]["bottling_date"] = value
         elif label == "Size":
-            data[wb_id]["bottling"]["size"] = value
+            m = re.match(r"\s*([\d.,]+)\s*(ml|cl|ltr|liter|litre|l)\b", value, re.I)
+            if m:
+                q = float(m.group(1).replace(",", "."))
+                u = m.group(2).lower()
+                data[wb_id]["bottling"]["size"] = round(q if u == "ml" else q * 10 if u == "cl" else q * 1000)
+            else:
+                data[wb_id]["bottling"]["size"] = value + " # check!"
         elif label == "Added on":
             data[wb_id]["marketing"]["released"] = value + " # check!"
         elif label == "Bottling series":
@@ -161,7 +167,7 @@ def parse_whiskybase_html(filename, wb_id, keep_raw=False):
             if "non-chill" in title or "non chill" in title:
                 data[wb_id]["bottling"]["unchillfiltered"] = True
             if "single cask" in title:
-                data[wb_id]["bottling"]["batching"] = "single_cask"
+                data[wb_id]["bottling"]["batching"] = "single-cask"
       
 
     # Find image_id

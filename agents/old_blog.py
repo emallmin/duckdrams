@@ -2,7 +2,7 @@
 
 Usage (whisky env python, any cwd):
 
-  old_blog.py fetch <placeholder post path | old slug> [--refresh]
+  old_blog.py fetch <placeholder post path | old slug>... [--refresh]
       Fetches the old post through the WordPress REST API (cached in
       agents/port_cache/<slug>.json) and writes a "port sheet"
       agents/port_cache/<slug>.port.md: metadata, header image, internal links
@@ -73,15 +73,20 @@ def new_post_index():
 
 
 def wb_pages():
-    """WB id -> saved Whiskybase page (port_cache/ first, then pull_info/). Any filename."""
+    """WB id -> saved Whiskybase page (port_cache/ wins, then agents/, then pull_info/). Any filename."""
     sys.path.insert(0, str(ROOT / "pull_info"))
     from pull_info import wb_id_of
     pages = {}
-    for d in (ROOT / "pull_info" / "html_done", ROOT / "pull_info", CACHE):  # later wins
+    for d in (ROOT / "pull_info" / "html_done", ROOT / "pull_info", ROOT / "agents", CACHE):  # later wins
         for p in d.glob("*.html"):
-            i = wb_id_of(str(p))
+            try:
+                i = wb_id_of(str(p))
+            except Exception:
+                i = None
             if i:
                 pages[i] = p
+                if d == ROOT / "agents":
+                    print(f"note: WB page {p.name} is in agents/; move it to agents/port_cache/", file=sys.stderr)
     return pages
 
 
@@ -126,8 +131,21 @@ def wb_bottle(path, wb_id):
     return b, raw, notes
 
 
+# Old slug -> new filename stem, for ported posts that neither slug nor date can match
+# (three posts on 2023-03-23, renamed to shorter slugs when ported).
+ALIASES = {
+    "goodbye-to-a-well-aged-friend-linkwood-24yo": "2023-03-23-goodbye-to-a-well-aged-friend",
+    "ben-nevis-bottle-kill": "2023-03-23-ben-nevis-bottle-kills",
+    "trio-of-old-grain-north-of-scotland-46yo-cameronbridge-39yo-blended-grain-45yo": "2023-03-23-trio-of-old-grains",
+}
+
+
 def lookup(idx, slug, date):
     """-> (stem, is_placeholder, how) or None."""
+    if slug in ALIASES:
+        new_slug = ALIASES[slug][11:]
+        if new_slug in idx:
+            return idx[new_slug] + ("alias",)
     if slug in idx:
         return idx[slug] + ("slug",)
     if "@" + date in idx:
@@ -476,7 +494,9 @@ def cmd_status():
 
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "fetch":
-        cmd_fetch(sys.argv[2], "--refresh" in sys.argv)
+        targets = [a for a in sys.argv[2:] if a != "--refresh"]
+        for t in targets:
+            cmd_fetch(t, "--refresh" in sys.argv)
     elif len(sys.argv) == 2 and sys.argv[1] == "status":
         cmd_status()
     else:

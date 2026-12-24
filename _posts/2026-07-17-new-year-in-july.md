@@ -12,7 +12,7 @@ header:
 
 Blindtastings are fun! So I couldn't resist adding Simple Sample's "Neujahres Blindtasting 2026" to the cart. Fast forward seven and a half months... 
 
-{% include review.html id="tullibaridine-malaga" %}
+{% include review.html id="tullibardine-malaga" %}
 
 {% include review.html id="bunnahabhain-11-sv" %}
 

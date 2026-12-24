@@ -104,7 +104,7 @@ inchmurrin-23-lt-2023:
   post: inchmurrin-1997
   market_context:
     availability: "Unavailable. Estimated retail price €160"
-    price:
+    estimated_price:
       amount: 160
       currency: "EUR"
   sample_context:
@@ -129,7 +129,7 @@ inchmurrin-24-chwh-2023:
   post: inchmurrin-1997
   market_context:
     availability: "Original price £115 (UK, 2021). Currently available for €200 (via Italy, 2023)"
-    price:
+    estimated_price:
       amount: 115
       currency: "GBP"
   sample_context:
@@ -1349,7 +1349,7 @@ glengoyne-14-hl:
       score: #none
 
 irish-whiskey-21-tbwc:
-  bottle: irish-whiskey-21-tbwc
+  bottle: irish-21-tbwc
   date: 2026-01-30
   post: catching-up-with-the-calendar-2026
   market_context:
@@ -1830,7 +1830,7 @@ glen-grant-25-wm: #bru 19
     sipping: >
       Robust, punchy, fruity spirit-driven experience. Sweet, in a natural fruit sort-of way, but the high abv also gives a sensation of "evaporation off the tongue". Let's dump a whole lot of water into this... Remains "bright and yellow" in the profile, but creamier, oat-sy, melon-y.  
     comments:
-      before reveal: "Reminds me a lot of a bourbon-cask Mannochmore in my stash, but also a bit of the bourbon-cask Kavalan. Could also be Irish; that might explain the oats. A mix of bourbon and marsala, for that fruit punch? What's certain is that this is quite young (sub-10yo) and way string, 55%+."
+      before_reveal: "Reminds me a lot of a bourbon-cask Mannochmore in my stash, but also a bit of the bourbon-cask Kavalan. Could also be Irish; that might explain the oats. A mix of bourbon and marsala, for that fruit punch? What's certain is that this is quite young (sub-10yo) and way strong, 55%+."
       after_reveal: >
         Wow, 25 years and so little to show for it. SAD. Not a bad whisky though. At 10yo and €45 I'd have called it a great success.
     grade:
@@ -4878,8 +4878,8 @@ lochlea-ploughing2:
 
 #---- New year
 
-tullibaridine-malaga:
-  bottle: tullibaridine-malaga
+tullibardine-malaga:
+  bottle: tullibardine-malaga
   date: 2026-07-17
   post: new-year-in-july
   market_context:

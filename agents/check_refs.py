@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Check cross-references between the _data files.
 
+duplicate keys (any level; PyYAML would silently keep the last copy),
 review -> bottle, review -> post, bottle -> producer, bottle -> bottler,
-line -> distillery, bottler entries well-formed, post includes -> review.
+line -> distillery, bottler entries well-formed, post includes -> review,
+review classification (category/class/region/country) matches categories.yml.
 Run: ~/miniforge3/envs/whisky/bin/python agents/check_refs.py   (any cwd)
 """
 import os
@@ -12,16 +14,40 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+problems = []
+
+
+class DupCheckLoader(yaml.SafeLoader):
+    """SafeLoader that records duplicate mapping keys instead of overwriting silently."""
+    filename = ""
+
+    def construct_mapping(self, node, deep=False):
+        seen = {}
+        for key_node, _ in node.value:
+            key = self.construct_object(key_node, deep=True)
+            line = key_node.start_mark.line + 1
+            if key in seen:
+                problems.append(f"{self.filename}: duplicate key {key!r} at lines {seen[key]} and {line}")
+            else:
+                seen[key] = line
+        return super().construct_mapping(node, deep=deep)
 
 
 def load(name):
-    return yaml.safe_load((ROOT / "_data" / f"{name}.yml").read_text(encoding="utf-8"))
+    text = (ROOT / "_data" / f"{name}.yml").read_text(encoding="utf-8")
+    loader = DupCheckLoader(text)
+    loader.filename = f"{name}.yml"
+    try:
+        return loader.get_single_data()
+    finally:
+        loader.dispose()
 
 
 reviews, bottles, producers, bottlers = load("reviews"), load("bottles"), load("producers"), load("bottlers")
+categories = load("categories")
+load("reviews_draft")  # only for the duplicate-key check
 posts = {f[11:-3] for f in os.listdir(ROOT / "_posts") if f.endswith(".md")}
 
-problems = []
 for k, r in reviews.items():
     if r.get("bottle") not in bottles:
         problems.append(f"review {k}: unknown bottle {r.get('bottle')!r}")
@@ -47,6 +73,45 @@ for k, v in bottlers.items():
         problems.append(f"bottler {k}: malformed entry (indentation?)")
     elif v["kind"] != "bottler":
         problems.append(f"bottler {k}: kind is {v['kind']!r}, expected 'bottler'")
+
+# Classification: same inheritance as make_index.py (resolve_cccr). A string that doesn't
+# match categories.yml makes the review drop out of (or misfile in) the review index.
+def field(p, name):
+    if p.get(name):
+        return p[name]
+    if p.get("kind") == "line" and p.get("distillery") in producers:
+        return producers[p["distillery"]].get(name) or ""
+    return ""
+
+
+cat_by_name = {c["name"]: c for c in categories}
+bad_cccr = {}
+for k, r in reviews.items():
+    pid = (bottles.get(r.get("bottle")) or {}).get("production", {}).get("producer")
+    if pid not in producers:
+        continue  # already reported above
+    p = producers[pid]
+    cat, cl, country, region = (field(p, f) for f in ("category", "class", "country", "region"))
+    cat_def = cat_by_name.get(cat)
+    if not cat_def:
+        msg = f"category {cat!r} not in categories.yml"
+    else:
+        items = cat_def.get("items", [])
+        classes = {i["name"]: i for i in items if i["type"] == "class"}
+        countries = {i["name"] for i in items if i["type"] == "country"}
+        msg = None
+        if classes and cl not in classes:
+            msg = f"class {cl!r} not under {cat!r}"
+        elif countries and country not in countries:
+            msg = f"country {country!r} not under {cat!r}"
+        elif classes and classes[cl].get("items"):
+            regions = {i["name"] for i in classes[cl]["items"]}
+            if region not in regions:
+                msg = f"region {region!r} not under {cat!r} / {cl!r}"
+    if msg:
+        bad_cccr.setdefault((pid, msg), []).append(k)
+for (pid, msg), rids in sorted(bad_cccr.items()):
+    problems.append(f"producer {pid}: {msg} ({len(rids)} review(s), e.g. {rids[0]})")
 
 # Published posts that include a review id missing from reviews.yml
 include_re = re.compile(r'{%-?\s*include\s+review\.html\s+id="([^"]*)"')

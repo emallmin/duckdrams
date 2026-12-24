@@ -7,7 +7,7 @@ linkwood-24-glmo:
     cask: Bourbon
   bottling:
     bottler: gleann-mor
-    batching: single_cask
+    batching: single-cask
     abv: 54.3
     outturn: #
     natural_color: yes
@@ -36,7 +36,7 @@ inchmurrin-23-lt:
     cask: Barrel
   bottling:
     bottler: liquid-treasures
-    batching: single_cask
+    batching: single-cask
     abv: 48.5
     outturn:
     natural_color: yes
@@ -53,7 +53,7 @@ inchmurrin-23-lt:
   meta:
     whiskybase_id: 168406
     image:
-      souce: whiskybase
+      source: whiskybase
       url: https://static.whiskybase.com/storage/whiskies/1/6/8406/287331-big.jpg
 
 
@@ -66,7 +66,7 @@ inchmurrin-24-chwh:
     cask: Bourbon barrel
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 47.7
     outturn: 
     natural_color: yes
@@ -95,7 +95,7 @@ convalmore-20-sv:
     cask: "Oak Cask"
   bottling:
     bottler: #
-    batching: single_cask
+    batching: single-cask
     abv: 43
     outturn: 462
     natural_color: yes
@@ -124,7 +124,7 @@ ben-wyvis-31-sv:
     cask: #
   bottling:
     bottler: signatory
-    batching: single_cask
+    batching: single-cask
     abv: 51.0
     outturn: 191
     natural_color: yes
@@ -154,7 +154,7 @@ old-school-malt-31-sv:
     cask: Sherry
   bottling:
     bottler: #
-    batching: small_batch
+    batching: small-batch
     abv: 43.5
     outturn: 1148
     natural_color: yes
@@ -184,7 +184,7 @@ bunnahabhain-30:
     cask: ex-sherry
   bottling:
     bottler: #
-    batching: small_batch
+    batching: small-batch
     abv: 46.3
     outturn: #
     natural_color: #
@@ -213,7 +213,7 @@ auchentoshan-22-sv:
     cask: Refill Bourbon Barrel & Sherry Butt Finish
   bottling:
     bottler: signatory
-    batching: single_cask
+    batching: single-cask
     abv: 55.6
     outturn: 696
     natural_color: true
@@ -243,7 +243,7 @@ glen-keith-29-mmd:
     cask: PX Sherry Finish
   bottling:
     bottler: murray-mcdavid
-    batching: small_batch
+    batching: small-batch
     abv: 46.5
     outturn: 400
     natural_color: yes
@@ -273,7 +273,7 @@ glenrothes-26-sv:
     cask: 1st Fill Oloroso Sherry Butt
   bottling:
     bottler: signatory
-    batching: single_cask
+    batching: single-cask
     abv: 52.4
     outturn: 612
     natural_color: yes
@@ -302,7 +302,7 @@ laphroaig-25:
     cask: Ex-Bourbon
   bottling:
     bottler: #
-    batching: # single_cask, small_batch
+    batching: # single-cask, small-batch
     abv: 47.3
     outturn: #
     natural_color: #
@@ -360,7 +360,7 @@ jura-22-dl:
     cask: Hogshead
   bottling:
     bottler: douglas-laing
-    batching: single_cask
+    batching: single-cask
     abv: 47.9
     outturn: 282
     natural_color: true
@@ -389,7 +389,7 @@ jura-superstition:
     cask: 
   bottling:
     bottler: 
-    batching: Core Range
+    batching: # was "Core Range"
     abv: 43
     outturn: 
     natural_color: no
@@ -397,7 +397,7 @@ jura-superstition:
     bottling_date: 2017
     size: 700
   marketing:
-    series: Supersition
+    series: Superstition
     name: 
     released: 2017
     rrp:
@@ -418,7 +418,7 @@ jura-30-wf:
     cask: Bourbon Barrel
   bottling:
     bottler: whisky-fair
-    batching: single_cask
+    batching: single-cask
     abv: 43.6
     outturn: 160
     natural_color: yes
@@ -447,7 +447,7 @@ jura-28-lt:
     cask: Barrel
   bottling:
     bottler: liquid-treasures
-    batching: single_cask # check!
+    batching: single-cask # check!
     abv: 49.7
     outturn: #
     natural_color: yes
@@ -505,7 +505,7 @@ jura-24-mmd:
     cask: Bourbon Hogshead, 1st fill Port & PX Sherry finish
   bottling:
     bottler: murray-mcdavid
-    batching: small_batch # vatting of two casks
+    batching: small-batch # vatting of two casks
     abv: 49.7 # check! old post gives 49.7 for both this and jura-28-lt
     outturn: #
     natural_color: yes
@@ -534,7 +534,7 @@ balmenach-13-hl:
     cask: Refill Barrel
   bottling:
     bottler: hunter-laing
-    batching: single_cask
+    batching: single-cask
     abv: 50
     outturn: 264
     natural_color: yes
@@ -563,7 +563,7 @@ balmenach-10-lt:
     cask: Refill Sherry Hogshead
   bottling:
     bottler: liquid-treasures
-    batching: single_cask
+    batching: single-cask
     abv: 50.8
     outturn: #
     natural_color: yes
@@ -592,7 +592,7 @@ balmenach-10-glmo:
     cask: Bourbon Cask
   bottling:
     bottler: gleann-mor
-    batching: single_cask
+    batching: single-cask
     abv: 51.2
     outturn: 172
     natural_color: yes
@@ -621,7 +621,7 @@ balmenach-18-dl:
     cask: Sherry Butt
   bottling:
     bottler: douglas-laing # check! old post heading says Hunter Laing; specs ("Old Particular") and WB say Douglas Laing
-    batching: single_cask
+    batching: single-cask
     abv: 48.4
     outturn: 666
     natural_color: yes
@@ -644,13 +644,13 @@ balmenach-18-dl:
 lady-of-arms-5:
   production:
     vintage: 2017
-    producer: great-northern
+    producer: great-northern-single-pot-still
   maturation:
     age: 5
     cask: Ex-Bourbon
   bottling:
     bottler: irish-whiskies
-    batching: single_cask
+    batching: single-cask
     abv: 56.7
     outturn: 235
     natural_color: true
@@ -708,7 +708,7 @@ irish-diamonds-22:
     cask: Ex-Sherry
   bottling:
     bottler: alambic-classique
-    batching: single_cask
+    batching: single-cask
     abv: 56.4
     outturn: 252
     natural_color: true
@@ -737,7 +737,7 @@ cambus-26-je:
     cask: Sherry Butt
   bottling:
     bottler: james-eadie
-    batching: single_cask
+    batching: single-cask
     abv: 55.4
     outturn: 617
     natural_color: true
@@ -766,7 +766,7 @@ cambus-24-tbwc:
     cask: 
   bottling:
     bottler: tbwc
-    batching: single_cask
+    batching: single-cask
     abv: 49.7
     outturn: 319
     natural_color: true
@@ -795,7 +795,7 @@ cambus-30-mom:
     cask: refill hogshead
   bottling:
     bottler: master-of-malt
-    batching: single_cask
+    batching: single-cask
     abv: 50.8
     outturn: 100
     natural_color: true
@@ -911,7 +911,7 @@ glen-grant-23-sv:
     cask: First fill sherry butt Finish
   bottling:
     bottler: signatory
-    batching: single_cask
+    batching: single-cask
     abv: 57.3
     outturn: 693
     natural_color: true
@@ -940,7 +940,7 @@ bruichladdich-14-private:
     cask: Sherry
   bottling:
     bottler: private
-    batching: single_cask
+    batching: single-cask
     abv: 61.4
     outturn: 266
     natural_color: true
@@ -969,7 +969,7 @@ classic-of-islay-2024:
     cask: Tempranillo Red Wine
   bottling:
     bottler: wiebers
-    batching: single_cask
+    batching: single-cask
     abv: 56.5
     outturn: 
     natural_color: true
@@ -998,7 +998,7 @@ glenrothes-15-nss:
     cask: Sherry (Refill Hogshead)
   bottling:
     bottler: north-star-spirits
-    batching: single_cask
+    batching: single-cask
     abv: 52.1
     outturn: 251
     natural_color: true
@@ -1027,7 +1027,7 @@ blair-athol-7-mm:
     cask: Ximénez-Spínola PX Sherry Finish
   bottling:
     bottler: murray-mcdavid
-    batching: single_cask
+    batching: single-cask
     abv: 57.8
     outturn: 314
     natural_color: true
@@ -1085,7 +1085,7 @@ zuidam-5:
     cask: Palo Cortado Butt
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 54.6
     outturn: 647
     natural_color: true
@@ -1114,7 +1114,7 @@ kavalan-solist-vinho-71C:
     cask: Vinho Barrique
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 58.6
     outturn: 168
     natural_color: true
@@ -1172,7 +1172,7 @@ indri-5-2017:
     cask: ex-bourbon # WB: Ex Bourbon, cask 2932
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 58.5
     outturn: 204
     natural_color: yes
@@ -1201,7 +1201,7 @@ indri-7-2015:
     cask: Ex-Wine
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 58.5
     outturn: 180
     natural_color: yes # check! WB shows no NC/UCF icons
@@ -1317,7 +1317,7 @@ glengoyne-14-hl:
     cask: Sherry Hogshead
   bottling:
     bottler: hunter-laing
-    batching: single_cask
+    batching: single-cask
     abv: 50
     outturn: 231
     natural_color: true
@@ -1337,36 +1337,6 @@ glengoyne-14-hl:
       url: https://static.whiskybase.com/storage/whiskies/2/7/2521/505970-big.jpg
       source: whiskybase
 
-irish-whiskey-21-tbwc:
-  production:
-    vintage: 
-    producer: tbwc-irish-whiskey
-  maturation:
-    age: 21
-    cask: Rum brls, refill bourbon, PX & Oloroso butt
-  bottling:
-    bottler: tbwc
-    batching: 
-    abv: 45.8
-    outturn: 
-    natural_color: true
-    unchillfiltered: true
-    bottling_date: 2025
-    size: 700
-  marketing:
-    series: 
-    name: Irish Whiskey
-    released: 2025
-    rrp:
-      amount: 100
-      currency: EUR
-  meta:
-    whiskybase_id: 274046
-    image:
-      url: https://static.whiskybase.com/storage/whiskies/2/7/4046/503077-big.jpg
-      source: whiskybase
-
-
 kilchoman-8:
   production:
     vintage: 2017
@@ -1376,7 +1346,7 @@ kilchoman-8:
     cask: Oloroso Sherry Cask
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 57.6
     outturn: 316
     natural_color: true
@@ -1434,7 +1404,7 @@ cameronbridge-40-jw:
     cask: Bourbon
   bottling:
     bottler: wiebers
-    batching: single_cask
+    batching: single-cask
     abv: 44.5
     outturn: 40
     natural_color: 
@@ -1463,13 +1433,13 @@ glenfarclas-32-bwh:
     cask: Refill Port Barrique
   bottling:
     bottler: bruhler
-    batching: single_cask
+    batching: single-cask
     abv: 47.6
     outturn: 236
     natural_color: true
     unchillfiltered: true
     bottling_date: 2024
-    size: 700 ml
+    size: 700
   marketing:
     series: The Fine Art of Whisky
     name: 
@@ -1492,7 +1462,7 @@ tormore-29-mmd:
     cask: Koval Bourbon Finish
   bottling:
     bottler: murray-mcdavid
-    batching: single_cask
+    batching: single-cask
     abv: 42.8
     outturn: 139
     natural_color: true
@@ -1521,7 +1491,7 @@ north-british-16-dt:
     cask: Ruby Port Finish
   bottling:
     bottler: duncan-taylor
-    batching: single_cask
+    batching: single-cask
     abv: 54.5
     outturn: 93
     natural_color: true
@@ -1551,7 +1521,7 @@ ben-nevis-5-ad:
     cask: 1st Fill Sherry
   bottling:
     bottler: adelphi
-    batching: single_cask
+    batching: single-cask
     abv: 61.3
     outturn: 622
     natural_color: true
@@ -1609,7 +1579,7 @@ ben-nevis-9-eld-xmas:
     cask:
   bottling:
     bottler: elixir
-    batching: single_cask
+    batching: single-cask
     abv: 57.8
     outturn: 
     natural_color: true
@@ -1638,7 +1608,7 @@ cameronbridge-39-mom:
     cask: ex-bourbon barrel
   bottling:
     bottler: master-of-malt
-    batching: single_cask
+    batching: single-cask
     abv: 44.6
     outturn: 169
     natural_color: true
@@ -1696,7 +1666,7 @@ north-of-scotland-46-mom:
     cask: Refill Bourbon
   bottling:
     bottler: master-of-malt
-    batching: single_cask
+    batching: single-cask
     abv: 41.0
     outturn: 154
     natural_color: 
@@ -1728,7 +1698,7 @@ islay-33-pst:
     cask: Refill Barrel
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 49.1
     outturn: 244
     natural_color: true
@@ -1757,7 +1727,7 @@ bruichladdich-21-pst:
     cask: 1st Fill Barrel
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 54.9
     outturn: 182
     natural_color: true
@@ -1786,7 +1756,7 @@ ardbeg-16-pst:
     cask: Refill Butt
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 57.1
     outturn: 200
     natural_color: true
@@ -1815,7 +1785,7 @@ clynelish-21-pst:
     cask: Refill Barrel
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 51.3
     outturn: 247
     natural_color: true
@@ -1844,7 +1814,7 @@ clynelish-24-pst:
     cask: Refill Barrel
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 48.7
     outturn: 176
     natural_color: true
@@ -1902,7 +1872,7 @@ sideburn-35-pst:
     cask: Refill Cask
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 51.1
     outturn: 333
     natural_color: true
@@ -1931,7 +1901,7 @@ ledaig-30-pst:
     cask: Refill Hogshead
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 46.9
     outturn: 140
     natural_color: true
@@ -1960,7 +1930,7 @@ ncnoch:
     cask: 
   bottling:
     bottler: thompson-bros
-    batching: small batch
+    batching: small-batch
     abv: 48.5
     outturn: 377
     natural_color: true
@@ -1989,7 +1959,7 @@ ncnoch-px:
     cask: 
   bottling:
     bottler: thompson-bros
-    batching: small batch
+    batching: small-batch
     abv: 48.5
     outturn: 377
     natural_color: true
@@ -2018,7 +1988,7 @@ dornoch-5-px:
     cask: 100L PX Barrel
   bottling:
     bottler: 
-    batching: single_cask
+    batching: single-cask
     abv: 52.2
     outturn: 172
     natural_color: true
@@ -2047,7 +2017,7 @@ springbank-15-dutypaid-bbn:
     cask: First Fill Bourbon
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 56.5
     outturn: 
     natural_color: true
@@ -2076,7 +2046,7 @@ springbank-14-dutypaid-fshhd:
     cask: Fresh Sherry Hogshead
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 50.9
     outturn: 
     natural_color: true
@@ -2105,7 +2075,7 @@ linkwood-15-eld:
     cask: Refill Hogshead
   bottling:
     bottler: elixir
-    batching: single_cask
+    batching: single-cask
     abv: 51.5
     outturn: 277
     natural_color: true
@@ -2192,7 +2162,7 @@ bruichladdich-11-private:
     cask: Rivesaltes Wine Hogshead
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 57.3
     outturn: 
     natural_color: true
@@ -2279,7 +2249,7 @@ unnamed-orkney-13-sv:
     cask: Hogshead
   bottling:
     bottler: signatory
-    batching: small batch
+    batching: small-batch
     abv: 46.0
     outturn: 
     natural_color: true
@@ -2308,7 +2278,7 @@ coasts-and-shores-15-bbr:
     cask: Hogshead
   bottling:
     bottler: berry-bros-rudd
-    batching: single_cask
+    batching: single-cask
     abv: 61.8
     outturn: 292
     natural_color: true
@@ -2395,7 +2365,7 @@ meikle-toir-7:
     cask: PX Hogshead
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 60.1
     outturn: 360
     natural_color: true
@@ -2424,7 +2394,7 @@ park-life-22:
     cask: Refill Sherry
   bottling:
     bottler: uncharted
-    batching: single_cask
+    batching: single-cask
     abv: 55.0
     outturn: 
     natural_color: true
@@ -2453,7 +2423,7 @@ park-life-20:
     cask: Ex-Bourbon
   bottling:
     bottler: uncharted
-    batching: single_cask
+    batching: single-cask
     abv: 55.0
     outturn: 
     natural_color: true
@@ -2482,7 +2452,7 @@ smogen-2012-bbr:
     cask: Oloroso Hogshead
   bottling:
     bottler: berry-bros-rudd
-    batching: single_cask
+    batching: single-cask
     abv: 59.6
     outturn: 284
     natural_color: true
@@ -2511,7 +2481,7 @@ teerenpeli-2013-bbr:
     cask: Oloroso Hogshead
   bottling:
     bottler: berry-bros-rudd
-    batching: single_cask
+    batching: single-cask
     abv: 59.9
     outturn: 217
     natural_color: true
@@ -2540,7 +2510,7 @@ stauning-4-bbr:
     cask: Barrel / Moscatel Finish
   bottling:
     bottler: berry-bros-rudd
-    batching: single_cask
+    batching: single-cask
     abv: 58.9
     outturn: 254
     natural_color: true
@@ -2592,7 +2562,7 @@ thy-2019-bbr:
 nectarosity:
   production:
     vintage: 
-    producer: compass-box-bleded-malt
+    producer: compass-box-blend
   maturation:
     age: 
     cask: American Oak Barrel
@@ -2685,7 +2655,7 @@ bowmore-1995-bwh:
     cask: Bourbon Hogshead
   bottling:
     bottler: bruhler
-    batching: single_cask
+    batching: single-cask
     abv: 54.9
     outturn: 100
     natural_color: true
@@ -2695,7 +2665,7 @@ bowmore-1995-bwh:
   marketing:
     series:
     name:
-  released: 
+    released:
     rrp:
       amount:
       currency: EUR
@@ -2714,7 +2684,7 @@ ardbeg-9-gm:
     cask: 
   bottling:
     bottler: gordon-macphail
-    batching: single_cask
+    batching: single-cask
     abv: 52.9
     outturn: 
     natural_color: true
@@ -2743,7 +2713,7 @@ laphroaig-1998:
     cask: Bourbon Cask
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 54.9
     outturn: 
     natural_color: true
@@ -2772,7 +2742,7 @@ ben-nevis-23-twj:
     cask: Refill Hogshead
   bottling:
     bottler: whisky-jury
-    batching: single_cask
+    batching: single-cask
     abv: 50.4
     outturn: 242
     natural_color: true
@@ -2801,7 +2771,7 @@ laphroaig-32-twj:
     cask: Refill Barrel
   bottling:
     bottler: whisky-jury
-    batching: single_cask
+    batching: single-cask
     abv: 52.1
     outturn: 269
     natural_color: true
@@ -2830,7 +2800,7 @@ glenrothes-36-twj:
     cask: Refill Hogshead
   bottling:
     bottler: whisky-jury
-    batching: single_cask
+    batching: single-cask
     abv: 41.4
     outturn: 203
     natural_color: true
@@ -2859,7 +2829,7 @@ ben-nevis-27-twj:
     cask: Refill Hogshead
   bottling:
     bottler: whisky-jury
-    batching: single_cask
+    batching: single-cask
     abv: 49.5
     outturn: 251
     natural_color: true
@@ -2948,7 +2918,7 @@ st-magdalene-1982-sv:
     cask: Cask 2999 # WB: cask number only, no cask type
   bottling:
     bottler: signatory
-    batching: single_cask
+    batching: single-cask
     abv: 43.0
     outturn:
     natural_color: true # WB icon
@@ -3008,7 +2978,7 @@ glen-elgin-24-am:
     cask: ex Bourbon cask
   bottling:
     bottler: asta-morris
-    batching: single_cask # cask AM 137
+    batching: single-cask # cask AM 137
     abv: 49.1
     outturn: 170
     natural_color: yes
@@ -3040,7 +3010,7 @@ ben-nevis-8-eld:
     cask: # post: "Vatting of three casks", no cask type ("there’s no info on casks"); WB: none
   bottling:
     bottler: elixir
-    batching: small_batch # vatting of three casks
+    batching: small-batch # vatting of three casks
     abv: 48
     outturn: #
     natural_color: yes
@@ -3069,7 +3039,7 @@ ben-nevis-15-doug:
     cask: # WB: cask 96/750, no type
   bottling:
     bottler:
-    batching: single_cask # cask 96/750
+    batching: single-cask # cask 96/750
     abv: 46
     outturn: #
     natural_color: yes
@@ -3098,7 +3068,7 @@ ben-nevis-5-sv:
     cask: Refill Oloroso Sherry Butts
   bottling:
     bottler: signatory
-    batching: small_batch # several butts
+    batching: small-batch # several butts
     abv: 57.1
     outturn: #
     natural_color: yes
@@ -3304,7 +3274,7 @@ cotswolds-signature:
     cask: First Fill Bourbon and Red Wine
   bottling:
     bottler:
-    batching: small_batch
+    batching: small-batch
     abv: 46
     outturn: 6200
     natural_color: yes
@@ -3391,7 +3361,7 @@ raasay-na-sia-19:
     cask: First Fill Chinkapin Oak
   bottling:
     bottler:
-    batching: single_cask # cask 19/52; WB label "Peated Spirit"
+    batching: single-cask # cask 19/52; WB label "Peated Spirit"
     abv: 61.8
     outturn: #
     natural_color: yes
@@ -3420,7 +3390,7 @@ linkwood-11-je:
     cask: Re-Charred Hogshead
   bottling:
     bottler: james-eadie
-    batching: small_batch # casks 301827 + 830 + 834
+    batching: small-batch # casks 301827 + 830 + 834
     abv: 46
     outturn: 1064
     natural_color: yes
@@ -3478,7 +3448,7 @@ benrinnes-24-hl:
     cask: Refill hogshead
   bottling:
     bottler: hunter-laing
-    batching: single_cask # cask HL 17812
+    batching: single-cask # cask HL 17812
     abv: 50
     outturn: 316
     natural_color: yes
@@ -3507,7 +3477,7 @@ highland-park-10-eld-xmas:
     cask: Butt
   bottling:
     bottler: elixir
-    batching: single_cask # cask 5
+    batching: single-cask # cask 5
     abv: 50.9
     outturn: #
     natural_color: yes
@@ -3534,7 +3504,7 @@ port-askaig-2014-eld:
     cask: Refill American Oak Hogsheads + Sherry Hogshead
   bottling:
     bottler: elixir
-    batching: small_batch
+    batching: small-batch
     abv: 57.1
     outturn: 1296
     natural_color: yes
@@ -3563,7 +3533,7 @@ highland-19-wf:
     cask: Ex-Bourbon Hogshead
   bottling:
     bottler: whisky-fair
-    batching: single_cask
+    batching: single-cask
     abv: 55.6
     outturn: 325
     natural_color: true
@@ -3592,7 +3562,7 @@ cataibh-10-ch:
     cask: Bourbon Barrel
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 58.6
     outturn: 272
     natural_color: true
@@ -3621,13 +3591,13 @@ clynelish-10-eld:
     cask: Cask 800289
   bottling:
     bottler: elixir
-    batching: single_cask
+    batching: single-cask
     abv: 58.3
     outturn: 
     natural_color: true
     unchillfiltered: true
     bottling_date:
-    size: 3
+    size: 30
   marketing:
     series:
     name:
@@ -3650,7 +3620,7 @@ croftengea-13-nss:
     cask: Refill Hogshead
   bottling:
     bottler: north-star-spirits
-    batching: single_cask
+    batching: single-cask
     abv: 49.5
     outturn: 255
     natural_color: true
@@ -3714,7 +3684,7 @@ edradour-8-cuvee:
     natural_color: true
     unchillfiltered: true
     bottling_date: '2022'
-    size: 700 ml
+    size: 700
   marketing:
     series: Double Malt - Double Cask
     name: Double Malt - Double Cask
@@ -3743,7 +3713,7 @@ bunnahabhain-17-feis-ile:
     natural_color: true
     unchillfiltered: true
     bottling_date: 2023
-    size: 700l
+    size: 700
   marketing:
     series: Feis Ile 2023
     name: Feis Ile 2023
@@ -3766,7 +3736,7 @@ glen-grant-25-wm:
     cask: Refill Oloroso Sherry Butt
   bottling:
     bottler: wilson-morgan
-    batching: single_cask
+    batching: single-cask
     abv: 56.7
     outturn: 532
     natural_color: true
@@ -3832,7 +3802,7 @@ old-fettercairn-1980s:
     natural_color: null
     unchillfiltered: null
     bottling_date: null
-    size: 750 ml
+    size: 750
   marketing:
     series: Old Fettercairn
     name: 1980s
@@ -3916,7 +3886,7 @@ linkwood-15-ca:
     cask: Bourbon Hogshead
   bottling:
     bottler: cadenheads
-    batching: small_batch
+    batching: small-batch
     abv: 43.2
     outturn: 
     natural_color: yes
@@ -3974,7 +3944,7 @@ girvan-40-mom:
     cask: Sherry Butt
   bottling:
     bottler: master-of-malt
-    batching: single_cask
+    batching: single-cask
     abv: 49.0
     outturn: 473
     natural_color: true
@@ -4004,7 +3974,7 @@ highland-park-32-ca:
     cask: Oloroso cask since 2020
   bottling:
     bottler: cadenheads
-    batching: single_cask
+    batching: single-cask
     abv: 56.0
     outturn: 294
     natural_color: true
@@ -4033,7 +4003,7 @@ caperdonich-27-bwh:
     cask: Matured in a Hogshead
   bottling:
     bottler: bruhler
-    batching: single_cask
+    batching: single-cask
     abv: 52.1
     outturn: 182
     natural_color: true
@@ -4062,7 +4032,7 @@ glenburgie-39-mos:
     cask: refill Sherry Hogshead
   bottling:
     bottler: mos
-    batching: single_cask
+    batching: single-cask
     abv: 48.0
     outturn: 115
     natural_color: true
@@ -4091,7 +4061,7 @@ islay-south-coast-19-bwh:
     cask: Manzanilla Sherry Finish
   bottling:
     bottler: bruhler
-    batching: single_cask
+    batching: single-cask
     abv: 53.8
     outturn: 351
     natural_color: true
@@ -4149,7 +4119,7 @@ bowmore-26-nss:
     cask: Bourbon Hogshead
   bottling:
     bottler: north-star-spirits
-    batching: single_cask
+    batching: single-cask
     abv: 51.1
     outturn: 120
     natural_color: true
@@ -4178,7 +4148,7 @@ benrinnes-14-ch:
     cask: 10y Bourbon Barrel, 4y Sherry Butt Finish
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 55.0
     outturn: 226
     natural_color: true
@@ -4207,9 +4177,10 @@ benrinnes-15-eld-xmas:
     cask: #
   bottling:
     bottler: elixir
-    batching: single_cask
+    batching: single-cask
     abv: 56.2
-    outturn: yes
+    outturn: #
+    natural_color: yes
     unchillfiltered: yes
     bottling_date: #
     size: 30
@@ -4237,7 +4208,7 @@ jlp-15:
     cask: #
   bottling:
     bottler: #
-    batching: single_cask
+    batching: single-cask
     abv: 50.1
     outturn: #
     natural_color: yes
@@ -4266,7 +4237,7 @@ mystery-highland-21:
     cask: Sherry Hogshead
   bottling:
     bottler: whiskysite
-    batching: single_cask
+    batching: single-cask
     abv: 53.8
     outturn: 378
     natural_color: true
@@ -4382,7 +4353,7 @@ cameronbridge-13-bnsp:
     cask: First Fill Bourbon Hogshead
   bottling:
     bottler: brave-new-spirits
-    batching: single_cask
+    batching: single-cask
     abv: 60.1
     outturn: 283
     natural_color: true
@@ -4411,7 +4382,7 @@ royal-brackla-18-ch:
     cask: Matured in a Sherry Hogshead
   bottling:
     bottler: caskhound
-    batching: single_cask
+    batching: single-cask
     abv: 52.9
     outturn: 223
     natural_color: true
@@ -4441,13 +4412,13 @@ strathmill-13-flick:
     cask: Bourbon
   bottling:
     bottler: flickenschild
-    batching: single_cask
+    batching: single-cask
     abv: 59.1
     outturn: 271
     natural_color: true
     unchillfiltered: true
     bottling_date: 2023
-    size: 700 ml
+    size: 700
   marketing:
     series: Slainté
     name: null
@@ -4675,7 +4646,7 @@ glenfarclas-31-fmcd:
     cask: Oloroso Sherry Casks
   bottling:
     bottler:
-    batching: small_batch
+    batching: small-batch
     abv: 46
     outturn: 3600
     natural_color: true
@@ -4880,7 +4851,7 @@ millburn-17-sv:
     cask: Sherry Butt
   bottling:
     bottler: signatory
-    batching: single_cask
+    batching: single-cask
     abv: 46.0
     outturn: 596
     natural_color: true
@@ -4909,7 +4880,7 @@ rosebank-19-dl:
     cask: Refill Butt
   bottling:
     bottler: douglas-laing
-    batching: single_cask
+    batching: single-cask
     abv: 50.0
     outturn: 670
     natural_color: true
@@ -4938,7 +4909,7 @@ banff-23-imcl:
     cask: Hogshead
   bottling:
     bottler: ian-macleod
-    batching: small_batch
+    batching: small-batch
     abv: 46
     outturn: 708
     natural_color: true
@@ -4997,7 +4968,7 @@ wolfburn-potstill:
     cask: First Fill Bourbon
   bottling:
     bottler:
-    batching: single_cask
+    batching: single-cask
     abv: 50
     outturn: null
     natural_color: true
@@ -5048,7 +5019,7 @@ lochlea-ploughing2:
 
 #------ neujahr
 
-tullibaridine-malaga:
+tullibardine-malaga:
   production:
     vintage: 2015
     producer: tullibardine
@@ -5056,8 +5027,8 @@ tullibaridine-malaga:
     age: 10
     cask: Malaga Wine Finish
   bottling:
-    bottler: james-eadie 
-    batching: null
+    bottler: james-eadie
+    batching: small-batch # moved from series:
     abv: 46.0
     outturn: 630
     natural_color: null
@@ -5065,7 +5036,7 @@ tullibaridine-malaga:
     bottling_date: 2025
     size: 700
   marketing:
-    series: small_batch
+    series: # check! was "small_batch"; WB series name?
     name: null
     released: 2025
     rrp:
@@ -5086,7 +5057,7 @@ bunnahabhain-11-sv:
     cask: Oloroso Sherry
   bottling:
     bottler: signatory
-    batching: small_batch
+    batching: small-batch
     abv: 48.2
     outturn: null
     natural_color: true
@@ -5144,7 +5115,7 @@ orkney-14-sv:
     cask: 1st Fill Palo Cortado Hogshead Finish
   bottling:
     bottler: signatory
-    batching: small_batch
+    batching: small-batch
     abv: 57.1
     outturn: null
     natural_color: true
@@ -5202,7 +5173,7 @@ lingdarroch-3-ch:
     cask: Amarone
   bottling:
     bottler: caskhound
-    batching: single_cask
+    batching: single-cask
     abv: 61.1
     outturn: 125
     natural_color: true
@@ -5235,7 +5206,7 @@ ncnean-7-ch:
     cask: 1st Fill Barrel
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 57.9
     outturn: 243
     natural_color: true
@@ -5264,7 +5235,7 @@ caolila-18-ch:
     cask: Hogshead
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 50.7
     outturn: 276
     natural_color: true
@@ -5293,7 +5264,7 @@ bruichladdich-22-ch:
     cask: Refill barrel
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 56.7
     outturn: 181
     natural_color: true
@@ -5322,7 +5293,7 @@ auchroisk-14-ch:
     cask: Oloroso Sherry Hogshead
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 58.4
     outturn: 255
     natural_color: true
@@ -5351,7 +5322,7 @@ highland-21-ch:
     cask: Refill Barrel
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 54.5
     outturn: 198
     natural_color: true
@@ -5381,7 +5352,7 @@ balblair-16-ch:
     cask: Hogshead
   bottling:
     bottler: chorlton
-    batching: single_cask
+    batching: single-cask
     abv: 55.8
     outturn: 271
     natural_color: true
@@ -5470,7 +5441,7 @@ springbank-14-dutypaid:
     cask: Refill Bourbon Hogshead
   bottling:
     bottler: 
-    batching: single_cask
+    batching: single-cask
     abv: 58.6
     outturn: 1
     natural_color: true
@@ -5670,7 +5641,7 @@ skellig-triple-cask:
 irish-21-tbwc:
   production:
     vintage: null
-    producer: irish-whiskey
+    producer: tbwc-irish-whiskey
   maturation:
     age: 21
     cask: Rum barrels, refill bourbon, PX & Oloroso butt
@@ -5686,9 +5657,9 @@ irish-21-tbwc:
   marketing:
     series: null
     name: null
-    released:
+    released: 2025
     rrp:
-      amount: null
+      amount: 100
       currency: EUR
   meta:
     whiskybase_id: 274046
@@ -5941,7 +5912,7 @@ clynelish-11-cm:
     cask: Bourbon hogshead
   bottling:
     bottler: carn-mor
-    batching: single_cask
+    batching: single-cask
     abv: 52.4
     outturn: 264
     natural_color: true
@@ -6057,7 +6028,7 @@ clynelish-12-tb:
     cask: Rechar Hogshead
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 50.1
     outturn: 254
     natural_color: true
@@ -6086,7 +6057,7 @@ clynelish-10-ad:
     cask: First Fill Bourbon Barrel
   bottling:
     bottler: adelphi
-    batching: single_cask
+    batching: single-cask
     abv: 54.9
     outturn: 232
     natural_color: true
@@ -6205,7 +6176,7 @@ glencadam-american-oak:
     cask: American Oak
   bottling:
     bottler:
-    batching: null
+    batching: small-batch # moved from series:
     abv: 40
     outturn: null
     natural_color: null
@@ -6213,7 +6184,7 @@ glencadam-american-oak:
     bottling_date: 2021
     size: 700
   marketing:
-    series: small_batch
+    series: # check! was "small_batch"; WB series name?
     name: null
     released:
     rrp:
@@ -6386,7 +6357,7 @@ vallein-tercinier-40s-bons-bois:
     cask: French Limousine oak
   bottling:
     bottler: #
-    batching: small_batch
+    batching: small-batch
     abv: 48.2
     outturn: #
     natural_color: yes
@@ -6416,7 +6387,7 @@ vallein-tercinier-rue-34:
     cask: French Limousine oak
   bottling:
     bottler: #
-    batching: single_cask
+    batching: single-cask
     abv: 42
     outturn: #
     natural_color: yes
@@ -6447,7 +6418,7 @@ littlemill-1992-hl:
     cask: null
   bottling:
     bottler: hunter-laing
-    batching: single_cask
+    batching: single-cask
     abv: 50.0
     outturn: 270
     natural_color: true
@@ -6476,7 +6447,7 @@ littlemill-1989-mb:
     cask: ex Bourbon
   bottling:
     bottler: maltbarn
-    batching: single_cask
+    batching: single-cask
     abv: 50.1
     outturn: 37
     natural_color: null
@@ -6505,7 +6476,7 @@ littlemill-25-dl:
     cask: Refill Hogshead
   bottling:
     bottler: douglas-laing
-    batching: single_cask
+    batching: single-cask
     abv: 56.2
     outturn: 225
     natural_color: true
@@ -6536,7 +6507,7 @@ dallas-dhu-1981-sv:
     cask: Refill Sherry Butt
   bottling:
     bottler: signatory
-    batching: single_cask
+    batching: single-cask
     abv: 43
     outturn: 878
     natural_color: true
@@ -6654,7 +6625,7 @@ glan-garioch-27-tb:
     cask: 1st Fill Fino Sherry Butt
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 49.3
     outturn: 597
     natural_color: true
@@ -6683,7 +6654,7 @@ ben-nevis-29-tb:
     cask: Refill Sherry Butt
   bottling:
     bottler: thompson-bros
-    batching: single_cask
+    batching: single-cask
     abv: 48.9
     outturn: 436
     natural_color: true
@@ -6743,7 +6714,7 @@ craigellachie-23-wa:
     cask: Ex-Bourbon Barrel
   bottling:
     bottler: caskhound
-    batching: single_cask
+    batching: single-cask
     abv: 45.7
     outturn: 60
     natural_color: true
@@ -6774,7 +6745,7 @@ laphroaig-10-ad:
     cask: Refill Bourbon
   bottling:
     bottler: adelphi
-    batching: single_cask
+    batching: single-cask
     abv: 56.5
     outturn: 321
     natural_color: true
@@ -6804,7 +6775,7 @@ tobermory-15-mos:
     cask: Refill Bourbon Barrel
   bottling:
     bottler: mos
-    batching: single_cask
+    batching: single-cask
     abv: 53.5
     outturn: 260
     natural_color: true
@@ -6827,13 +6798,13 @@ tobermory-15-mos:
 tutti-frutti:
   production:
     vintage: 2014
-    producer: null
+    producer: undisclosed-single-malt
   maturation:
     age: 10
     cask: Moscatel Finish
   bottling:
     bottler: cask-wizard
-    batching: single_cask
+    batching: single-cask
     abv: 54.0
     outturn: 131
     natural_color: true
@@ -6864,7 +6835,7 @@ tutti-frutti:
 #     cask: #
 #   bottling:
 #     bottler: #
-#     batching: # single_cask, small_batch
+#     batching: # single-cask, small-batch
 #     abv: #
 #     outturn: #
 #     natural_color: #
