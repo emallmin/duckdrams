@@ -58,6 +58,8 @@
       name: India
     - type: country
       name: England
+    - type: country
+      name: USA
 
 - type: category
   name: Eau-de-vie
@@ -72,3 +74,5 @@
   items:
     - type: class
       name: Spirit Drink
+    - type: class
+      name: Rum

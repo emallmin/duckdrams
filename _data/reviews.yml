@@ -4852,6 +4852,693 @@ port-askaig-2014-eld:
       mark:
       punchline: Licking a peat bog
 
+#--- Unthematic tasting
+
+craigellachie-13-armagnac:
+  bottle: craigellachie-13-armagnac
+  date: 2025-10-22
+  post: unthematic-tasting
+  market_context:
+    availability: "€50"
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Sweet on the nose. Lots of orange and lemon zest, marzipan, grape skins, some chalk, dried herbs (including oregano), green pepper.
+    sipping: >
+      Heavy, robust spirit character, with lots of fruit and some dirtiness. Flavours of digestive biscuits, sultanas, nectarines, a subtle smokiness and herbal notes.
+    comments: >
+      Really quaffable stuff. Only during the second half of the dram did the mini-bottle defect show itself. It’s not the first time I observe this.<br><br>How does this compare to the regular 13yo? I don’t have a side by side comparison, but judging from memory I’d probably have a slight preference for the regular.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+smogen-6-100proof:
+  bottle: smogen-6-100proof
+  date: 2025-10-22
+  post: unthematic-tasting
+  market_context:
+    availability: "€60 (in Sweden) / €100 (Germany)"
+    estimated_price:
+      amount: 60
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Lots of woody notes (wood smoke, wood oil), also leather and hemp. Fruity backdrop with baked apples, and clementine juice. Some lighter floral notes flit about, too.
+    sipping: >
+      Viscous and towards the sweeter end, with a young sprightliness. Plum and strawberries, some honey-glazed ham, a nicely integrated wood smoke and tobacco, leather.
+    comments: >
+      I’m maybe being a little harsh on my rating of the nose, but it is too woody for balance. But on the palate, everything works a treat. With a bit more age perhaps it would be a real banger.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3.5
+
+craigellachie-18-ca:
+  bottle: craigellachie-18-ca
+  date: 2025-10-22
+  post: unthematic-tasting
+  market_context:
+    availability: "€110"
+    estimated_price:
+      amount: 110
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 4cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Very prominent lemon zest and other sour fruits greet the nose. There’s a little yeastiness; cinnamon bun dough. Fresh celery and sour plums? A hint of leather gloves.
+    sipping: >
+      Nice taste profile, quite briny, but with some lemony acidity for a good liveliness against otherwise quite musky notes of sherry casks, earth and ash tray that add some bitterness in the finish (maybe a tad too much). The tropical fruits are there as a flavour base, rather than top notes.
+    comments: >
+      Not far off from the official 17yo, but I still remember that as just a bit better, though a side-by-side would be needed.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 4
+      sip_fun_factor: 4
+
+jamaican-blend-15-wdc:
+  bottle: jamaican-blend-15-wdc
+  date: 2025-10-22
+  post: unthematic-tasting
+  market_context:
+    availability: "€120"
+    estimated_price:
+      amount: 120
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 4cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Intense toasted hazelnuts, overripe tropical fruits – pineapple juice, coconut milk, green apple skins, juniper berries, nail polish.
+    sipping: >
+      Goes down alarmingly well neat. Not a very sweet rum, even a bit drying. Salted peanuts (that’s it!) and biscuits. Mild tropical fruits, like guava. A bit of hemp. Medium-short aftertaste.
+    comments: >
+      Not quite the orgasmic experience I was hoping for, but well, a rum that can entertain a whisky lover.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3.5
+
+#--- October Black Box
+
+st-patricks-cask-strength:
+  bottle: st-patricks-cask-strength
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€70"
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Somewhat closed. There’s some stewed fruits, pancakes, syrup, light notes of fresh grass and flowers.
+    sipping: >
+      Lovely juicy notes of bourbon oak, with sweet fruit salad, pancakes. Brought down by being a bit too hot.
+    comments:
+      before_reveal: >
+        This has got to be some rather young New Wave stuff – in which case I would say, great, keep going! – or it could be a cask of some older liquid that just turned out quite hot, in which case it is a bit disappointing. In either case, though, it is the kind of oak juice that I like overall. Would guess 56%, 6yo, first or second-fill bourbon, Lowland/Highland.
+      after_reveal: >
+        I forgot to even reflect that it could be something different than Scotch, but indeed it is Irish.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+tamdhu-17-bnsp:
+  bottle: tamdhu-17-bnsp
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "currently €115"
+    estimated_price:
+      amount: 115
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      A gentle, sherried nose. Milk chocolate above all, candied fruits, strawberries, cola, cardamom bun.
+    sipping: >
+      Interestingly acidic, but not sharp; indeed, otherwise very rounded, and gently spicy. Flavourwise there’s orange and lime juice, like a tangy single-origin chocolate, and then a blooming tobacco-y and berry-laden finish. A slight metallic note.
+    comments:
+      before_reveal: >
+        This is a bit different. I don’t know if I should think of the sourness as a characteristic quality, or as a sign of poor sherry casks – that’s why blind tasting is so good, I can focus simply on the experience, and I am enjoying it a lot, though at some point it becomes a bit overwhelming. So I am a little bit ambivalent on the Deliciousness factor, but the really high Fun Factor can not be denied.<br><br>Apart from the acidity I would have guessed something like Tobermory. Age-wise I’d be somewhat surprised at sub-15yo, but it’s possible that it’s, say, a sherry octave of some lightly peated malt, that’s also been naturally or deliberately taken down in strength… Actually I don’t know how to think about this one!
+      after_reveal: >
+        Aha! I’m not so off. 17yo is unsurprising, and it’s a small sherry cask (quarter). I remember this release; it sold out very quickly, the price was good, on paper. In hindsight, I would’ve liked to have a bottle, but I wasn’t expecting this level of experience, on paper.<br><br>Ah, what the hell, let’s give it ❤️
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 4
+      sip_fun_factor: 4.5
+      heart: yes
+
+tullibardine-20:
+  bottle: tullibardine-20
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€160"
+    estimated_price:
+      amount: 160
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Generous orchard fruits, appletizer, sweet biscuits, vanilla. At first some solvent, booziness. With time increasingly floral.
+    sipping: >
+      Fruity and malty, on the sweeter side. Ripe melon, sweet wine, juicy oak. A little bitterness in the finish adds to the balance.
+    comments:
+      before_reveal: >
+        It’s a straightforward whisky, but very tasty and quaffable. Who could not love it?<br><br>My guess is that this is a relatively young, possibly Irish whisky, ex-bourbon or perhaps some wine STR or smaller proportion of ex-sweet wine casks. Feels like a good drinking strength, so around 46%.
+      after_reveal: >
+        That was pretty off as a guess! Tullibardine is often described as very floral, just as I found it here. The fact that those floral notes emerged more strongly with time in the glass also speaks for the age of the liquid. But overall it lacks the complexity one would expect from that age.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3
+
+old-pulteney-16:
+  bottle: old-pulteney-16
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€70"
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      A balanced, well-integrated sherry nose, with fruits, toffee, wood and some leather. Milk chocolate, cinnamon and clove, ice cream made with real vanilla, ripe orange, a very subtle smoky hint.
+    sipping: >
+      Round and drinkable, but with appreciable depth. Again, chocolate, orange marmalade, and some tropical fruits, very light leather and tobacco.
+    comments:
+      before_reveal: >
+        I’m really impressed. Over the years I’ve been moving away from sherried drams because I find them a bit too same-y, but this one reminds me how beautifully delicious and elegant a sherry maturation can be.<br><br>Can’t help but think we’ve got a 20-ish yo sherried Tullibardine, Glen Garioch or something of that caliber. Does remind me quite a bit of my beloved Signatory 31yo blended malt. ABV feels low, maybe 43%.
+      after_reveal: >
+        Huh! That’s a pleasant surprise. One can get a bottle for under €70 which makes it an absolute no-brainer for me. Actually, there’s a 46% version as well – I’ll get that one, which should be even better!
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4.5
+      sip_fun_factor: 3.5
+      heart: yes
+
+mossburn-cask-bill-2:
+  bottle: mossburn-cask-bill-2
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€35"
+    estimated_price:
+      amount: 35
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 2cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Light but vibrant floral and fruity profile. Apples, champagne, coconut, mint, some soft spices like cinnamon, vanilla and oak.
+    sipping: >
+      Comes on sweet and a little salty, like salted caramel, and quite spicy but not hot; then drier in the finish. Cumquats and green apples, cookies. Short bourbon-oak-laced aftertaste.
+    comments:
+      before_reveal: >
+        Tastes like a decent but not so distinct ex-bourbon whisky. Maybe a little spicier than I ideally prefer. Could be something like a Deanston. ABV feels maybe 44ish.
+      after_reveal: >
+        For an entry-level whisky it is not at all bad. Beside some of the spices I can’t really detect much sherry action here.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 2.5
+
+wolfburn-8-sauternes:
+  bottle: wolfburn-8-sauternes
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€70"
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      It’s not overwhelming, but there is a strange mix of banana, cheese doodles, and sweaty socks and rubber on top of an otherwise light and fruity whisky of more conventional Highland/Speyside style, sporting pear and lemon, cinnamon and pastry.
+    sipping: >
+      Satisfying mouthfeel, balanced sweetness and ABV. Tropical fruit, like ripe papaya and mango chutney, also some of the strange and rubbery in the early finish, but then gooseberries and custard with lingering sweetness.
+    comments:
+      before_reveal: >
+        There’s something fishy here. The slight sulphureous note points toward a wine cask of some sort; in addition I suspect it could be an ex-Islay cask of a non-Islay whisky, or it’s an exceedingly lightly peated whisky (just bringing a little phenolics). Say 48%, malt, but not necessarily single. Age max 10.
+      after_reveal: >
+        Funny, I thought Sauternes specifically but did not write it down – garr! With the knowledge in hand it is quite clear. Can’t say Wolfburn nailed this one, unfortunately. Without that rubbery aspect it would have been quite lovely.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3
+      nose_fun_factor: 4
+      sip_deliciousness: 3
+      sip_fun_factor: 3.5
+
+glen-moray-2006:
+  bottle: glen-moray-2006
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€135"
+    estimated_price:
+      amount: 135
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 2cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Pronounced but balanced sherry notes, very much towards cola, ginger ale, orange zest, coffee beans, and perhaps dates, but not so much raisins and sticky sweetness. Polished wood and leather too.
+    sipping: >
+      Sweet and salty, with some savouriness too. Punchy, with marmalades and fruit syrups, toffee and sweet liqueur, Belgian waffles with sugar crystals. Here we have more raisins as well, and generally a PX vibe. Definitely some cigar smoke.
+    comments:
+      before_reveal: >
+        Based on the taste I would have to say PX casks, but the nose some less brutish sherry. It’s a sherry bomb, but a tasty one. Happy to say it didn’t have a clear mini-bottle defect taste, in contrast to previous samples from whic.de. To add more to my guess: let’s say 54%, Highland, and not above 12yo. Something like a Glengoyne (though I’m pretty sure I don’t have that in the Black box stash).
+      after_reveal: >
+        Sure, didn’t have to be PX, Oloroso (and bourbon casks) makes sense too, especially on the nose. I’ve been critical of Glen Moray for having a very boring spirit profile, and this one is no exception, because it feels like the cask is carrying the entire experience – but the casks were great here and the end result much enjoyed.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+yellowstone-6:
+  bottle: yellowstone-6
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€70"
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Quite unfamiliar to me. Rosebush and an intense and aromatic note, mostly woody but also herbaceous. Sweetcorn and vanilla.
+    sipping: >
+      Sweet and dense. Vanilla spongecake, Chantilly cream, tangerines, flower bouquet, and loads of fresh oak. It does turn a bit soapy as the finish rolls on.
+    comments:
+      before_reveal: >
+        This is definitely not Scotch. In fact, I’m pretty sure this must be a bourbon. Not ex-bourbon cask, but an American Bourbon Whiskey. And in that case I seem to remember there being a sample of Yellowstone in the stash. Was it around the 47% mark? Gets a high fun-factor because this is outside what I usually drink.
+      after_reveal: >
+        Well, it was pretty obvious — and fun, and good. I’m organizing an “Oak-aged spirits” tasting for my colleagues and I’ll buy a bottle of this to represent bourbon.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3
+      nose_fun_factor: 4
+      sip_deliciousness: 3.5
+      sip_fun_factor: 4
+
+stauning-host:
+  bottle: stauning-host
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€45"
+    estimated_price:
+      amount: 45
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 2cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Very intense nose, with concentrated fruit (with wine gums, passion fruit curd), growing more floral, even soapy with time (camomile tea, lavender). There’s also a musty, autumnal earthiness. And some cinnamon, beside loads of vanilla.
+    sipping: >
+      Good mouthfeel, but feels like a bit higher ABV would have given it the proper oomph. Sweet and somewhat salty-savoury. Flavours are very much in line with the nose, with mangoes, syrupy sponge cake, and camomile, and perhaps oatmeal; it lands just a little flat (almost like an old-bottle effect, not to be confused with mini-bottle defect). Long, curdy aftertaste, like a very active bourbon cask.
+    comments:
+      before_reveal: >
+        My first thought was Irish, with that intense fruitiness. Then I started thinking it could be something non-Irish, bottled a long time ago (low abv, a little old-bottle effect, and old-school floral notes). In the end I’ll stick with Irish, and guess NAS, pot still, and 43-46%, definitely with bourbon barrels… Or perhaps it could be Sauternes or the like? Very curious to learn what this is.
+      after_reveal: >
+        Cool, I never would have guessed. It’s curious how I mention autumnal notes, and the name for the whisky, “Høst”, is cognate with my native Swedish “höst” = “autumn”, but apparently means harvest in Danish. Surprisingly flavourful for the ABV, but indeed it still shows on the palate that it’s lower than ideal. Cask-wise I feel I was close enough, with clear bourbon notes, but something sweet-winey. That wine cask also makes more sense of the fruity and floral notes for such a young spirit.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 4
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+benriach-malting-season:
+  bottle: benriach-malting-season
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€75"
+    estimated_price:
+      amount: 75
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 3cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Depending on how respectful one wants to be, one could call the nose “gentle” or “flat”. Buttercup, straw, citrus, underripe pear. Rather tired cask notes of vanilla and oak.
+    sipping: >
+      More action than the nose would suggest: it’s quite spicy, medium sweet, and one senses a rather muscular spirit. Some candylike fruit aromas; wine gums, pear drops. Alas, the staleness of the mini-bottle defect is very apparent.
+    comments:
+      before_reveal: >
+        Whatever whisky this is, this sample is no fair representation due to the strong mini-bottle off note that’s there on the palate, which may also explain the rather flat nose. Therefore I didn’t put any scores, though nothing suggests more than a low average.<br><br>Still, let me guess at a Highland single malt at 43-46% in the NAS-12yo range, refill casks.
+      after_reveal: >
+        This should be a quality dram, so I assume the disappointment is largely from the defect sample.
+    grade:
+      system: "multidim-2025" # scores withheld on purpose: defective sample (see comments)
+      nose_deliciousness:
+      nose_fun_factor:
+      sip_deliciousness:
+      sip_fun_factor:
+
+littlemill-12:
+  bottle: littlemill-12
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "€130 at auction"
+    estimated_price:
+      amount: 130
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 5cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Lively, fruit-pungent nose with streaks of herbal and woody notes running through. Pineapple, soda water, a little hemp. Rose?
+    sipping: >
+      Fruity and cereally but not at all sweet; really quite dry. There is a malty, biscuity, and robustly spirit driven base. Young but not hot, indeed quite rounded and creamy, and nothing is remotely off or unbalanced; but rather little of interest on top of this solid base, except a vaguely tropical sensation, perhaps pomelo or grapefruit. Short to medium finish.
+    comments:
+      before_reveal: >
+        The exotic elements on the nose made me think we might be in a different category than Scotch malt. But I think we still are. Something young, in bourbon barrels, seems a given; ABV short of 50%. Could either be a small independent distillery, or maybe a Diageo workhorse, blend-filler one; I can see this as providing an amazing base for a blend.
+      after_reveal: >
+        Ow, wow. Had completely forgotten about this one, that there could even be a closed distillery (let alone a favourite one) in the black box. I have to say, I can not fault it for the low ABV one bit, it still delivers. And I’m pleased with my blind judgment that the spirit is of a really great quality which confirms my general impression. At cask strength and higher age, Littlemill is close to peak whisky for me.<br><br>Finishing off the sample, reading some other people’s tasting notes, I can agree with lychee, and greasy metal workshop, grass… I would add cucumber. It’s really quite interesting. It’s crazy how review scores span 68 to 90 here, with an undeservedly low 79 average (which generally should mean barely drinkable by a serious whisky drinker). A WB score of at least 85 would be fair.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 2.5
+
+ben-nevis-16-dod:
+  bottle: ben-nevis-16-dod
+  date: 2025-10-31
+  post: october-black-box
+  market_context:
+    availability: "only available in Australia"
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Blind tasting notes from a 2cl sample bottle
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Very rich and aromatic. Grapefruit rind, custard, sawdust, metal shavings, light iodine and smoke, burned rice, mushrooms in soy sauce.
+    sipping: >
+      Salty, savoury; very maritime. Muscular spirit. Honey, hobnob, smoked meats … or seafood? Toasted nuts, vanilla ice cream.
+    comments:
+      before_reveal: >
+        Tastes like it could be a single-cask Ledaig (ex-bourbon). But I wouldn’t be too surprised if it turned out to be a peated Highland or Speyside, maybe Benromach. Really great and moreish. I’d be quite happy to have a bottle!
+      after_reveal: >
+        Peated Highland indeed – and a Ben Nevis at that! No wonder it fell to my taste. That seafood and grapefruit did indeed occur in my review #2, a Signatory Ben Nevis.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+#--- Another walk in the park
+
+highland-park-18-viking-pride:
+  bottle: highland-park-18-viking-pride
+  date: 2025-11-19
+  post: another-walk-in-the-park
+  market_context:
+    availability: "€150"
+    estimated_price:
+      amount: 150
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Warming spices, well-integrated sherry notes, and earthy, lightly peaty undertones. I’m getting honey, dates, orange peels, liquorice, cinnamon and cloves, as well as lightly metallic, muddy, and vegetal notes.
+    sipping: >
+      Relatively sweet and mouth-filling, with oak influence befitting the age statement. Caramel, salted Brezel, cola, orange, leather and a light vegetal peat running through, with heather and cigar smoke.
+    comments: >
+      I enjoyed this more than I thought I would. I still think 43% is unacceptable for a €150 bottle (though it’s common for an official bottling of an 18yo flagship). But the profile and general balance of sherry and peat is really great.<br><br>I was fearing it would be yet another overoxidized sample from whic.de (especially at 43%), but I detected nothing wrong here except in the very last few drops.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+highland-park-16-twisted-tattoo:
+  bottle: highland-park-16-twisted-tattoo
+  date: 2025-11-19
+  post: another-walk-in-the-park
+  market_context:
+    availability: "sold out"
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      First impression is soft and buttery. Citrus, stewed apples, maybe some champagne. And woodiness: dry twigs, pine cones, that sort of thing; and vegetal, hempy, smoky aromas.
+    sipping: >
+      Here we are a step up in the expressiveness of the palate – that extra ABV does the trick. Very oily and mouthfilling, with sweetness and saltiness. Again, salted Brezel, toffee, orange peel, but a much more pronounced yet rounded tobacco.
+    comments: >
+      No obvious sherry notes, which makes sense because this is ex-bourbon and Rioja cask. I’d like the 18yo, with that sherry profile, with the same oomph in terms of strength and peat as this one.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+highland-park-cs-3:
+  bottle: highland-park-cs-3
+  date: 2025-11-19
+  post: another-walk-in-the-park
+  market_context:
+    availability: "€70"
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Buttery, aromatic, and dirty! Sponge cake, citrus, raspberries, flowers. A little rubbery and metallic, and earthy animal shed notes.
+    sipping: >
+      Sweet, salted caramel. Works neat, but more drinkable with water. Juicy stone fruits, honey, vanilla, and lightly dirty, farmy.
+    comments: >
+      It packs a punch, but comes up short of the Twisted Tattoo.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+highland-park-11-2009:
+  bottle: highland-park-11-2009
+  date: 2025-11-19
+  post: another-walk-in-the-park
+  market_context:
+    availability: "€130"
+    estimated_price:
+      amount: 130
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Starting to notice a theme: buttery, heathery-floral and earthy. Here the sherry is asserting itself again (moderately), with dried fruits (dates, raisins), fruit cake, fresh citrus, and some warming spices. Slightly fermented, beer-y, and earthy, dirty. With water, I’m getting a delectable old-Armagnac, rancio’d note.
+    sipping: >
+      Powerful, rather drying and a little tannic, but to positive effect. Honey-draped, roasted almonds, dry wood, leather, tobacco, vegetal peat.
+    comments: >
+      This one hit the mark – it has the tobacco-y notes of the Twisted Tattoo, but more of the lovely sherry notes of the 18yo, with the single-cask punch of the “Release No. 3”.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+highland-park-10-2009:
+  bottle: highland-park-10-2009
+  date: 2025-11-19
+  post: another-walk-in-the-park
+  market_context:
+    availability: "€95"
+    estimated_price:
+      amount: 95
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      We’ve been here before: buttery sherry notes, honey, stewed apples, floral, heather-y notes, freshly baked bread. But then there’s a real waxy, oily note here that wasn’t as strong in the other ones.
+    sipping: >
+      Similar to the 11yo (2009), but dial down the peat and sherry somewhat, and make it more creamy. There’s a tonic, almost medicinal quality too.
+    comments: >
+      I’m a bit saturated, but this falls somewhere between the Release No. 3 and the 11yo for me.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3.5
+
+#--- Port Charlotte comes of age
+
+port-charlotte-10:
+  bottle: port-charlotte-10
+  date: 2025-12-13
+  post: port-charlotte-comes-of-age
+  market_context:
+    availability: "Retails for around €50"
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: Bottle-kill tasting
+    blind: no
+  review:
+    intro: >
+      For today’s tasting, the 10yo will set the reference point.
+    nosing: >
+      Obviously, a maritime and heavily peated nose. Salty seawater, delicious dried seaweed, smoked fish, tar, a bit of sulphur and rubber. But also yellow fruits like peaches and apricots, lemon curd, toasted almonds and cereals.
+    sipping: >
+      Delicious to sip, but I can tell it’s about time to finish off this bottle; less punchy than I remember it. Very briny and savoury. That seaweed / nori note comes through, as do charred lemons, stone fruits. Very long finish, leaving a savoury and ashy taste.
+    comments: >
+      This is, in my opinion, the best standard Islay whisky one can get! This bottle is the second one I finish, and I have two more in the stash. I tend to wait until I see an offer for €45 to restock.
+    grade:
+      system: onlyheart-2025
+      heart: yes
+      mark: "⭐ Great Value"
+
+port-charlotte-15-nouet:
+  bottle: port-charlotte-15-nouet
+  date: 2025-12-13
+  post: port-charlotte-comes-of-age
+  market_context:
+    availability:
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Tasting from 2cl sample
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The nose is more closed than the 10yo, but this is maybe more to do with aeration than anything. I perceive it as brighter (throw in some apples, and more lemon and vanilla), and less maritime and peaty. Overall rather more integrated, as one might expect.
+    sipping: >
+      Also savoury, salty and briny on the tongue, but with more fresh fruits and pastry (apple pie) and definitely honey. That said, the peat remains strong, and there is also a farmy quality (animal shed, ripe cheese).
+    comments: >
+      I would say it’s more balanced and precise than the 10yo (though there’s nothing wrong with the 10yo), while also just slightly different, with the added brightness.
+    grade:
+      system: onlyheart-2025
+      heart: yes
+
+port-charlotte-18:
+  bottle: port-charlotte-18
+  date: 2025-12-13
+  post: port-charlotte-comes-of-age
+  market_context:
+    availability: "Sold out; retailed around €200"
+    estimated_price:
+      amount: 200
+      currency: EUR
+  sample_context:
+    desc: Tasting from 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The longer interaction with seasoned wood is clearly noticeable. The same DNA as the 10yo, but I’m getting more cured meats and dried fruits, more oak spices, and old musty cigar-room. And mushroom hunting in the woods among sappy pines…
+    sipping: >
+      Like all the PCs, very drinkable despite the high ABV and flavour intensity. Compared to the 10yo we get more sweetness and roundedness, and leather and cigar notes. A bit more sulphur as well, but still as a positive contribution. A little mint detectable. Again a long, savoury and ashy finish.
+    comments: >
+      Well balanced and delicious. It is a step up from the 10yo in terms of balance and complexity, but not to the point of justifying nearly 4x the price. Still, as a special treat I enjoy this very much.
+    grade:
+      system: onlyheart-2025
+      heart: yes
+
 #--unleash Clynelish ---------------------------
 
 cataibh-10-ch:

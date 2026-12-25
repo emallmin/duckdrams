@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-25 (batch of 10 posts 2025-01 – 2025-05; wider typo policy).
+Last updated: 2026-12-25 (4 posts 2025-10 – 2025-12; score-bar and minimal formats).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -126,6 +126,21 @@ Variant of §3.2 a few weeks later:
   `comments.after_reveal` (template: "Blind stoplight" comment at the end of `reviews.yml`). The
   *Before reveal* label can be missing (HP 10): same mapping.
 
+### 3.4 "Score bar" format (seen 2025-10 – 2025-11)
+
+- Heading and "•" spec line as in §3.3. **Nosing** and **Sipping** are each followed by the labels
+  Deliciousness / Fun factor and two bar images (`[SCORE BAR x]` in the sheet, same order); then
+  **Comments**. System `multidim-2025`, see §5. An optional *Personal favourite* ❤️ → `heart: yes`.
+- Blind variant (October Black Box): *Before reveal* (often missing) / *After reveal* as in §3.3.
+- A bottle without a WB link lands in a PROSE section of the sheet (the Jamaican rum).
+
+### 3.5 Minimal format (seen 2025-12, Port Charlotte)
+
+- Heading without separators, italic spec/sample lines, then unlabelled paragraphs: nose, palate,
+  comments (optionally an intro line first). Ends with *Personal favourite* ❤️ / *Great Value* ⭐.
+  System `onlyheart-2025`; the ⭐ goes in `mark: "⭐ Great Value"`.
+- Every block has an empty, invisible link to WB 284736 (Glenrothes): template leftover, ignore it.
+
 ## 4. Bottles (`_data/bottles.yml`)
 
 - Key: `<distillery>-<age>-<bottler abbrev>` (MAINTAINER §3.1); for official bottlings,
@@ -217,6 +232,11 @@ Variant of §3.2 a few weeks later:
   reviews (`glenrothes-36-twj` …). If the old review has
   no grade label at all (the owner sometimes withheld one on purpose), keep the system and leave
   `score:` empty with a comment saying why.
+  **`multidim-2025` fields** (autumn 2025): `nose_deliciousness`, `nose_fun_factor`,
+  `sip_deliciousness`, `sip_fun_factor`, plain numbers. The old posts show them as colour-bar images:
+  `bar2_3.5.png` = 3.5, `bar2_4.png` = 4. The port sheet prints these as `[SCORE BAR 3.5]` in the
+  Text block. The numbers are recorded in the YAML but deliberately not displayed (owner,
+  2026-12-25). Precedent: `convalmore-20-sv-2025`.
 - **New producers**: when the producer isn't in `producers.yml` (the sheet's NOTE says so), add
   a full `kind: distillery` entry in the right region section, with `category`/`class`/`region`
   strings copied from a sibling (they must match `categories.yml`). Add `owner`/`founded` only if
@@ -331,6 +351,11 @@ Variant of §3.2 a few weeks later:
 | 2026-12-25 | 2025-04-12-from-still-to-snifter-in-a-semi-century | Subagent port. springbank-18-sv, ardbeg-19-sv, caol-ila-19-fc, WB pages. New bottler `first-cask`. |
 | 2026-12-25 | 2025-05-04-ghost-safari-double-kill | Subagent port. kinclaith-1966-gm, killyloch-1972-sv, WB pages. New producers kinclaith, killyloch. Links back to long-gone-glens. |
 | 2026-12-25 | (the ten above) | All ten had **owner partial ports** in `_posts/` (Markdown bullets Info/Nosing/Sipping/Comments/Score, note "This post has be ported…"). Used as a second source next to the sheet; the partials were word-for-word copies apart from dropped italics/links and a few copy slips (⚫⚫⚫ for "no judgement" values). The sheet stays the main source. Combined notes: `port_cache/batch-2025-01-05.report.md`. |
+| 2026-12-25 | 2025-10-22-unthematic-tasting | §3.4. 4 bottles, WB pages except the rum. First rum: new class `Rum` (Other), producer `jamaican-blended-rum`, bottler `wu-dram-clan` (joint with Flickenschild, in `series`). Rum photo is an old-blog URL (not on WB). |
+| 2026-12-25 | 2025-10-31-october-black-box | §3.4 blind. 12 bottles, WB pages. New producers tamdhu, glen-moray, benriach, old-pulteney, mossburn-blended-malt, st-patricks, limestone-branch + line yellowstone (new country USA); bottlers douglas-of-drumlanrig, mossburn. ❤️ Tamdhu, Old Pulteney. Benriach deliberately unscored. |
+| 2026-12-25 | 2025-11-19-another-walk-in-the-park | §3.4. 5 official Highland Parks, WB pages. |
+| 2026-12-25 | 2025-12-13-port-charlotte-comes-of-age | §3.5. 3 Port Charlottes, WB pages, all ❤️, 10yo also "⭐ Great Value". |
+| 2026-12-25 | (the four above) | Ported without subagents: one script lifted text and scores from the sheets, with each typo fix as an exact replacement that must match once. Kept the text verbatim cheaply. |
 
 ## 9. Known quirks
 

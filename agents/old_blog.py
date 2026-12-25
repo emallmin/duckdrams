@@ -34,6 +34,7 @@ UA = {"User-Agent": "Mozilla/5.0 (duckdrams porter)"}
 OLD_POST_RE = re.compile(r"https?://(?:www\.)?duckdrams\.com/(\d{4})/(\d{2})/(\d{2})/([^/?#]+)/?")
 WB_RE = re.compile(r"whiskybase\.com/whiskies/whisky/(\d+)")
 UPLOAD_RE = re.compile(r"(?:i\d\.wp\.com/)?duckdrams\.com/wp-content/uploads/(\d{4}/\d{2}/[^?\"'\s]+)")
+SCORE_BAR_RE = re.compile(r"bar\d*_(\d(?:\.\d+)?)")  # bar2_3.5.png = score 3.5 (multidim-2025)
 SPEC_RE = re.compile(r"^\s*([A-Z][A-Za-z &/]+?):\s*(.*)$")
 PLACEHOLDER_MARK = "will soon be ported from the old blog"
 DOTS = "· · ·"  # WP "dots" separator; the old theme used it to close a review block
@@ -107,7 +108,7 @@ def wb_bottle(path, wb_id):
     prods = yaml.safe_load((ROOT / "_data" / "producers.yml").read_text(encoding="utf-8")) or {}
     bots = yaml.safe_load((ROOT / "_data" / "bottlers.yml").read_text(encoding="utf-8")) or {}
     pname = b["production"]["producer"]
-    hits = [k for k, v in prods.items() if _norm(k) == _norm(pname) or _norm((v or {}).get("name")) == _norm(pname)]
+    hits = [k for k, v in prods.items() if _norm(k) == _norm(pname) or _norm((v or {}).get("name")) == _norm(pname)] if _norm(pname) else []
     if hits:
         b["production"]["producer"] = hits[0]
     else:
@@ -211,6 +212,9 @@ def inline_md(node, links):
 def img_md(img):
     src = img.get("data-orig-file") or img.get("src", "")
     orig, fname = original_upload(src)
+    bar = SCORE_BAR_RE.match(fname or src.rsplit("/", 1)[-1])
+    if bar:  # multidim-2025 score bar: keep it inline as text, next to its label
+        return f"[SCORE BAR {bar.group(1)}]"
     size = img.get("data-orig-size", "")
     return f"![{img.get('alt', '')}]({orig})" + (f" <!-- file: {fname} {size} -->" if fname else "")
 
@@ -241,6 +245,8 @@ def blocks_md(node, links, out):
             for cap in c.find_all("figcaption"):
                 out.append("*caption:* " + inline_md(cap, links).strip())
             out.append("<!-- GALLERY end -->")
+        elif c.name == "figure" and c.find("table"):  # keep the cell labels next to any images
+            blocks_md(c, links, out)
         elif c.name == "figure":
             for img in c.find_all("img"):
                 out.append(img_md(img))

@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "DuckDrams: save WB tabs",
+  "version": "1.0",
+  "description": "Saves every open Whiskybase bottle tab as <wb_id>.html into Downloads/duckdrams/.",
+  "action": { "default_title": "Save all open Whiskybase bottle tabs" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["scripting", "downloads"],
+  "host_permissions": ["https://www.whiskybase.com/*"]
+}

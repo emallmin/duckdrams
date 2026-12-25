@@ -31,6 +31,13 @@ flickenschild:
   status: "Active"
   country: "Germany"
 
+wu-dram-clan:
+  name: "Wu Dram Clan"
+  # wb_code: # check! WB code not known (no WB page)
+  kind: bottler
+  status: "Active"
+  country: "Germany" # check!
+
 
 signatory:
   name: "Signatory Vintage"
@@ -83,6 +90,12 @@ douglas-laing:
   wb_code: DL
   kind: bottler
   status: Active
+  country: UK
+
+douglas-of-drumlanrig:
+  name: "Douglas of Drumlanrig" # a Douglas Laing label
+  wb_code: DoD
+  kind: bottler
   country: UK
 
 hunter-laing:
@@ -250,6 +263,13 @@ gortinore:
 brave-new-spirits:
   name: Brave New Spirits
   kind: bottler
+  country: UK
+
+mossburn:
+  name: "Mossburn"
+  wb_code: MDB # WB name: "Mossburn - Distillers & Blenders"
+  kind: bottler
+  status: "Active"
   country: UK
 
 caskhound:

@@ -35,6 +35,7 @@
   <!--Image -->
   {% assign image = bottle.meta.image %}
   {% assign wb_id = bottle.meta.whiskybase_id %}
+  {% assign wb_url = nil %}
   {% if wb_id %}
     {% assign wb_url = "https://www.whiskybase.com/whiskies/whisky/" | append: wb_id %}
   {% endif %}

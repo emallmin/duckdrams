@@ -4766,6 +4766,710 @@ port-askaig-2014-eld:
       url: https://static.whiskybase.com/storage/whiskies/2/3/2790/416734-big.jpg
       source: whiskybase
 
+#--- Unthematic tasting
+
+craigellachie-13-armagnac:
+  production:
+    vintage: #
+    producer: craigellachie
+  maturation:
+    age: 13
+    cask: Bas-Armagnac cask finish
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022 # WB: 12.03.2022
+    size: 700
+  marketing:
+    series: French Bas-Armagnac
+    name: Bas-Armagnac Cask Finish
+    released: #
+    rrp:
+      amount: 50 # "€50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 217429
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/7429/367772-big.jpg
+      source: whiskybase
+
+smogen-6-100proof:
+  production:
+    vintage: #
+    producer: smogen
+  maturation:
+    age: 6
+    cask: Sherry quarter casks
+  bottling:
+    bottler:
+    batching: small-batch # Batch 2 (L002)
+    abv: 57.1
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2020
+    size: 500
+  marketing:
+    series: Sherry Quarter Casks
+    name: 100 Proof
+    released: #
+    rrp:
+      amount: 60 # "€60 (in Sweden) / €100 (Germany)" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 174179
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/7/4179/304424-big.jpg
+      source: whiskybase
+
+craigellachie-18-ca:
+  production:
+    vintage: #
+    producer: craigellachie
+  maturation:
+    age: 18
+    cask: Refill Oloroso sherry # WB: Refill Oloroso hogsheads
+  bottling:
+    bottler: cadenheads
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025 # WB: 10.07.2025
+    size: 700
+  marketing:
+    series: Original Collection
+    name: #
+    released: #
+    rrp:
+      amount: 110 # "€110" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 281950
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/8/1950/507206-big.jpg
+      source: whiskybase
+
+jamaican-blend-15-wdc:
+  production:
+    vintage: 2009
+    producer: jamaican-blended-rum
+  maturation:
+    age: 15
+    cask: Bourbon and etc casks # check! possibly a copy-paste leftover in the old post
+  bottling:
+    bottler: wu-dram-clan
+    batching: #
+    abv: 56.8
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 700 # check! not stated
+  marketing:
+    series: A joint bottling with Flickenschild
+    name: #
+    released: #
+    rrp:
+      amount: 120 # "€120" in the old post; sold at https://www.whizita.de/de/product/jamaican-blend-15-jahre-568/
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image: # old-blog copy; not on Whiskybase
+      url: https://files.emilmallmin.com/jamaican_blend_15-1.png
+      source: self
+
+#--- October Black Box
+
+st-patricks-cask-strength:
+  production:
+    vintage: #
+    producer: st-patricks
+  maturation:
+    age: #
+    cask: Bourbon casks
+  bottling:
+    bottler:
+    batching: #
+    abv: 53
+    outturn: 1425
+    natural_color: yes # check! WB: Colored
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700
+  marketing:
+    series: Oak Aged Irish Whiskey
+    name: Cask Strength
+    released: #
+    rrp:
+      amount: 70 # "€€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 86526
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/8/6/526/135935-big.jpg
+      source: whiskybase
+
+tamdhu-17-bnsp:
+  production:
+    vintage: #
+    producer: tamdhu
+  maturation:
+    age: 17
+    cask: Finished in 1st fill Oloroso Sherry
+  bottling:
+    bottler: brave-new-spirits
+    batching: #
+    abv: 50.1
+    outturn: 280
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700
+  marketing:
+    series: Whisky Heroes
+    name: The Lure of the Sirens
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 261153
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/1153/474077-big.jpg
+      source: whiskybase
+
+tullibardine-20:
+  production:
+    vintage: #
+    producer: tullibardine
+  maturation:
+    age: 20
+    cask: 1st fill Bourbon Barrel # from WB; old post: "Bourbon and etc casks"
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 2017 # WB: 23.02.2017
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 160 # "€160" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 219938
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/9938/390069-big.jpg
+      source: whiskybase
+
+old-pulteney-16:
+  production:
+    vintage: #
+    producer: old-pulteney
+  maturation:
+    age: 16
+    cask: American ex-Bourbon & Spanish Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 2023 # WB: 15.08.2023
+    size: 700
+  marketing:
+    series: Travelers' Exclusive
+    name: #
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 247084
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/7084/457062-big.jpg
+      source: whiskybase
+
+mossburn-cask-bill-2:
+  production:
+    vintage: #
+    producer: mossburn-blended-malt
+  maturation:
+    age: #
+    cask: Refill ex-Bourbon + Oloroso Sherry Finish
+  bottling:
+    bottler: mossburn
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 30.04.2021
+    size: 700
+  marketing:
+    series: #
+    name: The Mossburn Cask Bill No 2
+    released: #
+    rrp:
+      amount: 35 # "€35" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 225282
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/5282/400708-big.jpg
+      source: whiskybase
+
+wolfburn-8-sauternes:
+  production:
+    vintage: 2016
+    producer: wolfburn
+  maturation:
+    age: 8
+    cask: Bourbon + First-Fill Sauternes Finish
+  bottling:
+    bottler:
+    batching: small-batch
+    abv: 50
+    outturn: 1250
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: Vibrant Stills - Small Batch # WB: bottled for Alba Import (Germany)
+    name: #
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 262074
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/2074/469779-big.jpg
+      source: whiskybase
+
+glen-moray-2006:
+  production:
+    vintage: 2006
+    producer: glen-moray
+  maturation:
+    age: #
+    cask: Bourbon and Oloroso sherry
+  bottling:
+    bottler:
+    batching: single-cask # cask 99505
+    abv: 53.8 # check! WB: 52.8
+    outturn: #
+    natural_color: yes # from the old post; WB: not stated
+    unchillfiltered: yes
+    bottling_date: 2018
+    size: 700
+  marketing:
+    series: Master Distiller's Selection
+    name: #
+    released: #
+    rrp:
+      amount: 135 # "€135" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 129397
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/2/9397/305904-big.jpg
+      source: whiskybase
+
+yellowstone-6:
+  production:
+    vintage: #
+    producer: yellowstone
+  maturation:
+    age: 6
+    cask: Virgin American Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 50
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 750
+  marketing:
+    series: Family Recipe # WB label: Celebrating 150 Years (1872 - 2022)
+    name: #
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 221964
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/1964/397287-big.jpg
+      source: whiskybase
+
+stauning-host:
+  production:
+    vintage: #
+    producer: stauning
+  maturation:
+    age: #
+    cask: American oak and Port
+  bottling:
+    bottler:
+    batching: #
+    abv: 40.5
+    outturn: #
+    natural_color: yes # from WB
+    unchillfiltered: yes # from WB
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: Double Malt # single grain (malt & rye)
+    name: HØST
+    released: #
+    rrp:
+      amount: 45 # "€45" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 251105
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/1105/488514-big.jpg
+      source: whiskybase
+
+benriach-malting-season:
+  production:
+    vintage: 2012
+    producer: benriach
+  maturation:
+    age: #
+    cask: Bourbon / Virgin Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 48.7
+    outturn: 6672
+    natural_color: yes # from WB
+    unchillfiltered: yes # from WB
+    bottling_date: 2021 # WB: 21.-22.06.2021
+    size: 700
+  marketing:
+    series: First Edition
+    name: Malting Season
+    released: #
+    rrp:
+      amount: 75 # "€75" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 189361
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/8/9361/333734-big.jpg
+      source: whiskybase
+
+littlemill-12:
+  production:
+    vintage: #
+    producer: littlemill
+  maturation:
+    age: 12
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 255
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/5/87809-big.jpg
+      source: whiskybase
+
+ben-nevis-16-dod:
+  production:
+    vintage: 1998 # WB: 12.1998
+    producer: ben-nevis-peated # check! the post calls it "Peated Highland indeed"; WB doesn't say peated
+  maturation:
+    age: 16
+    cask: Refill hogshead
+  bottling:
+    bottler: douglas-of-drumlanrig
+    batching: single-cask # cask LD 11392
+    abv: 54.1
+    outturn: 191
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2015 # WB: 03.2015
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 162990
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/6/2990/275793-big.jpg
+      source: whiskybase
+
+#--- Another walk in the park
+
+highland-park-18-viking-pride:
+  production:
+    vintage: #
+    producer: highland-park
+  maturation:
+    age: 18
+    cask: Sherry seasoned oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: yes # from WB
+    unchillfiltered: #
+    bottling_date: 2020
+    size: 700
+  marketing:
+    series: #
+    name: Viking Pride
+    released: #
+    rrp:
+      amount: 150 # "€150" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 185414
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/8/5414/322620-big.jpg
+      source: whiskybase
+
+highland-park-16-twisted-tattoo:
+  production:
+    vintage: #
+    producer: highland-park
+  maturation:
+    age: 16
+    cask: Rioja Seasoned Wine Casks & 1st Fill Bourbon
+  bottling:
+    bottler:
+    batching: #
+    abv: 46.7
+    outturn: #
+    natural_color: yes # from WB
+    unchillfiltered: no # WB: Chill Filtered
+    bottling_date: 2019
+    size: 700
+  marketing:
+    series: #
+    name: Twisted Tattoo
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 147779
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/4/7779/250125-big.jpg
+      source: whiskybase
+
+highland-park-cs-3:
+  production:
+    vintage: #
+    producer: highland-park
+  maturation:
+    age: #
+    cask: First Fill Sherry American & European Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 64.1
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes # from WB
+    bottling_date: 2022 # WB: 10.05.2022
+    size: 700
+  marketing:
+    series: Cask Strength - Robust & Intense
+    name: Release No. 3
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 217144
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/7144/400118-big.jpg
+      source: whiskybase
+
+highland-park-11-2009:
+  production:
+    vintage: 2009
+    producer: highland-park
+  maturation:
+    age: 11
+    cask: Refill hogshead
+  bottling:
+    bottler:
+    batching: single-cask # cask 4860
+    abv: 63.6
+    outturn: 285
+    natural_color: yes # from WB
+    unchillfiltered: yes # from WB
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: Single Cask Series # WB: bottled for Germany
+    name: #
+    released: #
+    rrp:
+      amount: 130 # "€130" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 209027
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/9027/368564-big.jpg
+      source: whiskybase
+
+highland-park-10-2009:
+  production:
+    vintage: 2009
+    producer: highland-park
+  maturation:
+    age: 10
+    cask: Refill butt
+  bottling:
+    bottler:
+    batching: single-cask # cask 3944
+    abv: 66.5
+    outturn: 577
+    natural_color: yes # from WB
+    unchillfiltered: yes # from WB
+    bottling_date: 2020
+    size: 700
+  marketing:
+    series: Single Cask Series # WB: bottled for Kirsch Import (Germany)
+    name: #
+    released: #
+    rrp:
+      amount: 95 # "€95" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 182851
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/8/2851/316632-big.jpg
+      source: whiskybase
+
+#--- Port Charlotte comes of age
+
+port-charlotte-10:
+  production:
+    vintage: #
+    producer: port-charlotte
+  maturation:
+    age: 10
+    cask: 75% 1st+2nd Fill Bourbon, 25% French Wine # from WB
+  bottling:
+    bottler:
+    batching: #
+    abv: 50
+    outturn: #
+    natural_color: yes # from WB
+    unchillfiltered: yes # from WB
+    bottling_date: 2024 # check! from the WB page (02.10.2024); the bottle tasted may be another batch
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 50 # "around €50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 269784
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/9784/485936-big.jpg
+      source: whiskybase
+
+port-charlotte-15-nouet:
+  production:
+    vintage: 2001 # WB: 07.2001
+    producer: port-charlotte
+  maturation:
+    age: 15
+    cask: 1st fill bourbon
+  bottling:
+    bottler:
+    batching: single-cask # cask 270
+    abv: 50
+    outturn: 214
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2016 # WB: 10.2016
+    size: 700
+  marketing:
+    series: #
+    name: Private Cask Martine Nouet
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 101867
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/0/1867/165871-big.jpg
+      source: whiskybase
+
+port-charlotte-18:
+  production:
+    vintage: #
+    producer: port-charlotte
+  maturation:
+    age: 18
+    cask: 74% refill sherry, 26% refill French Oak Wine
+  bottling:
+    bottler:
+    batching: #
+    abv: 54.3
+    outturn: 6000
+    natural_color: yes # from WB
+    unchillfiltered: yes # from WB
+    bottling_date: 2023 # WB: 07.11.2023
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 200 # "around €200" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 249343
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/9343/448089-big.jpg
+      source: whiskybase
+
 highland-19-wf:
   production: 
     vintage: 2000

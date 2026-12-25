@@ -131,6 +131,17 @@ wolfburn:
   category: "Scotch Whisky"
   class: "Single Malt"
 
+old-pulteney:
+  name: "Old Pulteney"
+  kind: distillery
+  status: "Active"
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+  owner: "Inver House Distillers" # check! WB calls the distillery "Pulteney"
+
 loch-lomond:
   name: "Loch Lomond"
   kind: distillery
@@ -524,6 +535,39 @@ aultmore:
   owner: "Bacardi (John Dewar & Sons)" # check!
   founded: 1896 # check!
 
+tamdhu:
+  name: "Tamdhu"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+  owner: "Ian Macleod Distillers" # check!
+
+glen-moray:
+  name: "Glen Moray"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+  owner: "La Martiniquaise" # check!
+
+benriach:
+  name: "Benriach"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no # core style; peated expressions exist
+  owner: "Brown-Forman" # check!
+
 glencadam:
   name: "Glencadam"
   kind: distillery
@@ -748,6 +792,13 @@ thompson-bros-blended-malt:
   country: Scotland
   category: Scotch Whisky
   class: Blended Malt
+
+mossburn-blended-malt:
+  name: "Blended Malt"
+  kind: blender
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Blended Malt"
 
 compass-box:
   name: Compass Box
@@ -1177,6 +1228,21 @@ cotswolds:
   class: Single Malt
   founded: 2014
 
+limestone-branch:
+  name: "Limestone Branch Distillery"
+  kind: distillery
+  status: "Active"
+  country: "USA"
+  category: "World Whisky"
+  class: "Kentucky Straight Bourbon"
+  peated: no
+
+yellowstone:
+  name: "Yellowstone"
+  kind: line # Limestone Branch's bourbon brand
+  distillery: limestone-branch
+  peated: no
+
 jlp:
   name: Jean-Luc Pasquet
   kind: distillery
@@ -1211,6 +1277,15 @@ west-cork:
   country: Ireland
   category: Irish Whiskey
   class: Single Malt
+
+st-patricks:
+  name: "St. Patrick's Distillery"
+  kind: distillery
+  status: # check! not known
+  country: "Ireland"
+  category: "Irish Whiskey"
+  class: "Blended Irish Whiskey"
+  peated: no
 
 skellig:
   name: Skellig Six18 Distillery
@@ -1252,6 +1327,14 @@ undisclosed-single-malt:
   country: Scotland # check! assumed Scotch (tutti-frutti)
   category: Scotch Whisky
   class: Single Malt
+
+jamaican-blended-rum:
+  name: "Jamaican Blended Rum"
+  kind: undisclosed
+  country: "Jamaica"
+  category: "Other"
+  class: "Rum"
+  style: "Blended rum"
 
 irish-whiskey:
   name: Irish Whiskey
