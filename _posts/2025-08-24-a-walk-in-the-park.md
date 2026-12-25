@@ -8,6 +8,8 @@ header:
   overlay_image: https://files.emilmallmin.com/hp_blackwhite.png
   overlay_filter: 0.5
   teaser: https://files.emilmallmin.com/hp_blackwhite.png
+excerpt: >
+  "Does anybody else find the newer Highland Park bottles grotesque?" Yes. Yes, I do. “Viking Scars”, “Viking Honour”, “Viking Heart”, “Dragon Legend”, “Twisted Tattoo”, “Loyalty of the Wolf”. Except, these bottles are no longer new (the post is from 5 years ago), but replaced by a new sleeker range, dispensing with the cringe. So before these grotesque bottles fall into the memory hole, I wanted to take the chance to try them (though the 12, 15, and 18 may stay the same under the hood).
 ---
 <img src="https://files.emilmallmin.com/hp_design_complaint.png" alt="">
 
