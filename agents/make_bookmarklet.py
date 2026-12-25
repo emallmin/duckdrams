@@ -49,14 +49,18 @@ data = {
     },
 }
 
+def build(src):
+    """Minify: drop whole-line // comments, join lines (the sources are written to allow this)."""
+    lines = [ln.strip() for ln in src.splitlines()]
+    js = " ".join(ln for ln in lines if ln and not ln.startswith("//"))
+    return "javascript:" + quote(js, safe="~()*!.'")
+
+
 src = (AGENTS / "wb_bookmarklet.js").read_text(encoding="utf-8")
 assert "__DATA__" in src
 src = src.replace("__DATA__", json.dumps(data, ensure_ascii=True, separators=(",", ":")))
-
-# Minify: drop whole-line // comments, join lines (the source is written to allow this).
-lines = [ln.strip() for ln in src.splitlines()]
-js = " ".join(ln for ln in lines if ln and not ln.startswith("//"))
-url = "javascript:" + quote(js, safe="~()*!.'")
+url = build(src)
+save_url = build((AGENTS / "wb_save_bookmarklet.js").read_text(encoding="utf-8"))
 
 page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>DuckDrams WB bookmarklet</title>
@@ -69,9 +73,18 @@ textarea{{width:100%;height:8em;font:11px monospace}}</style></head><body>
 <code>bottles.yml</code> entry and copies it to the clipboard. Lines marked <code># check!</code> need a look.</p>
 <p>Built from {len(data['producers'])} producers, {len(data['bottlers'])} bottlers and {len(data['bottleKeys'])} bottles.
 Rebuild after adding new ones (<code>agents/make_bookmarklet.py</code>) and replace the bookmark.</p>
+<p>The panel's <b>Save HTML</b> button downloads the page as <code>&lt;wb_id&gt;.html</code>.</p>
 <p>If dragging doesn't work, create a bookmark manually and paste this as its URL:</p>
 <textarea readonly onclick="this.select()">{html.escape(url)}</textarea>
+
+<h2>Save-page bookmarklet</h2>
+<p>Drag this one too: <a class="bm" href="{html.escape(save_url, quote=True)}">DD save WB page</a></p>
+<p>Click it on a Whiskybase bottle page and the page downloads as <code>&lt;wb_id&gt;.html</code>, with no
+panel. Click it once in each tab (a bookmarklet can't reach other tabs). Move the files to
+<code>agents/port_cache/</code>, or let the browser ask where to save and pick that folder once.
+It contains no repo data, so it doesn't need rebuilding.</p>
+<textarea readonly onclick="this.select()">{html.escape(save_url)}</textarea>
 </body></html>
 """
 (AGENTS / "wb_bookmarklet.html").write_text(page, encoding="utf-8")
-print(f"Wrote {AGENTS / 'wb_bookmarklet.html'} (bookmarklet: {len(url)} chars)")
+print(f"Wrote {AGENTS / 'wb_bookmarklet.html'} (bookmarklets: {len(url)} + {len(save_url)} chars)")

@@ -18,6 +18,17 @@ linkwood:
   class: "Single Malt"
   owner: "Diageo"
 
+mannochmore:
+  name: "Mannochmore"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  owner: "Diageo"
+  founded: 1971
+
 aberlour:
   name: "Aberlour"
   kind: distillery
@@ -166,6 +177,16 @@ lochside:
   class: "Single Malt"
   #peated: no
 
+glenugie:
+  name: "Glenugie"
+  kind: distillery
+  status: closed
+  region: "Highlands" # Peterhead; closed 1983, demolished 1985 (old post)
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 1875 # check! old post: started production "at its final location" in 1875; distilling on the site is usually dated to 1831
+
 
 ben-nevis:
   name: "Ben Nevis"
@@ -185,6 +206,13 @@ ben-nevis-peated:
   category: "Scotch Whisky"
   class: "Single Malt"
   peated: yes
+
+dew-of-ben-nevis:
+  name: "Dew of Ben Nevis"
+  kind: line
+  distillery: ben-nevis # the distillery's own blend (Ben Nevis Distillery (Fort William) Ltd)
+  class: "Blended Scotch Whisky" # overrides the parent's Single Malt; region "Highlands" is inherited
+  peated: no
 
   
 edradour:
@@ -330,6 +358,17 @@ laphroaig:
   class: Single Malt
   peated: yes
 
+lagavulin:
+  name: Lagavulin
+  kind: distillery
+  status: "Active"
+  country: Scotland
+  region: Islay
+  category: Scotch Whisky
+  class: Single Malt
+  peated: yes
+  owner: "Diageo"
+
 caol-ila:
   name: "Caol Ila"
   kind: distillery
@@ -474,6 +513,17 @@ craigellachie:
   category: Scotch Whisky
   class : Single Malt
 
+aultmore:
+  name: "Aultmore"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  owner: "Bacardi (John Dewar & Sons)" # check!
+  founded: 1896 # check!
+
 glencadam:
   name: "Glencadam"
   kind: distillery
@@ -565,6 +615,16 @@ glenesk:
   peated: no
   status: closed
 
+glenury-royal:
+  name: "Glenury Royal"
+  kind: distillery
+  status: closed
+  region: "Highlands" # Stonehaven; DCL/Diageo; old post: ceased production 1992 (other sources: mothballed 1985, licence cancelled 1992)
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 1825 # old post: founded by Captain Robert Barclay
+
 dornoch:
   name: Dornoch
   kind: distillery
@@ -605,6 +665,18 @@ teeling:
   country: Ireland
   category: Irish Whiskey
   class: Single Malt
+
+teeling-single-grain:
+  name: Teeling Whiskey Company
+  kind: line
+  distillery: teeling
+  class: Single Grain
+
+teeling-blend:
+  name: Teeling Whiskey Company
+  kind: line
+  distillery: teeling
+  class: Blended Irish Whiskey
 
 glen-grant:
   name: "Glen Grant"
@@ -742,6 +814,18 @@ st-magdalene:
   country: Scotland
   region: Lowlands
   status: closed
+
+killyloch:
+  name: "Killyloch"
+  kind: distillery
+  status: closed
+  region: "Lowlands" # Moffat, Airdrie; same Inver House complex as Glen Flagler and Garnheath grain; production stopped early 1970s
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: yes # lightly peated (heavily peated variant "Islebrae", spelled 'Islabrae' in the old posts)
+  style: "Lightly peated"
+  founded: 1965 # check! started with Glen Flagler in the same complex
 
 glasgow-1770:
   name: Glasgow 1770
@@ -947,6 +1031,17 @@ raasay:
   class: "Single Malt"
   founded: 2017
 
+arran:
+  name: "Arran"
+  kind: distillery
+  status: "Active"
+  region: "Islands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no # the peated make is sold as Machrie Moor
+  founded: 1995 # Lochranza
+
 littlemill:
   name: Littlemill
   kind: distillery
@@ -955,6 +1050,16 @@ littlemill:
   category: Scotch Whisky
   class: Single Malt
   status: closed
+
+kinclaith:
+  name: "Kinclaith"
+  kind: distillery
+  status: closed
+  region: "Lowlands" # Glasgow; malt stills inside the Strathclyde grain distillery complex (Long John / Seager Evans)
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 1957 # old post: produced 1957 – 1975
 
 rosebank:
   name: Rosebank
@@ -965,6 +1070,16 @@ rosebank:
   class: Single Malt
   status: closed
 
+glen-flagler:
+  name: "Glen Flagler"
+  kind: distillery
+  status: closed
+  region: "Lowlands" # Moffat, Airdrie; malt distillery in Inver House's Garnheath grain complex (with Killyloch)
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 1965 # old post: operating 1965 until its closure in 1985
+
 millburn:
   name: Millburn
   kind: distillery
@@ -974,6 +1089,16 @@ millburn:
   class: Single Malt
   status: closed
   style:
+
+glen-albyn:
+  name: "Glen Albyn"
+  kind: distillery
+  status: closed
+  region: "Highlands" # Inverness; closed 1983 (old post), demolished later; last operated by DCL (now Diageo)
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 1844 # old post
 
 banff:
   name: "Banff"
@@ -1019,6 +1144,15 @@ stauning:
   kind: distillery
   country: Denmark
   category: World Whisky
+
+hercynian:
+  name: "Hercynian Distilling Co." # WB name; the old post heading says "Hercynian Whisky Co."
+  kind: distillery
+  status: active
+  country: Germany
+  category: World Whisky
+  class: Single Malt
+  # (?) Hercynian is, as far as I know, the company behind the Hammerschmiede distillery (Zorge, Harz; formerly "Glen Els"), and Alrik is its smoked range. Owner: check.
 
 piccadily:
   name: Piccadily
@@ -1101,6 +1235,14 @@ undisclosed-islay:
   kind: undisclosed
   country: Scotland
   region: Islay
+  category: Scotch Whisky
+  class: Single Malt
+
+undisclosed-speyside:
+  name: Undisclosed Speyside
+  kind: undisclosed
+  country: Scotland
+  region: Speyside
   category: Scotch Whisky
   class: Single Malt
 

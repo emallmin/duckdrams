@@ -133,7 +133,10 @@ def parse_whiskybase_html(filename, wb_id, keep_raw=False):
         elif label == "Vintage":
             data[wb_id]["production"]["vintage"] = int(value) if value.isdigit() else (value + " # check!")
         elif label == "Strength":
-            data[wb_id]["bottling"]["abv"] = float(value.replace("%", "").strip())
+            try:
+                data[wb_id]["bottling"]["abv"] = float(value.replace("%", "").strip())
+            except ValueError:  # e.g. "70 (proof)" on old bottles
+                data[wb_id]["bottling"]["abv"] = value + " # check!"
         elif label == "Cask Type":
             data[wb_id]["maturation"]["cask"] = value
         elif label == "Number of bottles":

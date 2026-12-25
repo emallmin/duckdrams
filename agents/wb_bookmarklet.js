@@ -134,7 +134,7 @@
   }
   var natural = has(/uncolou?red/) ? true : (has(/^colou?red$/) ? false : null);
   var ucf = has(/non.?chill/) ? true : (has(/chill.?filtered/) ? false : null);
-  var batching = has(/single cask/) ? "single_cask" : null;
+  var batching = has(/single cask/) ? "single-cask" : null;
 
   // ---------- image ----------
   var img = document.querySelector('img[src*="-big.jpg"]');
@@ -230,9 +230,26 @@
     b.onclick = fn;
     return b;
   }
+  // Same as wb_save_bookmarklet.js: download the page (minus this panel) as <wb_id>.html.
+  function saveHtml() {
+    if (!wbId) { st.textContent = "No WB id found"; return; }
+    var root = document.documentElement.cloneNode(true);
+    var mine = root.querySelector("#dd-wb-panel");
+    if (mine) { mine.remove(); }
+    var blob = new Blob(["<!DOCTYPE html>\n" + root.outerHTML], { type: "text/html" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = wbId + ".html";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 10000);
+    st.textContent = "Saved " + wbId + ".html";
+  }
   p.appendChild(h);
   p.appendChild(ta);
   p.appendChild(btn("Copy", copy));
+  p.appendChild(btn("Save HTML", saveHtml));
   p.appendChild(btn("Close", function () { p.remove(); }));
   p.appendChild(st);
   document.body.appendChild(p);

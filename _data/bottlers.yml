@@ -39,6 +39,26 @@ signatory:
   status: "Active"
   country: "UK"
 
+simple-sample:
+  name: "Simple Sample"
+  wb_code: SiSa
+  kind: bottler
+  status: "active"
+  country: # check! not known (WB page doesn't say)
+
+silver-seal:
+  name: "Silver Seal"
+  # wb_code: # check! WB code not known (no WB page saved)
+  kind: bottler
+  country: "Italy" # check! from memory, not from a source in the repo
+
+liquid-sun:
+  name: "Liquid Sun" # a label of The Whisky Agency
+  # wb_code: # check! WB code not known (no WB page saved)
+  kind: bottler
+  status: "active" # check!
+  country: "Germany" # check! (The Whisky Agency is German)
+
 uncharted:
   name: "Uncharted Whisky Co."
   kind: bottler
@@ -99,6 +119,13 @@ asta-morris:
   kind: bottler
   status: "Active"
   country: Belgium
+
+first-cask:
+  name: "First Cask"
+  wb_code: FC
+  kind: bottler
+  status: # (?) 1990s range of Direct Wines (Windsor) Ltd; apparently discontinued
+  country: "UK"
 
 james-eadie:
   name: "James Eadie"
@@ -198,6 +225,13 @@ berry-bros-rudd:
   kind: bottler
   country: UK
 
+royal-mile-whiskies:
+  name: "Royal Mile Whiskies"
+  wb_code: RM
+  kind: bottler
+  status: "Active"
+  country: "UK" # Edinburgh whisky shop
+
 whiskysite:
   name: Whiskysite.nl
   kind: bottler
@@ -231,6 +265,13 @@ vintage-malt-co:
 cask-wizard:
   name: The Cask Wizard
   kind: bottler
+  country: Germany
+
+sansibar:
+  name: Sansibar
+  wb_code: Sb
+  kind: bottler
+  status: active
   country: Germany
 
 compass-box:

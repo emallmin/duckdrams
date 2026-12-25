@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-25 (de-quirked `old_blog.py`: multi-fetch, aliases, WB pages in `agents/`).
+Last updated: 2026-12-25 (batch of 10 posts 2025-01 – 2025-05; wider typo policy).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -92,6 +92,14 @@ Per bottle, a WP group block:
   paragraph below the table. Map to `stoplight-2024`, see §5.
 - **The sheet's "grade labels (bold text)" line is wrong for this format**: it pairs "Punchline"
   with the first row of dots. Read the rows from the Text block.
+- Seen from 2025-01 to 2025-06 (batch of 10, ported 2026-12-25). Variations:
+  - Value can be "(not considered)" / "(no judgment)" / "(not assessed)" → `value: ""`. Table rows can
+    be shifted (Glen Albyn: dots in the value row, "(not considered)" in the punchline row).
+  - The fourth label can be "Final impression" instead of "Punchline" → still `punchline:`. A stray
+    line above the table ("Fun to try") → `mark:`.
+  - A heading's "(year)" isn't always the vintage: it can be the bottling year (Glen Albyn 15yo "(1996)").
+  - A block may lack the 🪵/🔆 lines.
+  - Blind variant (WC calendar, Black Friday): "💭 Comments" with italic *Before reveal* / *After reveal*.
 
 ### 3.3 "Bullet spec line / Nosing / Sipping / Overall" format (seen 2025-06, Glen Elgin)
 
@@ -128,7 +136,8 @@ Variant of §3.2 a few weeks later:
   `# check! WB: <value>`, then list it in the report. Derived guesses (`vintage + age` →
   bottling year) get `# check!` or a comment, not a silent value.
 - **Saved WB pages**: the owner sometimes puts Whiskybase pages (any filename; the id is
-  read from the page's canonical link) into `agents/port_cache/`. `old_blog.py fetch` then
+  read from the page's canonical link) into `agents/port_cache/`, usually saved with the
+  "DD save WB page" bookmarklet (MAINTAINER §5), which names them `<wb_id>.html`. `old_blog.py fetch` then
   parses them with `pull_info/pull_info.py` (also usable standalone:
   `pull_info.py FILE... -o OUT`) and shows the raw WB fields plus a proposal with producer and
   bottler mapped to ids. Rerun `fetch` after the owner adds pages. Caveats:
@@ -158,6 +167,13 @@ Variant of §3.2 a few weeks later:
   `bottler:` empty, `series: Diageo Special Releases <year>`.
 - No cask-number field: put the cask number in a comment on `batching:` (or in `cask:` if no
   cask type is known). WB "Size" can list several sizes ("700 ml 750 ml"): pick one, `# check!`.
+- **Label-undisclosed bottles** where the post names the distillery (heading with `*`, "Secret
+  Highland Distillery", "Fiddichside"): real distillery as producer, secret name in `marketing.name`,
+  `marketing.undisclosed: true` (precedent `highland-21-ch`). Pure rumour → `undisclosed-<region>`
+  (`undisclosed-islay`, `undisclosed-speyside`), Irish → `secret-irish-single-malt`.
+- A distillery's own blend or grain (Dew of Ben Nevis, Teeling Single Grain / Small Batch): a
+  `kind: line` under the distillery with its own `class`.
+- WB "Strength" can be in proof ("70 (proof)"); `pull_info.py` then keeps the string with `# check!`.
 - WB sometimes files a distillery under a brand name (St. Magdalene as "Linlithgow"; the WB
   slug then says `linlithgow-…`). Use the distillery producer and mention the brand.
 
@@ -171,9 +187,10 @@ Variant of §3.2 a few weeks later:
 - `sample_context.desc` = the italic sample line, without the italics. `blind: no` unless blind.
 - `intro` / `nosing` / `sipping` / `comments`: **copy the owner's prose verbatim** (keep curly
   quotes). Only split, never reword. Strip the grade labels out of `comments`.
-- **Typos**: correct obvious ones (misspellings, "to"/"too", doubled words), in the post body too,
-  and list every correction in the chat report. Leave style, British spelling and odd but
-  deliberate words alone. A broken sentence isn't a typo: keep it and flag it.
+- **Typos and broken sentences** (policy widened by the owner 2026-12-25): correct anything you
+  believe is a typo **or a broken sentence**, in review text and in the post body, and list every
+  correction (old → new) in the chat report. Leave style, British spelling and odd but deliberate
+  words (puns, punchlines) alone.
 - Text in these fields is output **as raw HTML**: Markdown isn't rendered and Liquid isn't
   evaluated. **Ignore links inside review text** (owner's decision): keep the link text as plain
   text, drop the URL. Use `<em>` for italics.
@@ -302,6 +319,18 @@ Variant of §3.2 a few weeks later:
 | 2026-12-24 | 2025-07-11-ardnamurchan-masters-of-the-multisensory-illusion | Subagent port, §3.3 ("Final thoughts"). 6 official bottles (ardnamurchan-ad, -ad10, -sherry-2024, -sauternes-2016, -mezcal-2017, -rum), old-blog images. New producer `ardnamurchan`. First ⭐ mark ("⭐ Great Value", AD/). |
 | 2026-12-24 | 2025-07-31-black-box-july | Subagent port, §3.3 blind variant. 9 bottles/reviews, old-blog images (HP 10: none, the post showed the logo). New producers `benromach`, `raasay`, `cotswolds` + new country England (categories.yml + TOC). ❤️ Benrinnes 24 HL, ⭐ Cotswolds. Port Askaig → `undisclosed-islay`, series "Port Askaig". |
 | 2026-12-24 | (the three above) | Owner saved the 18 WB pages afterwards; bottles updated from them (WB images, outturns, series, exact bottling years, cask numbers). Lesson: a WB page settles copy-paste leftovers in the post (Mezcal cask → WB value, post text in a comment). HP 10 has no image on WB either. |
+
+| 2026-12-25 | 2025-01-11-100th-post-100-proof | Subagent port, §3.2. 3 SV "100 Proof" (linkwood-17-sv, aultmore-17-sv, craigellachie-16-sv), WB pages. New producer `aultmore`. |
+| 2026-12-25 | 2025-01-25-le-ben-du-nevis | Subagent port, §3.2. 4 official (dew-of-ben-nevis-12, ben-nevis-10, ben-nevis-coire-leis, ben-nevis-traditional), WB pages. New line `dew-of-ben-nevis` (→ ben-nevis, Blended Scotch Whisky). "Core Leis" → Coire Leis. |
+| 2026-12-25 | 2025-02-22-blind-black-friday | Subagent port, blind. 6 bottles, **no WB pages** (old-blog images). New bottlers `silver-seal`, `liquid-sun`. ❤️ Bowmore 30. Springbank: no age/bottler in the post. |
+| 2026-12-25 | 2025-03-02-this-and-that | Subagent port. glen-garioch-14-sb (Sansibar, blind), clynelish-13-sisa (Simple Sample). New bottler `simple-sample`. "Final impression" → punchline. |
+| 2026-12-25 | 2025-03-03-craigellachie-craving | Subagent port. craigellachie-11-sv, -10-eld, -16-ac, WB pages. |
+| 2026-12-25 | 2025-03-08-feeling-for-teeling | Subagent port. 3 Teeling Trinity minis (teeling-single-grain-2017, -single-malt-2017, -small-batch-2017), official. New lines `teeling-single-grain`, `teeling-blend`. Body image kept. |
+| 2026-12-25 | 2025-03-22-ghost-safari-long-gone-glens | Subagent port. 4 bottles, WB pages. New producers glen-flagler, glen-albyn, glenury-royal, glenugie; bottler royal-mile-whiskies. Values "(not considered)" → "". |
+| 2026-12-25 | 2025-03-30-wc-sniff-sip-2025-part-2-2 | Subagent port, blind. 12 bottles (Clynelish SV no WB page, Lagavulin no WB image). New producers hercynian, arran, mannochmore, lagavulin, undisclosed-speyside; bottler sansibar. ❤️ Arran 27, Mannochmore 26, Clynelish 26, Glenfarclas 40. |
+| 2026-12-25 | 2025-04-12-from-still-to-snifter-in-a-semi-century | Subagent port. springbank-18-sv, ardbeg-19-sv, caol-ila-19-fc, WB pages. New bottler `first-cask`. |
+| 2026-12-25 | 2025-05-04-ghost-safari-double-kill | Subagent port. kinclaith-1966-gm, killyloch-1972-sv, WB pages. New producers kinclaith, killyloch. Links back to long-gone-glens. |
+| 2026-12-25 | (the ten above) | All ten had **owner partial ports** in `_posts/` (Markdown bullets Info/Nosing/Sipping/Comments/Score, note "This post has be ported…"). Used as a second source next to the sheet; the partials were word-for-word copies apart from dropped italics/links and a few copy slips (⚫⚫⚫ for "no judgement" values). The sheet stays the main source. Combined notes: `port_cache/batch-2025-01-05.report.md`. |
 
 ## 9. Known quirks
 
