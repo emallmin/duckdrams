@@ -4852,6 +4852,344 @@ port-askaig-2014-eld:
       mark:
       punchline: Licking a peat bog
 
+#--- Buy or pass?
+
+craigellachie-15-sv:
+  bottle: craigellachie-15-sv
+  date: 2025-09-14
+  post: buy-or-pass
+  market_context:
+    availability: "€90"
+    estimated_price:
+      amount: 90
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Flowery, grassy, melon, bourbon vanilla, white pepper.
+    sipping: >
+      Starts off clean and refreshing: yellow apples, barley sugar, cream, vanilla, bonbons, with subtle smoke in the finish. The aftertaste is generic but very tasty bourbon oak, augmented with some caramelized lemon. A rather muscular spirit underneath it all.
+    comments: >
+      Nothing at all wrong with this one. Though, I’m mostly tasting a nice bourbon cask and the dirty distillery character is not very near at hand, except that smoky hint.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+laphroaig-14-bbr:
+  bottle: laphroaig-14-bbr
+  date: 2025-09-14
+  post: buy-or-pass
+  market_context:
+    availability: "€95"
+    estimated_price:
+      amount: 95
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      So there’s freshness and funkiness, and peat. My main impression is a yeasty Belgian blond or sour, and a smoked Aecht Schlenkerla rauchbier. Raspberries, yellow fruit, coconut, and hay, farm animal (shit), and blue cheese.
+    sipping: >
+      A certain sweetness and tartness. Heaps of ashy, peaty smoke. Malty and beery, yellow fruits (apricots etc), and ashiness.
+    comments: >
+      It’s excellent. I’m at the moment quite into the ‘farmy’ side of Laphroaig, and less the coastal and iodine, so this expression is great for me. For variation I’d happily take a bottle of this in between Port Charlotte 10s as the peat monster on my open bottle shelf. But I’m hesitating at the price which is almost the double!
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4.5
+      sip_fun_factor: 3.5
+
+#--- Ballindallochlea
+
+ballindalloch-2015:
+  bottle: ballindalloch-2015
+  date: 2025-09-24
+  post: ballindallochlea
+  market_context:
+    availability: "€95"
+    estimated_price:
+      amount: 95
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Young and spritely. Lots of banana, both fruit and green peel, some grass, and bourbon cask notes of vanilla ice cream, coconut flakes. With just a little time, the sherry casks protrude more. Lingonberry jam, wet wood.
+    sipping: >
+      Sweetish, with some counterbalancing bitterness and salt. Fried pastry dough, grass, wine gums, cocoa, and a subtle smoky undertone.
+    comments: >
+      It’s a tasty, very drinkable dram. There’s something a little unfresh coming from the sherry casks perhaps holding the dram back. But I see a lot of potential here; could become a favourite in the long term.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3.5
+
+lochlea-6-2018:
+  bottle: lochlea-6-2018
+  date: 2025-09-24
+  post: ballindallochlea
+  market_context:
+    availability: "€100+"
+    estimated_price:
+      amount: 100
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Malty, savoury, and sherry notes, all bound together really well. Gingerbread, grape juice, red apple purée, glazed duck, wet wool, metal shavings.
+    sipping: >
+      Very balanced between dry and sweet. Roasted coffee, toasted nuts, hoisin sauce, dried fruits, ginger, hickory smoke, mentholic finish.
+    comments: >
+      Unexpectedly good. It’s youthful and intense, but at the same time superbly balanced. Would buy at €60.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+#--- Kleinlish
+
+clynelish-19-sv:
+  bottle: clynelish-19-sv
+  date: 2025-09-26
+  post: kleinlish
+  market_context:
+    availability: "unavailable"
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Very chalky, and mineral, with grapefruit, pineapple, rose hip, flowers; a little perfumy.
+    sipping: >
+      Not really sweet, slight oaky and herbal bitterness. Lots of stone fruits, squeeze of citrus, some dry grass and flowers, and chalky minerality. Spicy finish, some white pepper. There’s a robust spirit-driven character underneath.
+    comments: >
+      I feel it would gain a lot from a bump to 50%. But I really like this floral, mineral, and restrained style. Feels rare these days. And this was less than €50 back in 2016!
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+clynelish-15-hl:
+  bottle: clynelish-15-hl
+  date: 2025-09-26
+  post: kleinlish
+  market_context:
+    availability: "€130 (Sep 2025)"
+    estimated_price:
+      amount: 130
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Wow, that actually smells like crayons. Then citric, with mostly unripe fruits (green tomatoes, mango) but also sweeter pear and grapes, and cocoa nibs. Again, quite minerally.
+    sipping: >
+      Very robust and meaty. On the dry side, with quite some herbal bitterness. I would still say a honied flavour, though it’s not very sweet, and some smoke.
+    comments: >
+      There’s a very clear distillery character with a lot of overlap between the 1996 and the 2009.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 4
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3.5
+
+clynelish-22-bbr:
+  bottle: clynelish-22-bbr
+  date: 2025-09-26
+  post: kleinlish
+  market_context:
+    availability: "€230"
+    estimated_price:
+      amount: 230
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Floral/soapy, fragrant, savoury. Green papaya, smoked paprika, briny olives, dried herbs, vanilla … a little bit of baby vomit.
+    sipping: >
+      Very oily texture, savoury-sweet and briny. Beautiful blooming tobacco, heather-honey in the development.
+    comments: >
+      Not as complex (and well-aged) but the experience very much reminds me of Brora! I’d buy at €120, but likely not to be seen much below €200.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 4
+      sip_deliciousness: 4
+      sip_fun_factor: 4
+
+#--- Jurassic pair
+
+jura-18:
+  bottle: jura-18
+  date: 2025-09-27
+  post: jurassic-pair
+  market_context:
+    availability: "€70"
+    estimated_price:
+      amount: 70
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Sweet, nutty, earthy, woodsy. With plum juice, walnuts, juniper wood, praline.
+    sipping: >
+      Spicy and sweet. Candied orange peel, walnuts, just a tad metallic.
+    comments: >
+      Not a standout, but it’s got some character and I quite enjoyed it, despite the spicy and dry profile.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+jura-10-cs:
+  bottle: jura-10-cs
+  date: 2025-09-27
+  post: jurassic-pair
+  market_context:
+    availability: "unavailable"
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Mineral, petrichor, hint of iodine, dunnage warehouse, dry wood, vanilla, and grapefruit.
+    sipping: >
+      Malty, muscular, rather salty and briny, with salted caramel, stone fruits, and a hint of funky, vegetal peat.
+    comments: >
+      This is enjoyable, without tickling my fancy too hysterically.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+#--- What's filling the stocking?
+
+stocking-filler-21-rmw:
+  bottle: stocking-filler-21-rmw
+  date: 2025-10-18
+  post: whats-filling-the-stocking
+  market_context:
+    availability: "£75"
+    estimated_price:
+      amount: 75
+      currency: GBP
+  sample_context:
+    desc: First impressions from a full bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Loads of citrus, limoncello, lime; tropical fruit. Minerally and dusty, waxy and sooty notes, with incense and vanilla. With lots of time, maybe a little stale.
+    sipping: >
+      Salty, savoury, oily, and just a little sweet. Olives come to mind, as do yellow apples, and waxy oranges. We get a sooty candle-like smokiness blooming out in the finish, along with some mildly dirty, musty, casky notes. In the late finish we are instead retaining gooseberries and vanilla.
+    comments: >
+      Rather inactive casks at work here. As such it does not really show the 21 years of age in terms of complexity, but nor does it feel young. Really nice table whisky for someone like me who’s into tropical with a dirty twist.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+      mark: "⭐ Great Value"
+
+clynelish-16-four-corners:
+  bottle: clynelish-16-four-corners
+  date: 2025-10-18
+  post: whats-filling-the-stocking
+  market_context:
+    availability: "£250 online"
+    estimated_price:
+      amount: 250
+      currency: GBP
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Initially very dusty and dunnage-y, but this fades. Lavishly fruity with tropical and orchard fruits, ginger, summer meadow, floral.
+    sipping: >
+      Salty, sweet, savoury. Fruit salad with salty pecans, orange marmalade, and some wax and a little soot at the end.
+    comments: >
+      Bedazzling, and close to my ideal Clynelish. Interesting the age is not so high, though we don’t really know the age distribution of the casks that went into this vatting.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4.5
+      sip_fun_factor: 3.5
+      heart: yes
+
+#--- Diwali Dram
+
+indri-diwali-2024:
+  bottle: indri-diwali-2024
+  date: 2025-10-20
+  post: diwali-dram
+  market_context:
+    availability: "€200"
+    estimated_price:
+      amount: 200
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Smoked sausage or fish, tarred rope, barbeque-tamarind sauce. Mosquito repellent (citronella) and kaffir lime bring the tropicality. Cooked cauliflower, strange but not necessarily unpleasant rubber-sulphur notes, a bit of nail polish.
+    sipping: >
+      Very viscous and savoury-salty-sweet. Chewy. Does well neat. Grilled octopus. Almonds and raisins, grilled pineapple, caramel sauce. Sweaty shoes and rubber sole.
+    comments: >
+      It’s been a while on the blog since I had a dram that was way more interesting than it was straight-up delicious. Is this the “Best Whisky in The World”? Lol no, not even close. Though I’m not too fazed about it, that rubber-sulphur could easily be perceived as an off-note. At this point, an interesting and quite good novelty whisky. Let’s see what Indri can do with more time on their hands and going more towards complexity and balance than effect seeking.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3
+      nose_fun_factor: 4.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 4
+
 #--- Unthematic tasting
 
 craigellachie-13-armagnac:

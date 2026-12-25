@@ -122,6 +122,18 @@ tullibardine:
   category: "Scotch Whisky"
   class: "Single Malt"
 
+teaninich:
+  name: "Teaninich"
+  kind: distillery
+  status: "Active"
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+  owner: "Diageo"
+  founded: 1817
+
 wolfburn:
   name: "Wolfburn"
   kind: distillery
@@ -515,6 +527,17 @@ cragganmore:
   region: Speyside
   category: Scotch Whisky
   class : Single Malt
+
+ballindalloch:
+  name: "Ballindalloch"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+  founded: 2014 # start of production (old post "Ballindallochlea")
 
 craigellachie:
   name: "Craigellachie"

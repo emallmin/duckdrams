@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-25 (4 posts 2025-10 – 2025-12; score-bar and minimal formats).
+Last updated: 2026-12-26 (6 posts 2025-09 – 2025-10).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -23,6 +23,8 @@ Whiskybase can't be fetched by script (Cloudflare), see MAINTAINER §5. The old 
 page download is needed.
 
 ## 2. Workflow for one post
+
+Given several posts? Read §7 first: you choose whether to port them all yourself or use subagents.
 
 1. `~/miniforge3/envs/whisky/bin/python agents/old_blog.py fetch _posts/<placeholder>.md`
    → writes `agents/port_cache/<old-slug>.port.md` (plus the raw API JSON). Read the sheet;
@@ -126,7 +128,7 @@ Variant of §3.2 a few weeks later:
   `comments.after_reveal` (template: "Blind stoplight" comment at the end of `reviews.yml`). The
   *Before reveal* label can be missing (HP 10): same mapping.
 
-### 3.4 "Score bar" format (seen 2025-10 – 2025-11)
+### 3.4 "Score bar" format (seen 2025-09 – 2025-11)
 
 - Heading and "•" spec line as in §3.3. **Nosing** and **Sipping** are each followed by the labels
   Deliciousness / Fun factor and two bar images (`[SCORE BAR x]` in the sheet, same order); then
@@ -296,10 +298,28 @@ Variant of §3.2 a few weeks later:
     downscaling (~1600 px) before upload.
 - No Liquid examples or `{%` in notes; `agents/` is excluded from the build, but stay careful.
 
-## 7. Running many posts (subagents)
+## 7. Running many posts (alone or with subagents)
 
+- **You decide how to do the work** (owner, 2026-12-25). The owner may just say "here are the
+  posts" and list placeholders. That is a request to port all of them by this playbook, and
+  standing permission to start subagents for it. Don't ask which way to do it; say in the report
+  which one you chose.
+  - Fetch all the sheets first, then judge by their size and how much judgement they need.
+  - **Do it yourself** when you can comfortably read all the sheets, and the formats are regular
+    or already described in §3. Each subagent has to reread the docs, so a few short posts are
+    cheaper alone. Example: 4 posts / 24 reviews on 2026-12-25, with one script that lifted text
+    and scores from the sheets and applied each typo fix as an exact replacement that must match
+    exactly once.
+  - **Share the load** when there are many or long posts, or when they need a lot of separate
+    judgement (nose/palate splitting, unclear bottles, no WB pages). Examples: 3 posts with 3
+    subagents, 10 posts with 5.
+- **With subagents**, tell them to write only to temporary files in `agents/port_cache/` (step 2
+  below), to avoid I/O conflicts. Only you, the master agent, edit the project files.
+- **Either way the owner gets one composite report** from you, in the chat, covering all posts
+  (contents: §2 step 5). Merge the subagents' notes into it; don't pass them on one by one, and
+  check their claims against the merged data first.
 - `bottles.yml` and `reviews.yml` are shared, hand-edited files. Parallel agents editing them
-  will conflict. **Tried 2026-12-24 with 3 posts, worked well:**
+  will conflict. **Subagent workflow (tried 2026-12-24 with 3 posts, worked well):**
   1. The supervisor runs `old_blog.py fetch` for all posts first (it takes several placeholders
      in one call since 2026-12-25), so the subagents start from finished sheets.
   2. Each subagent reads MAINTAINER/PORTER + its sheet, must not touch `_data/`, `_posts/`,
@@ -356,8 +376,21 @@ Variant of §3.2 a few weeks later:
 | 2026-12-25 | 2025-11-19-another-walk-in-the-park | §3.4. 5 official Highland Parks, WB pages. |
 | 2026-12-25 | 2025-12-13-port-charlotte-comes-of-age | §3.5. 3 Port Charlottes, WB pages, all ❤️, 10yo also "⭐ Great Value". |
 | 2026-12-25 | (the four above) | Ported without subagents: one script lifted text and scores from the sheets, with each typo fix as an exact replacement that must match once. Kept the text verbatim cheaply. |
+| 2026-12-26 | 2025-09-14-buy-or-pass | §3.4. craigellachie-15-sv, laphroaig-14-bbr ("Williamson", undisclosed). |
+| 2026-12-26 | 2025-09-24-ballindallochlea | §3.4. ballindalloch-2015 (NAS), lochlea-6-2018. New producer `ballindalloch`. |
+| 2026-12-26 | 2025-09-26-kleinlish | §3.4. clynelish-19-sv, -15-hl, -22-bbr ("Distilled in Sutherland", undisclosed). |
+| 2026-12-26 | 2025-09-27-jurassic-pair | §3.4. jura-18, jura-10-cs, both official. |
+| 2026-12-26 | 2025-10-18-whats-filling-the-stocking | §3.4. stocking-filler-21-rmw, clynelish-16-four-corners (❤️). New producer `teaninich`: the post only has a rumour, but a later review by the owner calls the Stocking Filler a Teaninich. |
+| 2026-12-26 | 2025-10-20-diwali-dram | §3.4. indri-diwali-2024 (line `indri`). |
+| 2026-12-26 | (the six above) | Ported without subagents, by script as on 2026-12-25; all 12 bottles from saved WB pages. |
 
 ## 9. Known quirks
+
+- The sheet can glue the post's outro onto the last review block's comments (Buy or pass?, Jurassic
+  pair): move paragraphs about the whole post into the post body.
+- A bottle whose old post has no WB link gets no WB data in the sheet, even if the owner saved its
+  page. Compare the ids in `port_cache/*.html` with the sheets, and run `pull_info.py` on any left over
+  (Stocking Filler, WB 286039).
 
 - Three 2023-03-23 posts were ported under shorter slugs, and three posts on one date defeat the
   date fallback. `old_blog.py` maps them through its `ALIASES` table (old slug → new stem). Add

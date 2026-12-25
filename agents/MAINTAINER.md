@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-25.
+Last updated: 2026-12-26.
 
 ---
 
@@ -241,3 +241,4 @@ Ask the owner before fixing these; some may be deliberate.
   Batch port of 10 posts (2025-01-11 … 2025-05-04) with 5 parallel subagents, see PORTER §8: 42 bottles, 42 reviews, 15 new producers/lines, 6 new bottlers; index, bookmarklet, distillery pages regenerated. `pull_info.py` no longer crashes on a proof strength ("70 (proof)"). Typo policy widened by the owner (PORTER §5).
   Follow-up: class for `glasgow` (Single Malt) and `gortinore-irish` (Blended Irish Whiskey); new line `great-northern-single-pot-still` (Lady of Arms). Deleted the duplicate bottle `irish-whiskey-21-tbwc` (same WB id 274046); both of its reviews now use `irish-21-tbwc` (producer `tbwc-irish-whiskey`; release year and RRP copied over). Renamed `tullibaridine-malaga` → `tullibardine-malaga` (bottle, review, post include). `clynelish-10-eld` size 3 → 30; `benrinnes-15-eld-xmas` `outturn: yes` → `natural_color: yes`; "way string" → "way strong". `check_refs.py` is down to the expected work-in-progress hits.
   Ported four posts (2025-10-22, 10-31, 11-19, 12-13; PORTER §8): 24 bottles, 24 reviews, 9 producers/lines, 3 bottlers, country USA, class Rum (+ TOC). `review.html`: `wb_url` is now reset per review (Liquid variables leak between includes, so a bottle without a WB id linked to the previous bottle's page). `old_blog.py`: score bars kept inline, tables with images keep their labels, an empty WB distillery no longer maps to `secret-irish-single-malt`. It needs `duckdrams.com` allowed in the sandbox.
+- **2026-12-26**: Ported six posts (2025-09-14, 09-24, 09-26, 09-27, 10-18, 10-20; PORTER §8): 12 bottles, 12 reviews, producers `ballindalloch` and `teaninich`; index, bookmarklet, distillery pages regenerated.

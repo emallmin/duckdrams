@@ -4766,6 +4766,369 @@ port-askaig-2014-eld:
       url: https://static.whiskybase.com/storage/whiskies/2/3/2790/416734-big.jpg
       source: whiskybase
 
+#--- Buy or pass?
+
+craigellachie-15-sv:
+  production:
+    vintage: 2009 # WB: 23.06.2009
+    producer: craigellachie
+  maturation:
+    age: 15
+    cask: First-fill bourbon barrel
+  bottling:
+    bottler: signatory
+    batching: single-cask # cask 306167
+    abv: 59.5
+    outturn: 175
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025 # WB: 17.03.2025
+    size: 700
+  marketing:
+    series: Natural Colour | Cask Strength # from WB; bottled for Kirsch Import
+    name: #
+    released: #
+    rrp:
+      amount: 90 # "€90" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 279140
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/7/9140/502926-big.jpg
+      source: whiskybase
+
+laphroaig-14-bbr:
+  production:
+    vintage: 2010
+    producer: laphroaig # sold as "Williamson"; the post names it Laphroaig, as does WB
+  maturation:
+    age: 14
+    cask: Barrel
+  bottling:
+    bottler: berry-bros-rudd
+    batching: single-cask # cask 875044
+    abv: 56.8
+    outturn: 194
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700
+  marketing:
+    series: # WB: bottled for Kirsch Import
+    name: Williamson
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: 95 # "€95" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 278484
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/7/8484/501694-big.jpg
+      source: whiskybase
+
+#--- Ballindallochlea
+
+ballindalloch-2015:
+  production:
+    vintage: 2015
+    producer: ballindalloch
+  maturation:
+    age: # no age stated
+    cask: 80% bourbon and 20% sherry
+  bottling:
+    bottler:
+    batching: #
+    abv: 49.5
+    outturn: 1200
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: Vintage Release # from WB; bottled for Germany
+    name: #
+    released: #
+    rrp:
+      amount: 95 # "€95" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 257278
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/7278/462734-big.jpg
+      source: whiskybase
+
+lochlea-6-2018:
+  production:
+    vintage: 2018
+    producer: lochlea
+  maturation:
+    age: 6
+    cask: 6 bourbon and sherry casks # WB: Bourbon Barrel + Oloroso Sherry Butt
+  bottling:
+    bottler:
+    batching: # casks 250-252, 132, 135, 138
+    abv: 50
+    outturn: 2500
+    natural_color: yes # from the old post; WB: not stated
+    unchillfiltered: yes # from the old post; WB: not stated
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 100 # "€100+" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 268558
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/8558/512012-big.jpg
+      source: whiskybase
+
+#--- Kleinlish
+
+clynelish-19-sv:
+  production:
+    vintage: 1996 # WB: 27.06.1996
+    producer: clynelish
+  maturation:
+    age: 19
+    cask: Two hogsheads
+  bottling:
+    bottler: signatory
+    batching: # casks 6399 + 6400
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2016 # WB: 17.02.2016
+    size: 700
+  marketing:
+    series: The Un-Chillfiltered Collection
+    name: #
+    released: #
+    rrp:
+      amount: # "less than €50 back in 2016" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 80568
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/8/0/568/126091-big.jpg
+      source: whiskybase
+
+clynelish-15-hl:
+  production:
+    vintage: 2009 # WB: 07.2009
+    producer: clynelish
+  maturation:
+    age: 15
+    cask: Refill hogshead
+  bottling:
+    bottler: hunter-laing
+    batching: single-cask # cask HL 21692
+    abv: 50
+    outturn: 320
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025 # WB: 04.2025
+    size: 700
+  marketing:
+    series: The Old Malt Cask
+    name: #
+    released: #
+    rrp:
+      amount: 130 # "€130" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 279183
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/7/9183/503169-big.jpg
+      source: whiskybase
+
+clynelish-22-bbr:
+  production:
+    vintage: 2000
+    producer: clynelish # undisclosed on the label (WB names no distillery); the post names it Clynelish
+  maturation:
+    age: 22 # WB: calculated age
+    cask: Hogshead
+  bottling:
+    bottler: berry-bros-rudd
+    batching: single-cask # cask 1436
+    abv: 51.2
+    outturn: 342
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023
+    size: 700
+  marketing:
+    series: #
+    name: Distilled in Sutherland # from WB
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: 230 # "€230" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 242155
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/2155/490021-big.jpg
+      source: whiskybase
+
+#--- Jurassic pair
+
+jura-18:
+  production:
+    vintage: #
+    producer: jura
+  maturation:
+    age: 18
+    cask: Red wine finish
+  bottling:
+    bottler:
+    batching: #
+    abv: 44
+    outturn: #
+    natural_color: no # from WB
+    unchillfiltered: no # from WB
+    bottling_date: #
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 70 # "€70" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 111950
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/1/1950/421341-big.jpg
+      source: whiskybase
+
+jura-10-cs:
+  production:
+    vintage: #
+    producer: jura
+  maturation:
+    age: 10
+    cask: Bourbon barrel
+  bottling:
+    bottler:
+    batching: # check! WB gives one cask number (469), but 330 bottles is too many for one barrel
+    abv: 56.2
+    outturn: 330
+    natural_color: yes # from WB
+    unchillfiltered: #
+    bottling_date: #
+    size: 700
+  marketing:
+    series: Special Limited Edition - Cask Strength # from WB; market France
+    name: Special Limited Edition
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 176155
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/7/6155/303012-big.jpg
+      source: whiskybase
+
+#--- What's filling the stocking?
+
+stocking-filler-21-rmw:
+  production:
+    vintage: 2004 # from WB
+    producer: teaninich # check! undisclosed; a rumour in the old post, but the clynelish-21-pst review calls it Teaninich outright
+  maturation:
+    age: 21
+    cask: Refill wood # WB: Bourbon Barrels
+  bottling:
+    bottler: royal-mile-whiskies
+    batching: #
+    abv: 46
+    outturn: 932
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025
+    size: 700
+  marketing:
+    series: #
+    name: Stocking Filler
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: 75 # "£75" in the old post
+      currency: GBP
+  meta:
+    whiskybase_id: 286039
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/8/6039/513399-big.jpg
+      source: whiskybase
+
+clynelish-16-four-corners:
+  production:
+    vintage: #
+    producer: clynelish
+  maturation:
+    age: 16
+    cask: American Oak Hogshead
+  bottling:
+    bottler:
+    batching: #
+    abv: 49.3
+    outturn: 3000
+    natural_color: yes # from the old post; WB: not stated
+    unchillfiltered: yes # from the old post; WB: not stated
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: #
+    name: Four Corners of Scotland
+    released: #
+    rrp:
+      amount: # "£250 online" in the old post (not the RRP)
+      currency: GBP
+  meta:
+    whiskybase_id: 182442
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/8/2442/315456-big.jpg
+      source: whiskybase
+
+#--- Diwali Dram
+
+indri-diwali-2024:
+  production:
+    vintage: #
+    producer: indri
+  maturation:
+    age: #
+    cask: Peated sherry cask # WB: Sherry
+  bottling:
+    bottler:
+    batching: single-cask # cask 89 (WB)
+    abv: 58.5
+    outturn: 600
+    natural_color: yes
+    unchillfiltered: yes # check! WB: Chill Filtered
+    bottling_date: 2024 # WB: 10.2024
+    size: 700
+  marketing:
+    series: Collector's Edition 2024 # from WB
+    name: Diwali 2024
+    released: #
+    rrp:
+      amount: 200 # "€200" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 268480
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/8480/499987-big.jpg
+      source: whiskybase
+
 #--- Unthematic tasting
 
 craigellachie-13-armagnac:
@@ -4898,7 +5261,7 @@ st-patricks-cask-strength:
     batching: #
     abv: 53
     outturn: 1425
-    natural_color: yes # check! WB: Colored
+    natural_color: no
     unchillfiltered: yes
     bottling_date: #
     size: 700
@@ -5070,7 +5433,7 @@ glen-moray-2006:
   bottling:
     bottler:
     batching: single-cask # cask 99505
-    abv: 53.8 # check! WB: 52.8
+    abv: 52.8
     outturn: #
     natural_color: yes # from the old post; WB: not stated
     unchillfiltered: yes
