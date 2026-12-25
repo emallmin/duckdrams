@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-26 (6 posts 2025-09 – 2025-10).
+Last updated: 2026-12-26 (3 posts 2025-08, 6 posts 2025-09 – 2025-10).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -128,13 +128,17 @@ Variant of §3.2 a few weeks later:
   `comments.after_reveal` (template: "Blind stoplight" comment at the end of `reviews.yml`). The
   *Before reveal* label can be missing (HP 10): same mapping.
 
-### 3.4 "Score bar" format (seen 2025-09 – 2025-11)
+### 3.4 "Score bar" format (seen 2025-08 – 2025-11)
 
 - Heading and "•" spec line as in §3.3. **Nosing** and **Sipping** are each followed by the labels
   Deliciousness / Fun factor and two bar images (`[SCORE BAR x]` in the sheet, same order); then
   **Comments**. System `multidim-2025`, see §5. An optional *Personal favourite* ❤️ → `heart: yes`.
 - Blind variant (October Black Box): *Before reveal* (often missing) / *After reveal* as in §3.3.
 - A bottle without a WB link lands in a PROSE section of the sheet (the Jamaican rum).
+- **Comments** can also be called **Overall** or **Commentary** (2025-08). *Great Value* ⭐ under it →
+  `mark: "⭐ Great Value"`.
+- The sheet drops the space after an italic word (`*Very*heathery`): put it back. It isn't a typo of
+  the owner's.
 
 ### 3.5 Minimal format (seen 2025-12, Port Charlotte)
 
@@ -382,7 +386,11 @@ Variant of §3.2 a few weeks later:
 | 2026-12-26 | 2025-09-27-jurassic-pair | §3.4. jura-18, jura-10-cs, both official. |
 | 2026-12-26 | 2025-10-18-whats-filling-the-stocking | §3.4. stocking-filler-21-rmw, clynelish-16-four-corners (❤️). New producer `teaninich`: the post only has a rumour, but a later review by the owner calls the Stocking Filler a Teaninich. |
 | 2026-12-26 | 2025-10-20-diwali-dram | §3.4. indri-diwali-2024 (line `indri`). |
-| 2026-12-26 | (the six above) | Ported without subagents, by script as on 2026-12-25; all 12 bottles from saved WB pages. |
+| 2026-12-26 | 2025-08-09-an-arran-analysis | §3.4 ("Overall"). Blind experiment with a results table (Markdown table) + 2 reviews: arran-10 (⭐ Great Value), arran-19-private (part of split cask 96/1306; the WB entry is Feinkost Reifferscheid's share). |
+| 2026-12-26 | 2025-08-10-spirit-drink | §3.4 ("Commentary"). auld-alfords-52-tbwc, super-groovy-tb. New producers `tbwc-spirit-drink`, `thompson-bros-spirit-drink` (Other / Spirit Drink). |
+| 2026-12-26 | 2025-08-24-a-walk-in-the-park | §3.4 ("Commentary"). 4 official Highland Parks. Two unfinished sentences in the Dragon Legend review were closed off. |
+| 2026-12-26 | (the three above) | Ported without subagents, by script; all 8 bottles from saved WB pages. |
+| 2026-12-26 | (the six from 2025-09 – 2025-10) | Ported without subagents, by script as on 2026-12-25; all 12 bottles from saved WB pages. |
 
 ## 9. Known quirks
 

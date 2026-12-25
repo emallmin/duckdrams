@@ -1359,6 +1359,22 @@ jamaican-blended-rum:
   class: "Rum"
   style: "Blended rum"
 
+tbwc-spirit-drink:
+  name: "Spirit Drink"
+  kind: undisclosed
+  country: "Scotland"
+  category: "Other"
+  class: "Spirit Drink"
+  style: "Undisclosed" # below 40% ABV; the owner guesses single-cask grain
+
+thompson-bros-spirit-drink:
+  name: "Spirit Drink"
+  kind: blender
+  country: "Scotland"
+  category: "Other"
+  class: "Spirit Drink"
+  peated: yes # contains Caol Ila
+
 irish-whiskey:
   name: Irish Whiskey
   kind: undisclosed

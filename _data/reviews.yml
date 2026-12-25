@@ -4852,6 +4852,229 @@ port-askaig-2014-eld:
       mark:
       punchline: Licking a peat bog
 
+#--- An Arran analysis
+
+arran-10:
+  bottle: arran-10
+  date: 2025-08-09
+  post: an-arran-analysis
+  market_context:
+    availability: "€38"
+    estimated_price:
+      amount: 38
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Very fruity and confectionary: lots of ripe pears and apples, tropical fruits, toffee, vanilla, honey, and a little smoked butter.
+    sipping: >
+      Sweet on the palate, quite viscous and oily. Clean malt, honey, and toffee notes. A little bitterness in the development, and aftertaste returns to fruits, gooseberries, and oily oak juice.
+    comments: >
+      A great core range whisky at a fair price. That’s why I bought the bottle, to have as the first dram in a whisky tasting I organized some time ago. On the whole, I would say a bit too honeyed for my full satisfaction, but I can fault nothing in the quality here.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 4
+      nose_fun_factor: 3
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+      mark: "⭐ Great Value"
+
+arran-19-private:
+  bottle: arran-19-private
+  date: 2025-08-09
+  post: an-arran-analysis
+  market_context:
+    availability: "€ ?"
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 2cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Light and grassy, with some milk chocolate, gorse flower, shea butter, biscuits, toasted oak and mineral. Overall a little closed, and notable alcohol. With water I tease out some sherried notes, red currant, plum, cinnamon; a Christmas spice vibe grows stronger.
+    sipping: >
+      Medium-sweet, and a little savoury. I’d say a malty and biscuity dram, with an assortment of tart berries and plum.
+    comments: >
+      It’s good well-matured oak juice, but there’s not any standout flavour note, or point of uniqueness and character. Though the sweet kisses of the 10yo might have more liveliness, we find rather more dignity here.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+#--- Spirit Drink
+
+auld-alfords-52-tbwc:
+  bottle: auld-alfords-52-tbwc
+  date: 2025-08-10
+  post: spirit-drink
+  market_context:
+    availability: "€170"
+    estimated_price:
+      amount: 170
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 3cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Immediately very woody, with lots of pencil shavings, and a clear presence of wood polish. Playing second role, a variety of orchard fruits, somewhat sour. The woody and fruity aspects are bridged by spices; licorice, cinnamon, and whatever is in pommac. Blindly I could have thought this to be a very old cognac. It is intriguing, but foretells a palate that might be rather wood dominated.
+    sipping: >
+      As expected from the low abv, it does feel thin on the palate. But swallowing, the finish actually has a fullness, even oiliness to it, felt on the sides of the tongue. I’m surprised to find a really juicy, and not that over-oaked taste (bitter tannins are there at a pleasant level), with mandarins and nectarines, a fresh acidity, marzipan, baking spices. It is in the far finish that the woodiness is perhaps too insistent.
+    comments: >
+      Probably taking the cask out, say, a decade earlier with above 40% would have produced a better spirit (in fact, a whisky). But what’s in my glass now still has its merits, and does prove that a high strength is not a necessity for an intense experience. Important to remember though is the difference between reaching a low abv through evaporation of the alcohol, versus by dilution with water. And that is a huge difference!
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 4
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3.5
+
+super-groovy-tb:
+  bottle: super-groovy-tb
+  date: 2025-08-10
+  post: spirit-drink
+  market_context:
+    availability: €120 at auction
+    estimated_price:
+      amount: 120
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Sweet peat, a little maritime, orange and other citrus fruits, apple cider, melon, marzipan and vanilla, pine wood. There is depth here, but it takes a while to unfold. With time the oilier elements of the Dornoch seem more apparent.
+    sipping: >
+      Works really well at the low abv, lightly sweet with plenty of texture and flavour, especially umami. Concordant with the nose, with lots of orange, menthol, earthy but not very smoky peat, nori, some tobacco.
+    comments: >
+      How about that. I think the mix of young and old finds an interesting expression here.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 4
+      sip_deliciousness: 4
+      sip_fun_factor: 3
+
+#--- A walk in the Park
+
+highland-park-10-viking-scars:
+  bottle: highland-park-10-viking-scars
+  date: 2025-08-24
+  post: a-walk-in-the-park
+  market_context:
+    availability: "€35-40"
+    estimated_price:
+      amount: 35
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      First a gush of citrus, then a soft earthiness of peat. The fruits then draw more towards slightly overripe pears and tropical fruits, thereto a lactic note. Some heather, dried bay leaf and loads of vanilla.
+    sipping: >
+      The mouthfeel suffers from the low percentage, though an oily quality is detectable. The taste has a little sugary sweetness, and is somewhat briny. The finish is the strong card, with yellow fruits, juicy bourbon oak, vanilla ice cream, and wood smoke, and some spice and ashy bitterness.
+    comments: >
+      It has a few different flavour directions going on, and the juiciness makes it quite tasty. But the overall impression is somewhat disjointed.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3
+      sip_fun_factor: 3
+
+highland-park-12-viking-honour:
+  bottle: highland-park-12-viking-honour
+  date: 2025-08-24
+  post: a-walk-in-the-park
+  market_context:
+    availability: "€35"
+    estimated_price:
+      amount: 35
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Citrus, green apples, and various grassy, spicy and herbal notes (heather, clove). There is definitely a (non-overpowering) sourness similar to a gueuze or craft cider. Light sherried notes, like fig chutney, to complement smoked cheese and ham.
+    sipping: >
+      Feels a lot more substantial than the 10yo, despite the same 40% ABV, and the sweetness is more rounded. Malty and lightly fruity (cranberries), with a touch of vegetal peat, well-integrated.
+    comments: >
+      It’s not a strongly sherried whisky, but there’s clearly been more sherry cask involvement than with the 10yo, bringing more body. Also, the whole experience feels much more well-integrated. This might be one of the better standard bottlings at 40% out there, I’m very positively surprised.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3.5
+      sip_fun_factor: 3
+
+highland-park-15-viking-heart:
+  bottle: highland-park-15-viking-heart
+  date: 2025-08-24
+  post: a-walk-in-the-park
+  market_context:
+    availability: "€65-85"
+    estimated_price:
+      amount: 65
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Not altogether different from the 12yo, but nuttier and with richer sherry notes, like balsamico and strawberry. It does gain a lot with time.
+    sipping: >
+      Rich and juicy, with orange marmalade, honey, toffee, and tobacco smoke.
+    comments: >
+      Again, superbly well rounded, with a prominent but not overwhelming peat. The old bottling is still in stock, and quite nicely priced if you look around.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 4
+      sip_fun_factor: 3.5
+
+highland-park-dragon-legend:
+  bottle: highland-park-dragon-legend
+  date: 2025-08-24
+  post: a-walk-in-the-park
+  market_context:
+    availability: "€45-50"
+    estimated_price:
+      amount: 45
+      currency: EUR
+  sample_context:
+    desc: Tasting notes from a 5cl sample bottle
+    blind: no
+  review:
+    intro:
+    nosing: >
+      <em>Very</em> heathery and honied, orange peel, mead, vanilla.
+    sipping: >
+      Spicy, with plenty of red fruits.
+    comments: >
+      Maybe like the 10yo but more sherry and peat. Or like the 15yo but less sherry, more youthful spice, and more peat. Honestly, it’s beginning to get hard to really separate all these rather similar expressions, varying mostly in the amount of sherry and peat, but being (understandably) close in basic character.
+    grade:
+      system: "multidim-2025"
+      nose_deliciousness: 3.5
+      nose_fun_factor: 3.5
+      sip_deliciousness: 3
+      sip_fun_factor: 3
+
 #--- Buy or pass?
 
 craigellachie-15-sv:

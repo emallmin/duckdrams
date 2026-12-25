@@ -4766,6 +4766,244 @@ port-askaig-2014-eld:
       url: https://static.whiskybase.com/storage/whiskies/2/3/2790/416734-big.jpg
       source: whiskybase
 
+#--- An Arran analysis
+
+arran-10:
+  production:
+    vintage: #
+    producer: arran
+  maturation:
+    age: 10
+    cask: Bourbon and etc casks # check! possible copy-paste leftover in the old post; WB gives no cask
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 01./02.12.2023
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 38 # "€38" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 251221 # "or other batch" in the old post
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/1221/451695-big.jpg
+      source: whiskybase
+
+arran-19-private:
+  production:
+    vintage: 1996 # WB: 17.09.1996
+    producer: arran
+  maturation:
+    age: 19
+    cask: Sherry puncheon
+  bottling:
+    bottler: private # cask split between German retailers/private persons; the WB entry is Feinkost Reifferscheid's share
+    batching: single-cask # cask 96/1306
+    abv: 52.5
+    outturn: # WB: 120 (Feinkost Reifferscheid's share only)
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 2015 # WB: 12.10.2015
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 74753 # check! "probably from that shared cask" in the old post
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/7/4/753/116052-big.jpg
+      source: whiskybase
+
+#--- Spirit Drink
+
+auld-alfords-52-tbwc:
+  production:
+    vintage: #
+    producer: tbwc-spirit-drink
+  maturation:
+    age: 52
+    cask: #
+  bottling:
+    bottler: tbwc
+    batching: # probably a single cask, according to the post
+    abv: 35
+    outturn: 154
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 2022
+    size: 500
+  marketing:
+    series: Too Late # from WB
+    name: "Auld Alford's" # the old heading says "Auld Alfords"
+    released: #
+    rrp:
+      amount: # "€170" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 205495
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/5495/366897-big.jpg
+      source: whiskybase
+
+super-groovy-tb:
+  production:
+    vintage: 1969 & 2017 # WB: 1969 / 2013 / 2017 (malt spirit drink / Caol Ila / Dornoch)
+    producer: thompson-bros-spirit-drink
+  maturation:
+    age: # no age statement; parts are 52yo (68.4%), 11yo (12.2%) and 6yo (19.4%)
+    cask: #
+  bottling:
+    bottler: thompson-bros
+    batching: #
+    abv: 40.1
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 11.2023
+    size: 700
+  marketing:
+    series: #
+    name: Super Groovy
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 244779
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/4779/458214-big.jpg
+      source: whiskybase
+
+#--- A walk in the Park
+
+highland-park-10-viking-scars:
+  production:
+    vintage: #
+    producer: highland-park
+  maturation:
+    age: 10
+    cask: American & European sherry seasoned oak casks
+  bottling:
+    bottler:
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 700
+  marketing:
+    series: #
+    name: Viking Scars
+    released: #
+    rrp:
+      amount: 35 # "€35-40" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 96408
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/9/6/408/150433-big.jpg
+      source: whiskybase
+
+highland-park-12-viking-honour:
+  production:
+    vintage: #
+    producer: highland-park
+  maturation:
+    age: 12
+    cask: European & American Sherry seasoned Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: yes # from WB
+    unchillfiltered: #
+    bottling_date: 2023 # WB: 14.04.2023
+    size: 700
+  marketing:
+    series: #
+    name: Viking Honour
+    released: #
+    rrp:
+      amount: 35 # "€35" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 276821
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/7/6821/498859-big.jpg
+      source: whiskybase
+
+highland-park-15-viking-heart:
+  production:
+    vintage: #
+    producer: highland-park
+  maturation:
+    age: 15
+    cask: Sherry Seasoned Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 44
+    outturn: #
+    natural_color: yes # from WB
+    unchillfiltered: #
+    bottling_date: 2023 # WB: 11.05.2023
+    size: 700
+  marketing:
+    series: #
+    name: Viking Heart # from WB (not in the old heading)
+    released: #
+    rrp:
+      amount: 65 # "€65-85" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 238637
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/8637/427323-big.jpg
+      source: whiskybase
+
+highland-park-dragon-legend:
+  production:
+    vintage: #
+    producer: highland-park
+  maturation:
+    age: #
+    cask: Sherry seasoned Oak Casks
+  bottling:
+    bottler:
+    batching: #
+    abv: 43.1
+    outturn: #
+    natural_color: yes # from WB
+    unchillfiltered: #
+    bottling_date: #
+    size: 700
+  marketing:
+    series: #
+    name: Dragon Legend
+    released: #
+    rrp:
+      amount: 45 # "€45-50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 225286
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/5286/409320-big.jpg
+      source: whiskybase
+
 #--- Buy or pass?
 
 craigellachie-15-sv:
