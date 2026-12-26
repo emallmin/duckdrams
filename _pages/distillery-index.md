@@ -13,6 +13,8 @@ classes: wide
 {% assign names = "" %}
 {% for pair in site.data.producers %}
   {% assign producer = pair[1] %}
+  {% assign parent = site.data.producers[producer.parent] %}
+  {% if parent and parent.name == producer.name %}{% continue %}{% endif %}
   {% assign names = names | append: producer.name | append: "||" %}
 {% endfor %}
 {% assign names = names | split: "||" | sort %}
@@ -20,6 +22,8 @@ classes: wide
   {% if name != "" %}
     {% assign id = "" %}
     {% for pair in site.data.producers %}
+      {% assign parent = site.data.producers[pair[1].parent] %}
+      {% if parent and parent.name == pair[1].name %}{% continue %}{% endif %}
       {% if pair[1].name == name %}
         {% assign id = pair[0] %}
       {% endif %}

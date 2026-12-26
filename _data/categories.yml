@@ -17,7 +17,9 @@
         - type: region
           name: Islands
         - type: region
-          name: Campbeltown          
+          name: Campbeltown
+        - type: region
+          name: Undisclosed # producer undisclosed-single-malt
     - type: class
       name: Single Grain
     - type: class

@@ -1,5 +1,5 @@
 ---
-title: "Spirit Drink"
+title: "TBWC Spirit Drink"
 permalink: /distilleries/tbwc-spirit-drink/
 layout: single
 ---

@@ -58,7 +58,7 @@ Last updated: 2026-12-26.
 
 ## 3. Data model
 
-Relationships: **review → bottle → producer (→ parent distillery if `kind: line`)**, and **bottle → bottler**; **review → post** (by slug).
+Relationships: **review → bottle → producer (→ `parent` producer, for lines, blender-lines and regional undisclosed)**, and **bottle → bottler**; **review → post** (by slug).
 
 ### 3.1 `bottles.yml`
 
@@ -66,7 +66,8 @@ Key = bottle id. Loose convention: **`<distillery>-<age or vintage>-<bottler-abb
 
 ```yaml
 bottle-id:
-  production:   { vintage, producer, cru? }    # producer = key in producers.yml; cru = Cognac cru (rare)
+  production:   { vintage, producer, cru?, peated? }  # producer = key in producers.yml; cru = Cognac cru (rare)
+                                               # peated = yes/no, only when it differs from the producer (§3.2)
   maturation:   { age, cask }                  # age empty => "NAS"
   bottling:     { bottler, batching, abv, outturn, natural_color, unchillfiltered, bottling_date, size }
                                                # bottler = key in bottlers.yml; EMPTY = official/distillery bottling
@@ -75,6 +76,7 @@ bottle-id:
 ```
 
 - Value conventions (owner, 2026-12-25): `batching:` is `single-cask`, `small-batch` or empty (hyphens, not underscores); `size:` is an integer in ml (`700`, `30` for samples), no unit; reviews use `market_context.estimated_price`, never `price`. `pull_info.py` and the bookmarklet emit these spellings.
+- **`undisclosed: yes`** (under `marketing`) = the label doesn't name the distillery: every bottle with an `undisclosed-*` producer, and every bottle whose distillery we know or infer although it's sold under a pseudonym (Cataibh, Park Life, Fiddichside, Williamson). The owner gives the **real distillery as producer** whenever it's known with enough certainty (the bottler's clues, a known alias, word of mouth) and keeps `undisclosed: yes` alongside; `undisclosed-*` producers are only for when it isn't (owner, 2026-12-26). Not displayed yet. Leave it out otherwise.
 - **`bottler:` empty means official bottling.** Keep it that way (no `distillery-bottling` pseudo-bottler for now). A value like `Distillery Bottling` is a Whiskybase-import artifact → blank it. Likewise display names (`Signatory Vintage`, `Douglas Laing`, `Caskhound`) are import artifacts → map to the bottler id. New bottles keep arriving with these; run `agents/check_refs.py` after every pull.
 - Bottler abbreviations in ids: `sv` Signatory Vintage, `mmd`/`mm` Murray McDavid, `pst` Thompson Bros, `tbwc` That Boutique-y, `mom` Master of Malt, `bbr` Berry Bros, `bwh` Brühler Whiskyhaus, `twj` The Whisky Jury, `nss` North Star, `eld` Elixir, `ch`/`chwh` Chorlton, `ca` Cadenhead's, `gm` G&M, `dl` Douglas Laing, `hl` Hunter Laing, `ad` Adelphi, `je` James Eadie, `dt` Duncan Taylor, `jw` Jack Wiebers, `wm` Wilson & Morgan, `mos` Malts of Scotland, `am` Asta Morris. Official Diageo Special Releases: `-sr<year>`.
 
@@ -82,10 +84,16 @@ bottle-id:
 
 Key = producer id. `kind` is one of:
 - `distillery` – has `category`, `class`, `region`, `country`, `status` (active/closed), `peated`, optional `owner`, `founded`, `style`.
-- `line` – a sub-brand/style of a distillery (e.g. `ledaig` → `tobermory`, `bruichladdich-unpeated` → `bruichladdich`). Has `distillery: <id>` and usually only `peated`/`style`; **category/class/region/country are inherited from the parent distillery** (logic in `category-class-country-region.html` and `make_index.py: resolve_cccr`). A distillery's page also lists its lines' reviews.
-- `blender` – blends/blended malts (e.g. `johnnie-walker-blend`, `tbwc-blended-grain`).
-- `undisclosed` – pseudo-producer (e.g. `undisclosed-islay`, `undisclosed-single-malt` for a Scotch single malt with no known region).
-- A line's parent may also be a `blender`: `compass-box` (blender) has lines `compass-box-blend` (Blended Scotch Whisky) and `compass-box-blended-malt` (Blended Malt); a line's own `class` overrides the parent's. Compass Box *single malts* keep the distillery as producer, with `bottler: compass-box` (owner, 2026-12-25).
+- `line` – a sub-brand/style of a distillery (e.g. `ledaig` → `tobermory`), or a distillery's whisky of another class (`teeling-single-grain`). Has `parent: <distillery id>`. Index: "Tobermory: Ledaig", without the prefix when the line's name starts with the parent's. Only make a line for a real brand or class; a one-off peated/unpeated bottling gets `peated:` on the bottle instead.
+- `blender` – a company making blends (e.g. `compass-box`, `johnnie-walker`, `tbwc`). One that makes a single class carries `class` itself (`meadowside-blend`).
+- `blender-line` – one class of blend from a `blender` (`tbwc-blended-grain` → `tbwc`). Has `parent: <blender id>` and its own `class` (and `category`/`country` if the blender works in several). Index: its own short name, never prefixed ("TBWC Blended Grain").
+- `undisclosed` – pseudo-producer. Scotch single malts: `undisclosed-single-malt` (region unknown, `region: Undisclosed`, own index heading) is the parent of `undisclosed-speyside`, `-lowlands`, `-islay`, `-highlands`, `-islands`, `-campbeltown`. Index: own name, no prefix. The parent's page lists all of them.
+
+**Inheritance** (since 2026-12-26): any producer with `parent:` inherits the fields it leaves empty (category/class/region/country/peated) from the parent, **one level only**. `parent:` replaced the old `distillery:` field; `check_refs.py` flags leftovers and wrong parent kinds. A parent's page also lists its children's reviews. The logic lives in `review.html`, `category-class-country-region.html`, `reviews-from-distillery.html` and `make_index.py`.
+
+**Peat status**: bottle `production.peated` → producer `peated` → parent `peated`; the first non-empty one wins. A producer's value describes its *usual* make (`tobermory: no`, `ledaig: yes`, `undisclosed-islay: yes`). Empty = not known or no usual style (e.g. `ardnamurchan`, `raasay`, and `jura`, blank by the owner's choice: some peated spirit in the core range since 2018), and `review.html` then shows no "Style". A producer's `style:` text is shown instead of Peated/Unpeated, unless the bottle has its own `peated:`.
+
+- Compass Box *single malts* keep the distillery as producer, with `bottler: compass-box` (owner, 2026-12-25).
 - `producers.yml` has no section comments any more (the old ones were outdated); entries are in no particular order.
 
 The `category`/`class`/`region`/`country` **strings must match `categories.yml` exactly** or the review silently falls out of the index. `status: closed` (any case) shows a 💀 in the review header.
@@ -96,7 +104,7 @@ Key = bottler id → `{ name, wb_code?, kind: bottler, status, country }`. `wb_c
 
 ### 3.4 `categories.yml`
 
-List of `type: category` items; each has `items` of `type: class` (Scotch, Irish, Eau-de-vie, Other) or `type: country` (`World Whisky`, spelled so since 2026-12-25; anchor `#world-whisky`). Scotch Single Malt further has `type: region` sub-items. Order here = order in the review index.
+List of `type: category` items; each has `items` of `type: class` (Scotch, Irish, Eau-de-vie, Other) or `type: country` (`World Whisky`, spelled so since 2026-12-25; anchor `#world-whisky`). Scotch Single Malt further has `type: region` sub-items (the last one, `Undisclosed`, isn't a real region). Order here = order in the review index.
 
 ### 3.5 `reviews.yml`
 
@@ -148,19 +156,19 @@ review-id:
 | `star-box.html`, `heart-box.html` | ⓘ hover/focus tooltips explaining the three-tier stars and the legacy heart. |
 | `review-href.html` | Returns the URL of the post containing a review (`site.posts` matched by `slug` == `review.post`) + `#<review-id>`. Used by the index so entries jump to the review header in its post. |
 | `review-string.html` | One-line review label (Liquid version; superseded by `make_index.py`, unused). Has had heart/score logic added but still refers to undefined `review` instead of `_review`. |
-| `category-class-country-region.html` | Resolves category/class/country/region for a review incl. line→distillery inheritance; returns a `^`-joined string. |
+| `category-class-country-region.html` | Resolves category/class/country/region for a review incl. inheritance from `parent`; returns a `^`-joined string. |
 | `review-index.html` | **Generated** by `make_index.py`; included by `_pages/review-index.md`. Do not hand-edit; regenerate. |
-| `reviews-from-distillery.html` | Lists all reviews for a producer id, including reviews of its `line`s; used by `_pages/distilleries/*.md`. |
+| `reviews-from-distillery.html` | Lists all reviews for a producer id, including reviews of producers whose `parent` it is; used by `_pages/distilleries/*.md`. |
 | `legacy.html` | Grey note "post from the old blog using a legacy scoring system". |
 
 ## 5. Scripts & workflows
 
 All work from any cwd unless noted; use the `whisky` env python.
 
-- **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery then age, `<br>` between producers, lines shown as `Distillery: Line`, hrefs via `review-href.html`, stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
+- **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery (or blender) then age, `<br>` between producers, lines shown as `Distillery: Line` (§3.2), hrefs via `review-href.html`, stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
   - Heading ids are slugs of the names; a repeated name gets its parent's slug as prefix (`irish-whiskey-single-malt`, `irish-whiskey-single-grain`). The TOC in `_pages/review-index.md` is hand-written: keep its anchors in sync when adding categories/classes/countries.
-  - Lines whose `distillery:` is missing are sorted as "no distillery" (end of their section, no `Distillery:` prefix).
-- **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks duplicate keys at any level in all `_data` YAML files incl. `reviews_draft.yml` (with line numbers), that each review's resolved category/class/country/region matches `categories.yml` (i.e. the review lands in the index), review→bottle/post, bottle→producer/bottler, line→distillery, malformed/odd bottler entries, and `review.html` includes in `_posts/` pointing at unknown review ids. Run after data edits and pulls. Some hits are expected work-in-progress (reviews still in `reviews_draft.yml`, posts not yet published).
+  - Blenders and undisclosed producers come after the distilleries in their section, grouped by name.
+- **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks duplicate keys at any level in all `_data` YAML files incl. `reviews_draft.yml` (with line numbers), that each review's resolved category/class/country/region matches `categories.yml` (i.e. the review lands in the index), review→bottle/post, bottle→producer/bottler, producer `kind`/`parent`/`peated` values, malformed/odd bottler entries, and `review.html` includes in `_posts/` pointing at unknown review ids. Run after data edits and pulls. Some hits are expected work-in-progress (reviews still in `reviews_draft.yml`, posts not yet published).
 - **Distillery pages**: `~/miniforge3/envs/whisky/bin/python distilleries.py` writes `_pages/distilleries/<id>.md` for every producer (overwrites; pure template output). Paths resolve from the script's location since 2026-12-23, so it runs from any cwd. Run it after adding producers.
 - **Legacy placeholder posts**: `_posts/make_post.py` reads `_posts/input.txt` (lines `YYYY-MM-DD "Title"`) and writes placeholder posts linking to the old blog.
 - **Whiskybase bookmarklet** (preferred way to make new bottle entries, added 2026-12-23): `agents/wb_bookmarklet.js` (source) → `agents/make_bookmarklet.py` (inserts producer/bottler names, bottle keys and WB ids from `_data/`, minifies) → `agents/wb_bookmarklet.html` (install page with a draggable link; open from Windows at `\\wsl.localhost\Ubuntu-20.04\home\mallmin\private\duckdrams\agents\wb_bookmarklet.html`). Clicking it on a WB bottle page shows a `bottles.yml` entry in a panel and copies it: key `<producer>-<age|vintage>-<WB bottler abbrev>`, names mapped to ids, `Distillery Bottling` → empty, icons → `natural_color`/`unchillfiltered`/`single_cask`, `# check!` comments where unsure, a warning if the WB id or key already exists, and commented skeletons for new producers/bottlers. **Rebuild after data changes** (the matching tables are baked in) and replace the bookmark. Source rules for the minifier: whole-line `//` comments only, and every statement ends with `;`. No JS runtime exists in the dev env, so test by opening a saved page from `pull_info/html_done/` in a browser and clicking the bookmark. Bottler matching order: WB name = `bottlers.yml` `name` (case/accents/"The" ignored) → WB code = `wb_code` → slug of WB name = bottler id; otherwise it proposes a new bottler (skeleton includes `wb_code`). The owner does **not** want the bookmarklet to get file-system access (it would be granted to whiskybase.com), so output stays panel + clipboard + ordinary browser downloads.
@@ -211,7 +219,7 @@ Reviewed with the owner 2026-12-25; everything below is **deliberately left for 
 - `index.html`: the disabled feature row is "commented out" with `<!-- … -->` *inside the YAML front matter*. YAML doesn't know HTML comments, so it parses as a junk key `<!-- feature_row`. Harmless, but `#` is the right way to comment there. The `intro:` key is still lorem-ipsum (unused).
 - `drafts/_2026-09-30-autumn-black-box copy.md` duplicates the published post.
 - `review-string.html` is unused and outdated (owner: leave it).
-- Deliberate, don't "fix": Glenfarclas `region: Highlands` (it markets itself as Highland). Lines named like their parent (`ben-nevis-peated`, `glenallachie-peated`, `compass-box-*`) show as "Ben Nevis: Ben Nevis" in the index.
+- Deliberate, don't "fix": Glenfarclas `region: Highlands` (it markets itself as Highland).
 - A bottle may have several reviews with different review keys (e.g. `irish-21-tbwc` and `irish-whiskey-21-tbwc`, two tastings in two posts, one bottle). That's fine; don't "deduplicate" reviews.
 - The `irish-whiskey` pseudo-producer has no class and is currently unused.
 
@@ -243,3 +251,4 @@ Ask the owner before fixing these; some may be deliberate.
   Ported four posts (2025-10-22, 10-31, 11-19, 12-13; PORTER §8): 24 bottles, 24 reviews, 9 producers/lines, 3 bottlers, country USA, class Rum (+ TOC). `review.html`: `wb_url` is now reset per review (Liquid variables leak between includes, so a bottle without a WB id linked to the previous bottle's page). `old_blog.py`: score bars kept inline, tables with images keep their labels, an empty WB distillery no longer maps to `secret-irish-single-malt`. It needs `duckdrams.com` allowed in the sandbox.
 - **2026-12-26**: Ported six posts (2025-09-14, 09-24, 09-26, 09-27, 10-18, 10-20; PORTER §8): 12 bottles, 12 reviews, producers `ballindalloch` and `teaninich`; index, bookmarklet, distillery pages regenerated.
   Later: ported three posts (2025-08-09, 08-10, 08-24; PORTER §8): 8 bottles, 8 reviews, producers `tbwc-spirit-drink` and `thompson-bros-spirit-drink`; index, bookmarklet, distillery pages regenerated.
+  Later: categorization overhaul with the owner. `distillery:` → `parent:` on all lines; new kind `blender-line` (TBWC, Compass Box, Johnnie Walker, Thompson Bros., with new parents `tbwc`, `johnnie-walker`, `thompson-bros`); undisclosed Scotch malts as a hierarchy, plus the index section "Undisclosed"; removed producers `ben-nevis-peated`, `bruichladdich-unpeated`, `bunnahabhain-unpeated` and `glenallachie-peated` (and their pages) in favour of `production.peated` on the bottle; default `peated` filled in for 44 producers (from general knowledge, not from the posts); `undisclosed: yes` on 22 more bottles. `review.html` no longer calls unknown peat status "Unpeated". `distillery-index.md` skips children named like their parent. The Liquid changes could not be tested locally.

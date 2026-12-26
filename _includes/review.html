@@ -6,6 +6,7 @@
 <div class="review">
   {% assign bottle = site.data.bottles[review.bottle] %}
   {% assign producer = site.data.producers[bottle.production.producer] %}
+  {% assign parent = site.data.producers[producer.parent] %}
   {% assign bottler = site.data.bottlers[bottle.bottling.bottler] %}
   {% assign age = bottle.maturation.age %}
   {% assign vintage = bottle.production.vintage %}
@@ -19,7 +20,6 @@
   {% capture producer_distillery %}
     {{producer.name}}
     {% if bottle.marketing.name %} "{{bottle.marketing.name}}" {% endif %}
-    <!-- {% if producer.kind == "line"%} ({{site.data.producers[producer.distillery].name}}) {% endif %} -->
     {% if producer.status == "Closed" or producer.status == "closed" %} <span title="Closed producer">💀</span> {% endif %}
   {% endcapture %}
 
@@ -60,21 +60,31 @@
   {% assign sample = review.sample_context.desc %}  
 
   {% capture category_class %}
-    {% if producer.category %} {{producer.category}} {% elsif producer.kind == "line"%} {{site.data.producers[producer.distillery].category}} {% endif %}
-    {% if producer.class %}<em>● Class:</em> {{producer.class}}
-      {% elsif producer.kind == "line"%}<em>● Class:</em> {{site.data.producers[producer.distillery].class}}{% endif %}
-    {% if producer.region %}<em>● Region:</em>  {{producer.region}}
-      {% elsif producer.kind == "line"%}<em>● Region:</em>  {{site.data.producers[producer.distillery].region}} {% endif %}  
+    {{ producer.category | default: parent.category }}
+    {% assign class = producer.class | default: parent.class %}
+    {% if class %}<em>● Class:</em> {{class}}{% endif %}
+    {% assign region = producer.region | default: parent.region %}
+    {% if region %}<em>● Region:</em> {{region}}{% endif %}
   {% endcapture %}
 
-  {% capture style_or_peated %}
-    {% if producer.style %} {{producer.style}} {% else %} {% if producer.peated %} Peated {% else %} Unpeated {% endif %} {% endif %}
-  {% endcapture %}
+  <!-- Peated: bottle overrides producer, which overrides its parent. nil = not known -->
+  {% assign peated = bottle.production.peated %}
+  {% if peated == nil %}{% assign peated = producer.peated %}{% endif %}
+  {% if peated == nil %}{% assign peated = parent.peated %}{% endif %}
+
+  {% assign style_or_peated = nil %}
+  {% if producer.style and bottle.production.peated == nil %}
+    {% assign style_or_peated = producer.style %}
+  {% elsif peated == true %}
+    {% assign style_or_peated = "Peated" %}
+  {% elsif peated == false %}
+    {% assign style_or_peated = "Unpeated" %}
+  {% endif %}
 
     <p style="color:Gray;">
     {{category_class}} 
     <em>● Maturation:</em> {{cask}} 
-    <em>● Style:</em> {{style_or_peated}} 
+    {% if style_or_peated %}<em>● Style:</em> {{style_or_peated}}{% endif %} 
     <em>● Integrity:</em> {% if is_nc %} Natural color {% endif %} {% if is_ucf %} & Unchill-filtered {% endif %} {% if is_nc or is_ucf %}  {% endif %}
     <em>● Availability:</em> {{availability}} 
     <em>● Review:</em> <!--{% if is_blind %} ◼️ Blind tasting — {% endif %}--> {{sample}}  

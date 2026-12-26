@@ -1,5 +1,5 @@
 ---
-title: "That Boutique-y Whisky Company (Blended Grain Scotch Whisky)"
+title: "TBWC Blended Grain"
 permalink: /distilleries/tbwc-blended-grain/
 layout: single
 ---

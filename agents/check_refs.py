@@ -3,7 +3,7 @@
 
 duplicate keys (any level; PyYAML would silently keep the last copy),
 review -> bottle, review -> post, bottle -> producer, bottle -> bottler,
-line -> distillery, bottler entries well-formed, post includes -> review,
+producer kind and parent, peated values, bottler entries well-formed, post includes -> review,
 review classification (category/class/region/country) matches categories.yml.
 Run: ~/miniforge3/envs/whisky/bin/python agents/check_refs.py   (any cwd)
 """
@@ -64,9 +64,28 @@ for k, b in bottles.items():
     if bt and bt not in bottlers:  # empty bottler = official bottling
         problems.append(f"bottle {k}: unknown bottler {bt!r}")
 
+    if b["production"].get("peated") not in (None, True, False):
+        problems.append(f"bottle {k}: peated is {b['production']['peated']!r}, expected yes/no/empty")
+
+# kind -> the kinds its parent may have (None = needs no parent)
+PARENT_KINDS = {"distillery": None, "blender": None, "undisclosed": None,
+                "line": {"distillery"}, "blender-line": {"blender"}}
 for k, p in producers.items():
-    if p.get("kind") == "line" and p.get("distillery") not in producers:
-        problems.append(f"producer {k}: line without valid distillery {p.get('distillery')!r}")
+    kind, parent = p.get("kind"), p.get("parent")
+    if kind not in PARENT_KINDS:
+        problems.append(f"producer {k}: unknown kind {kind!r}")
+        continue
+    if "distillery" in p:
+        problems.append(f"producer {k}: old field 'distillery:', use 'parent:'")
+    allowed = PARENT_KINDS[kind] or ({"undisclosed"} if kind == "undisclosed" else set())
+    if parent and (parent not in producers or producers[parent].get("kind") not in allowed):
+        problems.append(f"producer {k}: {kind} with invalid parent {parent!r}")
+    elif parent and producers[parent].get("parent"):
+        problems.append(f"producer {k}: parent {parent!r} has a parent itself (only one level is inherited)")
+    elif PARENT_KINDS[kind] and not parent:
+        problems.append(f"producer {k}: {kind} without parent")
+    if p.get("peated") not in (None, True, False):
+        problems.append(f"producer {k}: peated is {p['peated']!r}, expected yes/no/empty")
 
 for k, v in bottlers.items():
     if not isinstance(v, dict) or "kind" not in v:
@@ -79,9 +98,7 @@ for k, v in bottlers.items():
 def field(p, name):
     if p.get(name):
         return p[name]
-    if p.get("kind") == "line" and p.get("distillery") in producers:
-        return producers[p["distillery"]].get(name) or ""
-    return ""
+    return (producers.get(p.get("parent")) or {}).get(name) or ""
 
 
 cat_by_name = {c["name"]: c for c in categories}

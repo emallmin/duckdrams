@@ -11,40 +11,40 @@
 <!-- Find category -->
 {% if _producer.category %}
   {% assign _category = _producer.category %}
-{% elsif _producer.kind == "line" %}
-  {% assign _distillery = site.data.producers[_producer.distillery] %}
-  {% if _distillery.category%}
-    {% assign _category = _distillery.category %}
+{% elsif _producer.parent %}
+  {% assign _parent = site.data.producers[_producer.parent] %}
+  {% if _parent.category%}
+    {% assign _category = _parent.category %}
   {% endif %}  
 {% endif %}
 
 <!-- Find class -->
 {% if _producer.class %}
   {% assign _class = _producer.class %}
-{% elsif _producer.kind == "line" %}
-  {% assign _distillery = site.data.producers[_producer.distillery] %}
-  {% if _distillery.class %}
-    {% assign _class = _distillery.class %}
+{% elsif _producer.parent %}
+  {% assign _parent = site.data.producers[_producer.parent] %}
+  {% if _parent.class %}
+    {% assign _class = _parent.class %}
   {% endif %}
 {% endif %} 
 
 <!-- Find country -->
 {% if _producer.country %}
   {% assign _country = _producer.country %}
-{% elsif _producer.kind == "line" %}
-  {% assign _distillery = site.data.producers[_producer.distillery] %}
-  {% if _distillery.country %}
-    {% assign _country = _distillery.country %}
+{% elsif _producer.parent %}
+  {% assign _parent = site.data.producers[_producer.parent] %}
+  {% if _parent.country %}
+    {% assign _country = _parent.country %}
   {% endif %}
 {% endif %}
 
 <!-- Find region -->
 {% if _producer.region %}
   {% assign _region = _producer.region %}
-{% elsif _producer.kind == "line" %}
-  {% assign _distillery = site.data.producers[_producer.distillery] %}
-  {% if _distillery.region %}
-    {% assign _region = _distillery.region %}
+{% elsif _producer.parent %}
+  {% assign _parent = site.data.producers[_producer.parent] %}
+  {% if _parent.region %}
+    {% assign _region = _parent.region %}
   {% endif %}
 {% endif %}
 

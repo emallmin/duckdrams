@@ -178,7 +178,8 @@ old-school-malt-31-sv:
 bunnahabhain-30:
   production:
     vintage: #
-    producer: bunnahabhain-unpeated
+    producer: bunnahabhain
+    peated: no
   maturation:
     age: 30
     cask: ex-sherry
@@ -384,6 +385,7 @@ jura-superstition:
   production:
     vintage: 
     producer: jura
+    peated: yes # lightly
   maturation:
     age:
     cask: 
@@ -718,6 +720,7 @@ irish-diamonds-22:
   marketing:
     series: "Small Batch No. 12"
     name: Irish Diamonds
+    undisclosed: yes
     released: 2023
     rrp:
       amount: 
@@ -818,7 +821,8 @@ cambus-30-mom:
 glenallachie-4:
   production:
     vintage: 
-    producer: glenallachie-peated
+    producer: glenallachie
+    peated: yes
   maturation:
     age: 4
     cask: Bourbon cask, rye cask, new oak
@@ -934,7 +938,8 @@ glen-grant-23-sv:
 bruichladdich-14-private:
   production:
     vintage: 2006
-    producer: bruichladdich-unpeated
+    producer: bruichladdich
+    peated: no
   maturation:
     age: 14
     cask: Sherry
@@ -979,6 +984,7 @@ classic-of-islay-2024:
   marketing:
     series: 
     name: Classic of Islay
+    undisclosed: yes
     released: 2024
     rrp:
       amount: 
@@ -1708,6 +1714,7 @@ islay-33-pst:
   marketing:
     series: Dornoch Castle 25th Anniversary
     name: 
+    undisclosed: yes
     released: 2025
     rrp:
       amount: 
@@ -1882,6 +1889,7 @@ sideburn-35-pst:
   marketing:
     series: Dornoch Castle 25th Anniversary
     name: Sideburn
+    undisclosed: yes # check! "Sideburn" looks like a play on Burnside, the trade name for teaspooned Balvenie
     released: 2025
     rrp:
       amount: 
@@ -1896,6 +1904,7 @@ ledaig-30-pst:
   production:
     vintage: 1995
     producer: ledaig
+    peated: no # an unpeated Ledaig, see the review
   maturation:
     age: 30
     cask: Refill Hogshead
@@ -2201,6 +2210,7 @@ fiddichside-35-mmd:
   marketing:
     series: Mission Gold
     name: Fiddichside
+    undisclosed: yes
     released: 2024
     rrp:
       amount: 
@@ -2259,6 +2269,7 @@ unnamed-orkney-13-sv:
   marketing:
     series: The Un-Chillfiltered Collection
     name: 
+    undisclosed: yes
     released: 2023
     rrp:
       amount: 
@@ -2288,6 +2299,7 @@ coasts-and-shores-15-bbr:
   marketing:
     series: "A Single Cask Collection: Coasts & Shores"
     name: Coasts & Shores
+    undisclosed: yes
     released: 2025
     rrp:
       amount: 
@@ -2404,6 +2416,7 @@ park-life-22:
   marketing:
     series:
     name: Park Life
+    undisclosed: yes
     released: 2025
     rrp:
       amount: highland-park
@@ -2433,6 +2446,7 @@ park-life-20:
   marketing:
     series: 
     name: Park Life
+    undisclosed: yes
     released: 2025
     rrp:
       amount: 
@@ -2781,6 +2795,7 @@ laphroaig-32-twj:
   marketing:
     series: Peated
     name: Islay Single Malt
+    undisclosed: yes
     released: 2022
     rrp:
       amount: 
@@ -3030,7 +3045,8 @@ ben-nevis-coire-leis:
 ben-nevis-traditional:
   production:
     vintage: #
-    producer: ben-nevis-peated
+    producer: ben-nevis
+    peated: yes
   maturation:
     age:
     cask: # "no info" in the old post; WB: none
@@ -3669,6 +3685,7 @@ speyside-30-bwh:
   marketing:
     series: The Fine Art of Whisky
     name: Speyside Finest
+    undisclosed: yes
     released: 2024
     rrp:
       amount:
@@ -3757,6 +3774,7 @@ irish-25-bwh:
   marketing:
     series: The Fine Art of Whisky
     name: Irish Whiskey
+    undisclosed: yes
     released: 2024
     rrp:
       amount:
@@ -3844,6 +3862,7 @@ fiddichside-27-mmd:
   marketing:
     series: Mission Gold
     name: Fiddichside # WB: bottled for Brühler Whiskyhaus
+    undisclosed: yes
     released: 2024
     rrp:
       amount:
@@ -4304,7 +4323,8 @@ ben-nevis-15-doug:
 ben-nevis-5-sv:
   production:
     vintage: 2019
-    producer: ben-nevis-peated # WB label: "Heavily Peated - White Label"
+    producer: ben-nevis
+    peated: yes # WB label: "Heavily Peated - White Label"
   maturation:
     age: 5
     cask: Refill Oloroso Sherry Butts
@@ -4335,6 +4355,7 @@ ardnamurchan-ad:
   production:
     vintage: # WB: "2016 & 2017"
     producer: ardnamurchan
+    peated: yes # "medium peaty" (review)
   maturation:
     age:
     cask: Bourbon barrels & Oloroso sherry butts
@@ -4364,6 +4385,7 @@ ardnamurchan-ad10:
   production:
     vintage: #
     producer: ardnamurchan
+    peated: no # "actually, this is an unpeated expression" (review)
   maturation:
     age: 10
     cask: Ex-Bourbon barrels and Paul Launois barriques # old post: "Lanois"; WB: Paul Launois
@@ -4598,6 +4620,7 @@ raasay-na-sia-19:
   production:
     vintage: 2019
     producer: raasay
+    peated: yes # WB label "Peated Spirit"
   maturation:
     age:
     cask: First Fill Chinkapin Oak
@@ -4756,6 +4779,7 @@ port-askaig-2014-eld:
   marketing:
     series: Port Askaig
     name: Sherry Cask Quarter # WB "Bottling series"; WB: bottled for Kirsch Import (Germany)
+    undisclosed: yes
     released: #
     rrp:
       amount: 75 # "€75" in the old post
@@ -5809,7 +5833,8 @@ littlemill-12:
 ben-nevis-16-dod:
   production:
     vintage: 1998 # WB: 12.1998
-    producer: ben-nevis-peated # check! the post calls it "Peated Highland indeed"; WB doesn't say peated
+    producer: ben-nevis
+    peated: yes # check! the post calls it "Peated Highland indeed"; WB doesn't say peated
   maturation:
     age: 16
     cask: Refill hogshead
@@ -6090,6 +6115,7 @@ highland-19-wf:
   marketing:
     series: A joint bottling with Liquid Treasures
     name: Highland Distillery
+    undisclosed: yes
     released: 2020
     rrp:
       amount: 
@@ -6119,6 +6145,7 @@ cataibh-10-ch:
   marketing:
     series:
     name: Cataibh
+    undisclosed: yes
     released: 2021
     rrp:
       amount: 
@@ -6220,6 +6247,7 @@ edradour-8-cuvee:
   production:
     vintage: 2013
     producer: edradour
+    peated: yes # check! "ample but not overpowering peat" (review)
   maturation:
     age: 8
     cask: Sherry + Bourbon Casks
@@ -6249,6 +6277,7 @@ bunnahabhain-17-feis-ile:
   production:
     vintage: null
     producer: bunnahabhain
+    peated: yes # check! "meaty peat" (review)
   maturation:
     age: 17
     cask: American Oak & First-Fill Oloroso & Rum
@@ -6618,6 +6647,7 @@ islay-south-coast-19-bwh:
   marketing:
     series: A Dream of Scotland - The Tasteful 8
     name: Islay South Coast
+    undisclosed: yes
     released: 2025
     rrp:
       amount: null
@@ -6794,6 +6824,7 @@ mystery-highland-21:
   marketing:
     series: null
     name: Mystery Highland
+    undisclosed: yes
     released: 2022
     rrp:
       amount: null
@@ -6983,7 +7014,8 @@ strathmill-13-flick:
 ben-nevis-7-sv-100proof:
   production:
     vintage: 2019
-    producer: ben-nevis-peated
+    producer: ben-nevis
+    peated: yes
   maturation:
     age: 7
     cask: 2nd Fill Oloroso Sherry Butts
@@ -7672,6 +7704,7 @@ orkney-14-sv:
   marketing:
     series: '100 Proof - Edition #59'
     name: Orkney (HP)
+    undisclosed: yes # check! sold as "Orkney", though "(HP)" is a broad hint
     released: 2025
     rrp:
       amount: null
@@ -8088,6 +8121,7 @@ finlaggan-old-reserve:
   marketing:
     series: Small Batch Release
     name: Finlaggan
+    undisclosed: yes
     released:
     rrp:
       amount: null
@@ -8764,6 +8798,7 @@ islay-10-mom:
   marketing:
     series: 
     name: null
+    undisclosed: yes
     released:
     rrp:
       amount: null
@@ -8838,6 +8873,7 @@ glasgow-batch01:
   production:
     vintage: null
     producer: glasgow
+    peated: yes # check! "Rich & Smoky"; clearly smoky in the review
   maturation:
     age: null
     cask: Virgin Oak & PX Sherry Finish
@@ -9345,7 +9381,7 @@ tobermory-15-mos:
 tutti-frutti:
   production:
     vintage: 2014
-    producer: undisclosed-single-malt
+    producer: undisclosed-single-malt # check! assumed Scotch
   maturation:
     age: 10
     cask: Moscatel Finish
@@ -9361,6 +9397,7 @@ tutti-frutti:
   marketing:
     series: 
     name: Tutti Frutti
+    undisclosed: yes
     released: 2024
     rrp:
       amount: null

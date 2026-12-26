@@ -1,5 +1,5 @@
 ---
-title: "That Boutique-y Whisky Company (Irish Whiskey)"
+title: "TBWC Irish Whiskey"
 permalink: /distilleries/tbwc-irish-whiskey/
 layout: single
 ---

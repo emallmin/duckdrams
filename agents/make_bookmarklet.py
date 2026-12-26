@@ -27,8 +27,8 @@ producers = load("producers")
 bottlers = load("bottlers")
 bottles = load("bottles")
 
-# Distilleries first, so a shared name (e.g. "Bunnahabhain") suggests the distillery before its lines.
-kind_rank = {"distillery": 0, "line": 1}
+# Distilleries first (and blenders before their blender-lines), so a shared name (e.g. "Bunnahabhain") suggests the distillery before its lines.
+kind_rank = {"distillery": 0, "line": 1, "blender": 2, "undisclosed": 2, "blender-line": 3}
 prod_rows = sorted(
     ([pid, p.get("name"), p.get("kind")] for pid, p in producers.items() if isinstance(p, dict)),
     key=lambda r: kind_rank.get(r[2], 2),

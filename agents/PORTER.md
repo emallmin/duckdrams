@@ -190,10 +190,16 @@ Variant of §3.2 a few weeks later:
   cask type is known). WB "Size" can list several sizes ("700 ml 750 ml"): pick one, `# check!`.
 - **Label-undisclosed bottles** where the post names the distillery (heading with `*`, "Secret
   Highland Distillery", "Fiddichside"): real distillery as producer, secret name in `marketing.name`,
-  `marketing.undisclosed: true` (precedent `highland-21-ch`). Pure rumour → `undisclosed-<region>`
-  (`undisclosed-islay`, `undisclosed-speyside`), Irish → `secret-irish-single-malt`.
+  `marketing.undisclosed: true` (precedent `highland-21-ch`). The same goes for a distillery
+  known from the bottler's clues, an alias (Williamson) or solid word of mouth. Mere guesswork → `undisclosed-<region>`
+  (`undisclosed-islay`, `undisclosed-highlands`, …), region unknown too → `undisclosed-single-malt`; Irish →
+  `secret-irish-single-malt`. All of these also get `marketing.undisclosed: yes`.
+- **Peated or not**: only when a bottle differs from its producer's `peated:` (a peated Ben Nevis, an
+  unpeated Ledaig), add `peated: yes/no` under the bottle's `production:`. Don't create a producer for it.
 - A distillery's own blend or grain (Dew of Ben Nevis, Teeling Single Grain / Small Batch): a
-  `kind: line` under the distillery with its own `class`.
+  `kind: line` under the distillery (`parent: <id>`) with its own `class`. An independent bottler's or
+  blender's own blend: a `kind: blender-line` under a `kind: blender` (`tbwc-blended-grain` → `tbwc`), with
+  a short name ("TBWC Blended Grain").
 - WB "Strength" can be in proof ("70 (proof)"); `pull_info.py` then keeps the string with `# check!`.
 - WB sometimes files a distillery under a brand name (St. Magdalene as "Linlithgow"; the WB
   slug then says `linlithgow-…`). Use the distillery producer and mention the brand.
@@ -359,7 +365,7 @@ Variant of §3.2 a few weeks later:
 | 2026-12-24 | 2025-06-01-ghost-safari-colebank-dhu | Subagent port. First §3.2 format. 3 bottles already in bottles.yml (rosebank-1983-sv, coleburn-1983-sv, dallas-dhu-1981-sv; match WB), 3 reviews, stoplight-2024, no hearts. Found: `rosebank` producer lacks category/class (drops from the index). |
 | 2026-12-24 | 2025-06-18-maggie | Subagent port, §3.2 format. 3 bottles (st-magdalene-1964-gm, -1981-gm, -1982-sv) from saved WB pages. ❤️ on the 1981. 1981 age 18 from the post (WB: no stated age). SV is "Linlithgow" on WB. |
 | 2026-12-24 | 2025-06-21-glorious-glen-elgin | Subagent port, first §3.3 format. 2 bottles (glen-elgin-18-sr2017, glen-elgin-24-am) from saved WB pages. New producer `glen-elgin`, new bottler `asta-morris` (AM). ❤️ on the AM. Punchline "Glourious" kept verbatim. |
-| 2026-12-24 | 2025-06-26-summer-nevises | Subagent port, §3.3. 3 bottles (ben-nevis-8-eld, -15-doug, -5-sv), no WB pages (old-blog images). 15yo = official single cask "bottled for Doug Humphreis" (in `marketing.name`); 5yo SV on the `ben-nevis-peated` line. No hearts. |
+| 2026-12-24 | 2025-06-26-summer-nevises | Subagent port, §3.3. 3 bottles (ben-nevis-8-eld, -15-doug, -5-sv), no WB pages (old-blog images). 15yo = official single cask "bottled for Doug Humphreis" (in `marketing.name`); 5yo SV on the `ben-nevis-peated` line (since 2026-12-26: `ben-nevis` + `peated: yes`). No hearts. |
 | 2026-12-24 | 2025-07-11-ardnamurchan-masters-of-the-multisensory-illusion | Subagent port, §3.3 ("Final thoughts"). 6 official bottles (ardnamurchan-ad, -ad10, -sherry-2024, -sauternes-2016, -mezcal-2017, -rum), old-blog images. New producer `ardnamurchan`. First ⭐ mark ("⭐ Great Value", AD/). |
 | 2026-12-24 | 2025-07-31-black-box-july | Subagent port, §3.3 blind variant. 9 bottles/reviews, old-blog images (HP 10: none, the post showed the logo). New producers `benromach`, `raasay`, `cotswolds` + new country England (categories.yml + TOC). ❤️ Benrinnes 24 HL, ⭐ Cotswolds. Port Askaig → `undisclosed-islay`, series "Port Askaig". |
 | 2026-12-24 | (the three above) | Owner saved the 18 WB pages afterwards; bottles updated from them (WB images, outturns, series, exact bottling years, cask numbers). Lesson: a WB page settles copy-paste leftovers in the post (Mezcal cask → WB value, post text in a comment). HP 10 has no image on WB either. |

@@ -32,12 +32,9 @@ def resolve_cccr(review_id):
     def inherit(field):
         if field in producer and producer[field]:
             return producer[field]
-        if producer.get("kind") == "line":
-            dist_id = producer.get("distillery")
-            if dist_id and dist_id in producers:
-                dist = producers[dist_id]
-                return dist.get(field, "")
-        return ""
+        # line, blender-line and regional undisclosed producers inherit from their parent
+        parent = producers.get(producer.get("parent"))
+        return (parent or {}).get(field) or ""
 
     category = inherit("category")
     clazz = inherit("class")
@@ -72,7 +69,8 @@ def display_producer_name(review_id):
 
     if producer.get("kind") == "line":
         dist_name = distillery_name_of(review_id)
-        if dist_name:
+        # "Tobermory: Ledaig", but not "Teeling Whiskey Company: Teeling Whiskey Company"
+        if dist_name and not name.startswith(dist_name):
             return f"{dist_name}: {name}"
 
     return name
@@ -148,11 +146,19 @@ def distillery_name_of(review_id):
         return producer["name"]
 
     if producer.get("kind") == "line":
-        dist_id = producer.get("distillery")
+        dist_id = producer.get("parent")
         if dist_id and dist_id in producers:
             return producers[dist_id]["name"]
 
     return None
+
+def group_name_of(review_id):
+    """Sort key that keeps a producer's reviews together: the distillery or blender,
+    or for undisclosed producers their own name."""
+    producer = producers[bottles[reviews[review_id]["bottle"]]["production"]["producer"]]
+    if producer.get("kind") in ("line", "blender-line"):
+        producer = producers.get(producer.get("parent")) or producer
+    return producer["name"] or ""
 
 def category_path_of(review_id):
     c, cl, country, region = resolve_cccr(review_id)
@@ -203,7 +209,7 @@ def build_table():
         rows.append({
             "review_id": review_id,
             "category_path": cat_path,
-            "distillery": dist_name,
+            "group": group_name_of(review_id),
             "has_distillery": dist_name is not None,
             "age": age,
             "age_sort_key": (0, None) if age is None else (1, age),
@@ -221,7 +227,7 @@ def sort_reviews(df):
     return df.sort_values(
         by=[
             "has_distillery",
-            "distillery",
+            "group",
             "age_sort_key",
             "display"
         ],

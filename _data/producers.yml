@@ -17,6 +17,7 @@ linkwood:
   category: "Scotch Whisky"
   class: "Single Malt"
   owner: "Diageo"
+  peated: no
 
 mannochmore:
   name: "Mannochmore"
@@ -28,6 +29,7 @@ mannochmore:
   class: "Single Malt"
   owner: "Diageo"
   founded: 1971
+  peated: no
 
 aberlour:
   name: "Aberlour"
@@ -37,6 +39,7 @@ aberlour:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 strathmill:
   name: "Strathmill"
@@ -47,6 +50,7 @@ strathmill:
   category: "Scotch Whisky"
   class: "Single Malt"
   owner: "Diageo"
+  peated: no
 
 
 benrinnes:
@@ -58,6 +62,7 @@ benrinnes:
   category: "Scotch Whisky"
   class: "Single Malt"
   owner: "Diageo"
+  peated: no
 
 benromach:
   name: "Benromach"
@@ -102,6 +107,7 @@ royal-brackla:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 tomatin:
   name: Tomatin
@@ -111,6 +117,7 @@ tomatin:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 
 tullibardine:
@@ -121,6 +128,7 @@ tullibardine:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 teaninich:
   name: "Teaninich"
@@ -142,6 +150,7 @@ wolfburn:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 old-pulteney:
   name: "Old Pulteney"
@@ -169,7 +178,7 @@ loch-lomond:
 inchmurrin:
   name: "Inchmurrin"
   kind: line
-  distillery: loch-lomond
+  parent: loch-lomond
   class: "Single Malt"
   style: "Unpeated"
   peated: no
@@ -177,7 +186,7 @@ inchmurrin:
 croftengea:
   name: "Croftengea"
   kind: line
-  distillery: loch-lomond
+  parent: loch-lomond
   class: "Single Malt"
   style: "Heavily peated"
   peated: yes
@@ -220,20 +229,10 @@ ben-nevis:
   class: "Single Malt"
   peated: no
 
-ben-nevis-peated:
-  name: "Ben Nevis"
-  kind: line
-  distillery: ben-nevis
-  status: active
-  region: "Highlands"
-  category: "Scotch Whisky"
-  class: "Single Malt"
-  peated: yes
-
 dew-of-ben-nevis:
   name: "Dew of Ben Nevis"
   kind: line
-  distillery: ben-nevis # the distillery's own blend (Ben Nevis Distillery (Fort William) Ltd)
+  parent: ben-nevis # the distillery's own blend (Ben Nevis Distillery (Fort William) Ltd)
   class: "Blended Scotch Whisky" # overrides the parent's Single Malt; region "Highlands" is inherited
   peated: no
 
@@ -250,7 +249,7 @@ edradour:
 ballechin:
   name: "Ballechin"
   kind: line
-  distillery: edradour
+  parent: edradour
   peated: yes
 
 ardnamurchan:
@@ -275,11 +274,12 @@ bruichladdich:
   class: "Single Malt"
   status: "Active"
   founded: 1881
+  peated: no
 
 port-charlotte:
   name: "Port Charlotte"
   kind: line
-  distillery: bruichladdich
+  parent: bruichladdich
   spirit_category: "Scotch Whisky"
   spirit_type: "Single Malt"
   region: "Islay"
@@ -290,27 +290,29 @@ port-charlotte:
 octomore:
   name: "Octomore"
   kind: line
-  distillery: bruichladdich
+  parent: bruichladdich
   peated: yes
   style: "Extremely peated, experimental"
 
-bruichladdich-unpeated:
-  name: "Bruichladdich (Unpeated)"
-  kind: line
-  distillery: bruichladdich
-  peated: no
-  style: "Unpeated"
+johnnie-walker:
+  name: "Johnnie Walker"
+  kind: blender
+  category: "Scotch Whisky"
+  country: "Scotland"
+  owner: "Diageo"
 
 johnnie-walker-blend:
   name: "Johnnie Walker"
-  kind: blender
+  kind: blender-line
+  parent: johnnie-walker
   category: "Scotch Whisky"
   class: "Blended Scotch Whisky"
   owner: "Diageo"
 
 johnnie-walker-blended-malt:
   name: "Johnnie Walker"
-  kind: blender
+  kind: blender-line
+  parent: johnnie-walker
   category: "Scotch Whisky"
   class: "Blended Malt"
   owner: "Diageo"
@@ -408,17 +410,12 @@ bunnahabhain:
   region: Islay
   category: Scotch Whisky
   class: Single Malt
-
-bunnahabhain-unpeated:
-  name: Bunnahabhain
-  kind: line
-  distillery: bunnahabhain
   peated: no
 
 staoisha:
   name: Staoisha
   kind: line
-  distillery: bunnahabhain
+  parent: bunnahabhain
   peated: yes
 
 auchentoshan:
@@ -454,7 +451,7 @@ jura:
   region: Islands
   category: Scotch Whisky
   class : Single Malt
-  peated: yes
+  peated: # ambiguous on purpose: since 2018 the core range has some peated spirit in the vatting; set it per bottle if known
 
 great-northern:
   name: "The Great Northern Distillery"
@@ -464,13 +461,13 @@ great-northern:
   
 great-northern-single-malt:
   name: "The Great Northern Distillery (Single Malt)"
-  distillery: great-northern
+  parent: great-northern
   kind: line
   class: Single Malt
 
 great-northern-single-pot-still:
   name: "The Great Northern Distillery (Single Pot Still)"
-  distillery: great-northern
+  parent: great-northern
   kind: line
   class: Single Pot Still
 
@@ -479,11 +476,12 @@ bushmills:
   kind: distillery
   country: Ireland
   category: Irish Whiskey
+  peated: no
 
 bushmills-single-malt:
   name: Bushmills Single Malt
   kind: line
-  distillery: bushmills
+  parent: bushmills
   class: Single Malt
 
 secret-irish-single-malt:
@@ -501,6 +499,7 @@ cambus:
   country: Scotland
   region: Lowlands
   status: closed
+  peated: no
 
 cameronbridge:
   name: Cameronbridge
@@ -510,6 +509,7 @@ cameronbridge:
   country: Scotland
   region: Lowlands
   status: active
+  peated: no
 
 girvan:
   name: Girvan
@@ -519,6 +519,7 @@ girvan:
   country: Scotland
   region: Lowlands
   status: active
+  peated: no
 
 cragganmore:
   name: "Cragganmore"
@@ -527,6 +528,7 @@ cragganmore:
   region: Speyside
   category: Scotch Whisky
   class : Single Malt
+  peated: no
 
 ballindalloch:
   name: "Ballindalloch"
@@ -546,6 +548,7 @@ craigellachie:
   region: Speyside
   category: Scotch Whisky
   class : Single Malt
+  peated: no
 
 aultmore:
   name: "Aultmore"
@@ -557,6 +560,7 @@ aultmore:
   class: "Single Malt"
   owner: "Bacardi (John Dewar & Sons)" # check!
   founded: 1896 # check!
+  peated: no
 
 tamdhu:
   name: "Tamdhu"
@@ -598,6 +602,7 @@ glencadam:
   region: Speyside
   category: Scotch Whisky
   class : Single Malt
+  peated: no
 
 caperdonich:
   name: "Caperdonich"
@@ -607,6 +612,7 @@ caperdonich:
   category: Scotch Whisky
   class : Single Malt
   status: closed
+  peated: no
 
 coleburn:
   name: "Coleburn"
@@ -634,6 +640,7 @@ port-ellen:
   category: Scotch Whisky
   class : Single Malt
   status: closed
+  peated: yes
 
 glenburgie:
   name: "Glenburgie"
@@ -713,16 +720,10 @@ glen-garioch:
   peated: no
   status: active
 
-glenallachie-peated:
-  name: "GlenAllachie"
-  kind: line
-  distillery: glenallachie
-  peated: yes
-
 meikle-toir:
   name: "Meikle Tòir"
   kind: line
-  distillery: glenallachie
+  parent: glenallachie
   peated: yes
   
 
@@ -732,17 +733,18 @@ teeling:
   country: Ireland
   category: Irish Whiskey
   class: Single Malt
+  peated: no
 
 teeling-single-grain:
   name: Teeling Whiskey Company
   kind: line
-  distillery: teeling
+  parent: teeling
   class: Single Grain
 
 teeling-blend:
   name: Teeling Whiskey Company
   kind: line
-  distillery: teeling
+  parent: teeling
   class: Blended Irish Whiskey
 
 glen-grant:
@@ -771,6 +773,7 @@ balblair:
   country: "Scotland"
   category: "Scotch Whisky"
   class: Single Malt
+  peated: no
 
 auchroisk:
   name: Auchroisk
@@ -781,6 +784,7 @@ auchroisk:
   category: "Scotch Whisky"
   class: Single Malt
   owner: "Diageo"
+  peated: no
 
 
 roseisle:
@@ -800,6 +804,7 @@ blair-athol:
   country: "Scotland"
   category: "Scotch Whisky"
   class: Single Malt
+  peated: no
 
 
 meadowside-blend:
@@ -809,9 +814,15 @@ meadowside-blend:
   category: Scotch Whisky
   class: Blended Scotch Whisky
 
+thompson-bros: # parent of their own blends; the blender-lines set category/class
+  name: Thompson Bros.
+  kind: blender
+  country: Scotland
+
 thompson-bros-blended-malt:
   name: "Blended Malt"
-  kind: blender
+  kind: blender-line
+  parent: thompson-bros
   country: Scotland
   category: Scotch Whisky
   class: Blended Malt
@@ -831,14 +842,14 @@ compass-box:
 
 compass-box-blend:
   name: Compass Box
-  kind: line
-  distillery: compass-box
+  kind: blender-line
+  parent: compass-box
   class: Blended Scotch Whisky
 
 compass-box-blended-malt:
   name: Compass Box
-  kind: line
-  distillery: compass-box
+  kind: blender-line
+  parent: compass-box
   class: Blended Malt
 
 zuidam:
@@ -856,6 +867,7 @@ kavalan:
   category: World Whisky
   class: Single Malt
   country: Taiwan
+  peated: no
 
 glasgow:
   name: The Glasgow Distillery Co.
@@ -877,7 +889,7 @@ bladnoch:
 lingdarroch:
   name: Lingdarroch
   kind: line
-  distillery: bladnoch
+  parent: bladnoch
   peated: yes
 
 st-magdalene:
@@ -904,21 +916,27 @@ killyloch:
 glasgow-1770:
   name: Glasgow 1770
   kind: line
-  distillery: glasgow
+  parent: glasgow
   class: Single Malt
   region: Lowlands
 
-tbwc-blended-grain:
-  name: That Boutique-y Whisky Company (Blended Grain Scotch Whisky)
+tbwc: # parent of TBWC's own blends; the blender-lines set category/class/country
+  name: That Boutique-y Whisky Company
   kind: blender
+
+tbwc-blended-grain:
+  name: "TBWC Blended Grain"
+  kind: blender-line
+  parent: tbwc
   category: Scotch Whisky
   class: Blended Grain
   country: Scotland
   peated: no
 
 tbwc-irish-whiskey:
-  name: That Boutique-y Whisky Company (Irish Whiskey)
-  kind: blender
+  name: "TBWC Irish Whiskey"
+  kind: blender-line
+  parent: tbwc
   category: Irish Whiskey
   class: Blended Irish Whiskey
   country: Ireland
@@ -931,6 +949,7 @@ springbank:
   region: Campbeltown
   category: Scotch Whisky
   class: Single Malt
+  peated: yes
 
 glen-scotia:
   name: Glen Scotia
@@ -939,11 +958,12 @@ glen-scotia:
   region: Campbeltown
   category: Scotch Whisky
   class: Single Malt
+  peated: no
 
 kilkerran:
   name: Kilkerran
   kind: line
-  distillery: glengyle
+  parent: glengyle
   peated: yes
 
 glengyle:
@@ -963,6 +983,7 @@ glengoyne:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 kilchoman:
   name: Kilchoman
@@ -999,6 +1020,7 @@ north-british:
   region: Lowlands
   category: Scotch Whisky
   class: Single Grain
+  peated: no
 
 invergordon:
   name: Invergordon
@@ -1007,6 +1029,7 @@ invergordon:
   region: Lowlands
   category: Scotch Whisky
   class: Single Grain
+  peated: no
 
 macallan:
   name: "Macallan"
@@ -1016,6 +1039,7 @@ macallan:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 north-of-scotland:
   name: North of Scotland
@@ -1024,6 +1048,7 @@ north-of-scotland:
   region: Lowlands
   category: Scotch Whisky
   class: Single Grain
+  peated: no
 
 tobermory:
   name: "Tobermory"
@@ -1033,11 +1058,12 @@ tobermory:
   country: "Scotland"
   category: "Scotch Whisky"
   class: Single Malt
+  peated: no
 
 ledaig: 
   name: "Ledaig"
   kind: line
-  distillery: tobermory
+  parent: tobermory
   style: "Peated"
   peated: yes
 
@@ -1049,6 +1075,7 @@ clynelish:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 glenfarclas:
   name: Glenfarclas
@@ -1058,6 +1085,7 @@ glenfarclas:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 fettercairn:
   name: Fettercairn
@@ -1067,6 +1095,7 @@ fettercairn:
   country: "Scotland"
   category: "Scotch Whisky"
   class: "Single Malt"
+  peated: no
 
 ardbeg:
   name: Ardbeg
@@ -1124,6 +1153,7 @@ littlemill:
   category: Scotch Whisky
   class: Single Malt
   status: closed
+  peated: no
 
 kinclaith:
   name: "Kinclaith"
@@ -1143,6 +1173,7 @@ rosebank:
   category: Scotch Whisky
   class: Single Malt
   status: closed
+  peated: no
 
 glen-flagler:
   name: "Glen Flagler"
@@ -1192,6 +1223,7 @@ brora:
   category: "Scotch Whisky"
   class: "Single Malt"
   style: peated
+  peated: yes
 
 #----
 
@@ -1206,6 +1238,7 @@ smogen:
   kind: distillery
   country: Sweden
   category: World Whisky
+  peated: yes
 
 thy:
   name: Thy Whisky Distillery
@@ -1240,7 +1273,7 @@ piccadily:
 indri:
   name: Indri
   kind: line # Piccadily's single malt brand
-  distillery: piccadily
+  parent: piccadily
 
 cotswolds:
   name: "Cotswolds"
@@ -1250,6 +1283,7 @@ cotswolds:
   category: World Whisky
   class: Single Malt
   founded: 2014
+  peated: no
 
 limestone-branch:
   name: "Limestone Branch Distillery"
@@ -1263,7 +1297,7 @@ limestone-branch:
 yellowstone:
   name: "Yellowstone"
   kind: line # Limestone Branch's bourbon brand
-  distillery: limestone-branch
+  parent: limestone-branch
   peated: no
 
 jlp:
@@ -1293,6 +1327,7 @@ fercullen:
   country: Ireland
   category: Irish Whiskey
   class: Single Malt
+  peated: no
 
 west-cork:
   name: West Cork Distillers
@@ -1324,32 +1359,58 @@ waterford:
   category: Irish Whiskey
   class: Single Malt
   status: closed
+  peated: no
 
 
 # --- pseudo-producers 
 
-undisclosed-islay:
-  name: Undisclosed Islay
+# Undisclosed Scotch single malts. The regional ones inherit category/class/country from
+# undisclosed-single-malt, which itself is for malts without a known region.
+
+undisclosed-single-malt:
+  name: Undisclosed Single Malt
   kind: undisclosed
   country: Scotland
-  region: Islay
+  region: Undisclosed # own heading in the review index
   category: Scotch Whisky
   class: Single Malt
 
 undisclosed-speyside:
   name: Undisclosed Speyside
   kind: undisclosed
-  country: Scotland
+  parent: undisclosed-single-malt
   region: Speyside
-  category: Scotch Whisky
-  class: Single Malt
 
-undisclosed-single-malt:
-  name: Undisclosed Single Malt
+undisclosed-lowlands:
+  name: Undisclosed Lowlands
   kind: undisclosed
-  country: Scotland # check! assumed Scotch (tutti-frutti)
-  category: Scotch Whisky
-  class: Single Malt
+  parent: undisclosed-single-malt
+  region: Lowlands
+
+undisclosed-islay:
+  name: Undisclosed Islay
+  kind: undisclosed
+  parent: undisclosed-single-malt
+  region: Islay
+  peated: yes
+
+undisclosed-highlands:
+  name: Undisclosed Highlands
+  kind: undisclosed
+  parent: undisclosed-single-malt
+  region: Highlands
+
+undisclosed-islands:
+  name: Undisclosed Islands
+  kind: undisclosed
+  parent: undisclosed-single-malt
+  region: Islands
+
+undisclosed-campbeltown:
+  name: Undisclosed Campbeltown
+  kind: undisclosed
+  parent: undisclosed-single-malt
+  region: Campbeltown
 
 jamaican-blended-rum:
   name: "Jamaican Blended Rum"
@@ -1360,8 +1421,9 @@ jamaican-blended-rum:
   style: "Blended rum"
 
 tbwc-spirit-drink:
-  name: "Spirit Drink"
-  kind: undisclosed
+  name: "TBWC Spirit Drink"
+  kind: blender-line
+  parent: tbwc
   country: "Scotland"
   category: "Other"
   class: "Spirit Drink"
@@ -1369,7 +1431,8 @@ tbwc-spirit-drink:
 
 thompson-bros-spirit-drink:
   name: "Spirit Drink"
-  kind: blender
+  kind: blender-line
+  parent: thompson-bros
   country: "Scotland"
   category: "Other"
   class: "Spirit Drink"
