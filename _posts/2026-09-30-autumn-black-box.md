@@ -10,6 +10,8 @@ header:
   teaser: https://files.emilmallmin.com/black_box_autumn_2026.png
 ---
 
+{% include review.html id="mortlach-11-sv100proof" %}
+
 {% include review.html id="glen-scotia-double-cask" %}
 
 {% include review.html id="scapa-10" %}

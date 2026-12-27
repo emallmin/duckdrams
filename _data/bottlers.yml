@@ -320,3 +320,9 @@ decadent-drinks:
 emil: # pseudo-bottler: the owner's own home vattings
   name: "Emil's home blend"
   kind: bottler
+
+whiskynerds:
+  name: WhiskyNerds
+  wb_code: WN
+  kind: bottler
+  country: The Netherlands # check! not from the WB page

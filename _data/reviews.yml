@@ -8279,6 +8279,34 @@ glencadam-15-port:
 
 # Black box Autumn -------------
 
+mortlach-11-sv100proof:
+  bottle: mortlach-11-sv100proof
+  date: 2026-06-26
+  post: autumn-black-box
+  market_context:
+    availability: Available at €50
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: from a 5cl sample bottle
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      Sweet, zesty, rich. Trocadero, ginger ale, etc. Big on the orange, very ripe and juicy. Definitely some leather, and overall reminiscent of a well-aged Vallein Tercinier cognac. Showing off age, but not excessively. It's beautiful!
+    sipping: >
+      Sweet and salty, just a bit citrus-sour. Brings along a fair bit of spice, verging on being hot, though calms down with water to an extent. Toffee, baked apples, candied orange, fig marmalade, cinnamon, chili-chocolate... a bright and zesty sherry-profile.
+    comments:
+      before_reveal: >
+        The nose really had me, the palate came in rather less convincingly. Still, a very tasty dram, and it would surprise me if it were younger than 15yo. Something like a Glen Garioch 15+? 50%. Sherry casks, possibly PX.
+      # unfinished in the draft: ended "... The 11yo is"
+      after_reveal: >
+        Wow, that drinks easily for 57%!
+    grade:
+      system: "three-tier-2026"
+      score: ###
+
 glen-scotia-double-cask: # random
   bottle: glen-scotia-double-cask
   date: 2026-09-26
@@ -9143,6 +9171,54 @@ smogen-10-sherry:
       wb_score: 87
 
 #--- Random (2026-10-30)
+
+wolfburn-12:
+  bottle: wolfburn-12
+  date: 2026-04-26
+  post: random
+  market_context:
+    availability: Available below €60
+    estimated_price:
+      amount: 60
+      currency: EUR
+  sample_context:
+    desc: from a 5cl sample bottle
+    blind: no
+  review:
+    intro: null
+    nosing: >
+      Once it opens up there's an appealing mix of orchard fruits (baked apples, pears, melon), confectionary notes (pastry, cinnamon, prunes), and coastal spray (some minerality) and a whiff of smoke.
+    sipping: >
+      Sweet and full-bodied, thick texture. Flavours in line with the nose; orchard fruit, though a bit more unripe and green, confectionary sweetness, and a bit of brine with some smoke in the finish.
+    comments: >
+      It's well-made whisky. I'm getting the fruitiness I like of Glen Elgin and Linkwood, even with that tad of grassiness and bitterness the latter can have, with more of the coastal profile of Clynelish or Oban. Actually, it was morphing quite a bit with time, and I feel I needed more than 4cl to fully appreciate it - that's a good sign.
+    grade:
+      system: "three-tier-2026"
+      score: ###
+
+ben-nevis-22-wn:
+  bottle: ben-nevis-22-wn
+  date: 2026-06-21
+  post: random
+  market_context:
+    availability: Available for €180
+    estimated_price:
+      amount: 180
+      currency: EUR
+  sample_context:
+    desc: from a 6cl sample bottle
+    blind: no
+  review:
+    intro: null
+    nosing: >
+      On the first try: Fruit bomb! Clementines in particular, peach, honey, bouquet of flowers... The nose just takes me back in time. Nosing two months later (with some aeration): lots of citrus fruits still, also getting toasted hazelnuts, hay and some farminess, chalk, and lactic action.
+    sipping: >
+      On the first try: Quite spicy, prickly. Oily, sweet, fruit syrupy. Multivitamin juice, squirt of lime. Juicy bourbon-casky finish. Two months later: Less boozy, for sure. Behind the bright, zesty fruits, there's a farmy, cheesy note, and earthiness and cigar smoke, that bumps the complexity and interest up a notch.
+    comments: >
+      First impression: From the nose I felt like I should have bought 3 bottles! Then on the palate I was less convinced. Second impression: more balanced, more complex, considerable improvement. If only a little less sharp, it would be splendid. I'll enjoy the one bottle for the €158 I paid.
+    grade:
+      system: "three-tier-2026"
+      score: ###
 
 aultmore-13-dr:
   bottle: aultmore-13-dr

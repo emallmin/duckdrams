@@ -8410,16 +8410,16 @@ mortlach-11-sv100proof:
     bottling_date: 2024
     size: 700
   marketing:
-    series: '100 Proof - Edition #34'
+    series:
     name: '100 Proof - Edition #34'
     released:
     rrp:
       amount: 
       currency: EUR
   meta:
-    whiskybase_id: 66516
+    whiskybase_id: 266516
     image:
-      url: https://static.whiskybase.com/storage/whiskies/6/6/516/485930-big.jpg
+      url: https://static.whiskybase.com/storage/whiskies/2/6/6516/485930-big.jpg
       source: whiskybase
 
 
@@ -9826,6 +9826,64 @@ smogen-10-sherry:
       source: whiskybase
 
 #--- Random (2026-10-30)
+
+wolfburn-12:
+  production:
+    vintage: #
+    producer: wolfburn
+  maturation:
+    age: 12
+    cask: Bourbon & Oloroso
+  bottling:
+    bottler:
+    batching: #
+    abv: 46.0
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025 # WB: 01.07.2025
+    size: 700
+  marketing:
+    series:
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 279120
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/7/9120/504427-big.jpg
+      source: whiskybase
+
+ben-nevis-22-wn:
+  production:
+    vintage: 2003 # WB: 15.09.2003
+    producer: ben-nevis
+  maturation:
+    age: 22
+    cask: Hogshead
+  bottling:
+    bottler: whiskynerds
+    batching: single-cask # cask 800229
+    abv: 52.4
+    outturn: 241
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2026 # WB: 31.03.2026
+    size: 700
+  marketing:
+    series:
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 297683
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/9/7683/541630-big.jpg
+      source: whiskybase
 
 aultmore-13-dr:
   production:
