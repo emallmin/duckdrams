@@ -62,6 +62,8 @@
       name: England
     - type: country
       name: USA
+    - type: country
+      name: Australia
 
 - type: category
   name: Eau-de-vie

@@ -19,7 +19,7 @@ Below is the auto-generated for index for all reviews from late 2025 onward, as 
 - [Irish Whiskey](#irish-whiskey)
   - [Single Malt](#irish-whiskey-single-malt), [Single Pot Still](#single-pot-still), [Single Grain](#irish-whiskey-single-grain), [Blended Irish Whiskey](#blended-irish-whiskey)
 - [World Whisky](#world-whisky)
-  - [Sweden](#sweden), [Denmark](#denmark), [Finland](#finland), [Germany](#germany), [Taiwan](#taiwan), [Netherlands](#the-netherlands), [India](#india), [England](#england), [USA](#usa)
+  - [Sweden](#sweden), [Denmark](#denmark), [Finland](#finland), [Germany](#germany), [Taiwan](#taiwan), [Netherlands](#the-netherlands), [India](#india), [England](#england), [USA](#usa), [Australia](#australia)
 - [Eau-de-vie](#eau-de-vie)
   - [Cognac](#cognac), [Armagnac](#armagnac)
 - [Other](#other)

@@ -9319,7 +9319,7 @@ craigellachie-23-wa:
 
 #--- autumn black box 2026
 
-laphroaig-10-ad:
+laphroaig-14-ad:
   production:
     vintage: 2004
     producer: laphroaig
@@ -9407,6 +9407,152 @@ tutti-frutti:
     image:
       url: https://static.whiskybase.com/storage/whiskies/2/6/5147/477067-big.jpg
       source: whiskybase
+
+fettercairn-16-2022:
+  production:
+    vintage: #
+    producer: fettercairn
+  maturation:
+    age: 16
+    cask: Oloroso, PX, and Bourbon
+  bottling:
+    bottler:
+    batching: #
+    abv: 46.4
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: 3rd Release 2022
+    name: #
+    released: 2022
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 215152
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/5152/379362-big.jpg
+      source: whiskybase
+
+glasgow-1770-2016:
+  production:
+    vintage: 2016
+    producer: glasgow-1770
+    peated: yes # WB: "Label: Peated"
+  maturation:
+    age: 7
+    cask: 1st Fill Ex-Bourbon / Virgin Oak Finish
+  bottling:
+    bottler:
+    batching: single-cask # cask 16/843
+    abv: 56.0
+    outturn: 330
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023
+    size: 700
+  marketing:
+    series: Limited Edition Release # WB: bottled for Kirsch Import
+    name: #
+    released: 2023
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 239206
+    image: # no image on WB
+
+starward-4-2017:
+  production:
+    vintage: 2017
+    producer: starward
+  maturation:
+    age: 4
+    cask: American Oak Red Wine Barrel
+  bottling:
+    bottler:
+    batching: single-cask # cask 10356
+    abv: 56.7
+    outturn: 396
+    natural_color: # not stated on WB
+    unchillfiltered: yes
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: Single Barrel # WB: bottled for Kirsch Import
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 229593
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/9593/411289-big.jpg
+      source: whiskybase
+
+tamdhu-12-ca:
+  production:
+    vintage: 2013
+    producer: tamdhu
+  maturation:
+    age: 12
+    cask: Refill Oloroso Hogsheads
+  bottling:
+    bottler: cadenheads
+    batching: #
+    abv: 46.0
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2026
+    size: 700
+  marketing:
+    series: Original Collection
+    name: #
+    released: 2026
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 301558
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/3/0/1558/542440-big.jpg
+      source: whiskybase
+
+# Emil's own vatting, sample labelled "3 x Ledaig". Presumably leftovers from the post dr-tobermory-and-mr-ledaig (2023-09-03):
+#   Ledaig 10 official, 46.3%, ex-bourbon (WB210195 or another batch)
+#   Ledaig 16 Whisky³, 54.2%, bourbon (WB208276)
+#   Ledaig 17 Single Malts of Scotland, whisky-calendar sample, 53.8%, cask not stated (similar cask: WB227966)
+ledaig-10-emil:
+  production:
+    vintage: #
+    producer: ledaig
+  maturation:
+    age: 10 # youngest component
+    cask: Ex-Bourbon # check! the 17yo's cask isn't stated
+  bottling:
+    bottler: emil
+    batching: #
+    abv: # proportions unknown; 51.4 if equal parts
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: #
+  marketing:
+    series: #
+    name: Dr. Tobermory and Mr. Ledaig
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image: #
 
 #--- Emil goes Daftmill
 

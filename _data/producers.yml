@@ -869,6 +869,15 @@ kavalan:
   country: Taiwan
   peated: no
 
+starward:
+  name: Starward
+  kind: distillery
+  status: "Active"
+  category: World Whisky
+  class: Single Malt
+  country: Australia
+  peated: no
+
 glasgow:
   name: The Glasgow Distillery Co.
   kind: distillery

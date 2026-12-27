@@ -316,3 +316,7 @@ decadent-drinks:
   wb_code: DeDr
   kind: bottler
   country: UK
+
+emil: # pseudo-bottler: the owner's own home vattings
+  name: "Emil's home blend"
+  kind: bottler

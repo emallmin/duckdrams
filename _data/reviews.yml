@@ -8422,6 +8422,231 @@ glasgow-batch01:
       wb_score: 87
 
 
+tobermory-15-mos:
+  bottle: tobermory-15-mos
+  date: 2026-10-17
+  post: autumn-black-box
+  market_context:
+    availability: Available for €90
+    estimated_price:
+      amount: 90
+      currency: EUR
+  sample_context:
+    desc: from a 5cl sample bottle
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      Light and fresh nose of peach and cream, other orchard fruits like apples and pear, perhaps a dash of white pepper, along with hints of dunnage and minerality. A nice, honest malt, but rather simple.
+    sipping: >
+      Malty-sweet, a touch saline. Vanilla and spongecake, sweet biscuits, and toasted oak, gooseberries, a little sweet grapefruit. Very distillate driven, and it's a robust spirit. Tastes like a higher ABV but still very drinkable.
+    comments:
+      before_reveal: >
+        I'd have to guess it's a young whisky, 5-8yo, so probably from a new distillery. How about GlenWyvis or Dalmunach. Probably 54% but drinks more like 49%. Ex-bourbon cask, a refill.
+      after_reveal: >
+        That's funny. So ABV and cask I fookin' nailed. But it's a venerable 15 years of age from the venerable Tobermory. Post-hoc I can discern a bit more of the age, but it's still a rather straightforward, albeit cleanly executed dram, owing to a rather inactive cask, surely.
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 84
+
+tutti-frutti:
+  bottle: tutti-frutti
+  date: 2026-10-17
+  post: autumn-black-box
+  market_context:
+    availability: Sold out
+    estimated_price:
+      amount: 80
+      currency: EUR
+  sample_context:
+    desc: from a 5cl sample bottle
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      Rather shy but also elegant, with a mix of tropical fruit, oak spice.
+    sipping: >
+      Sweet and really quite salty. Here, the sherry strikes me as way overcooked. There's a kind of fatty Oloroso/PX thickness here that becomes insipid. Raisins, cocoa butter, orange milk chocolate, roasted and salted peanuts, caramelized sugar, some autumnal leafy, earthy notes.
+    comments:
+      before_reveal: >
+        What could it be? I guess a PX finish, 50+ ABV but not super-strong, probably a young distillery and 8yo, but could be up to 14yo and a traditional one as well. Has the kind of mouthfeel I get when I tried to add sherry directly to a dram and overdid it; weirdly sweet and fatty.
+      after_reveal: >
+        Aha, it's not sherry but indeed some wine finish that's definitely too strong for my taste.
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 80
+
+laphroaig-14-ad:
+  bottle: laphroaig-14-ad
+  date: 2026-10-17 # approximate
+  post: autumn-black-box
+  market_context:
+    availability: Unavailable at reasonable retail price. Seen at auction in 2024–2025 for €100–130.
+    estimated_price:
+      amount: 130
+      currency: EUR
+  sample_context:
+    desc: from a 5cl sample bottle
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      There's peat here, round and earthy, dried herbs, musty cellar or animal farm, some malt grist. And a fruitier side heavy on dried mangoes, and with some oak aged white wine. It's a well integrated nose.
+    sipping: >
+      Umami-bomb, with saltiness and sweetness too. The ripe mangoes and peaches are fully entangled with earthy peat, with lashes of iodine, tart grapefruit, seawater. Finished on hot popcorn, golden sultanas.
+    comments:
+      before_reveal: >
+        This has to be Islay. Does Ardnahoe have anything tasting this mature yet? Several Islays are in the running, but I'll have to put my money on Laphroaig. (Would be humiliating if it's highland peat!) Drinks so easy, and no booziness on the nose, so I at first thought this might be 46%, but conclude that's an illusion and we're somewhere around 50%. Not obvious sherry notes, but there's more to it than a bourbon cask, so I will guess refill sherry, or perhaps a mix of bourbon and sherry casks. Trying it next to the Thompson Bros Bowmore 19 I recently reviewed, it's clearly way less complex and mature, but perhaps more satisfying in its elemental yet coherent character. Could be 8-15 years; I'll guess around 10.
+      after_reveal: >
+        Yes, it's Laphroaig! Refill bourbon, 56.5%, 14 years. Not miles away from my guess. I did well. I have absolutely zero memory of having bought this sample, though, so it is still unexpected. Sadly, being an Adelphi Laphroaig means the price for a bottle will be obscene. Maybe that's why I bought a sample?
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 88
+
+fettercairn-16-2022:
+  bottle: fettercairn-16-2022
+  date: 2026-10-25
+  post: autumn-black-box
+  market_context:
+    availability: Available from €90
+    estimated_price:
+      amount: 90
+      currency: EUR
+  sample_context:
+    desc: from a 5cl sample bottle
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      Fresh fruity, with apples, clementines, turning then towards candy. There's a summery, minerally, and dusty (perhaps dunnage-y) side as well. Breathing hard into the glass, hints of waxiness.
+    sipping: >
+      Juicy, full of ripe fruits steering in the tropical direction, banana, with some wine gums as well. Somewhat spirity, moderate alcohol burn.
+    comments:
+      before_reveal: >
+        This is delicious whisky in a style that I like, though nothing remarkable. Could be many things, from Speyside to Ireland. I tend to think it's going to be more than 46% but less than 50%, with that higher strength not making so much sense since I think the age will be around 10, but could also be 15. Ex-bourbon most likely, but perhaps even a white dessert / fortified wine. The kind of bottle that would sit comfortably at the €55-65 price point.
+      after_reveal: >
+        Huh, in hindsight I remember ordering this sample long ago. I think it delivers pretty well what one can expect. Maybe a little too spirity for the age.
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 85
+
+glasgow-1770-2016:
+  bottle: glasgow-1770-2016
+  date: 2026-10-28
+  post: autumn-black-box
+  market_context:
+    availability: Available from €90
+    estimated_price:
+      amount: 90
+      currency: EUR
+  sample_context:
+    desc: from a 5cl sample bottle
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      Brown sugar, lots of oak, slightly sour grape, digestive biscuits, rustic bread, cacao, nori sheets, a phenolic aspect pointing to a very light peat.
+    sipping: >
+      It has this interesting taste of feeling sweet while actually being quite dry. Savoury, somewhat briny, and some oak tannins. Again with digestive biscuits, toasted bread, sea water, pickles and liver pâté, and a deeply earthy and warming peat, quite strong but not at all overwhelming. There's some acidity cutting through, like apple cider vinegar.
+    comments:
+      before_reveal: >
+        I'm going to guess for a peated version from a new non-Islay distillery, either of Torabhaig, Raasay, or Lochlea. It feels young, but with a satisfying maltiness that I associate with local barley and unhurried whisky-making. It feels above 46% but not a high cask strength, so I'm going to guess an unorthodox reduced strength of, say, 48.4%, that some of the new distilleries sometimes adopt. The casks taste like a mix of bourbon, sherry, and even wine casks. Good quality here, plenty of personality. A successful crafting of a small batch release, in my opinion.
+      after_reveal: >
+        And it's a Glasgow. Funny thing is, as I was peeling off the paper covering the label, I thought: What will I write if it's a Glasgow? I'll write, "Right idea, wrong distillery". Right idea, wrong distillery. First-fill bourbon with virgin oak finish is a little surprising, but I can see how that's giving some of the oaky and rustic qualities. Shamefully drinkable at 56%!
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 86
+
+starward-4-2017:
+  bottle: starward-4-2017
+  date: 2026-11-01
+  post: autumn-black-box
+  market_context:
+    availability: Available for €87
+    estimated_price:
+      amount: 87
+      currency: EUR
+  sample_context:
+    desc: from a sample bottle # check! size
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      A noble nose of old wood, leather, raisins and prunes, rather vinous, glögg (mulled wine), hints of marzipan.
+    sipping: >
+      That is unusually acidic, and a bit boozy, tannic and dry, cutting through an otherwise dense texture. Sweetness comes at the side of the tongue in a little while. Raisins, milk chocolate, orange, spices like clove, vanilla.
+    comments:
+      before_reveal: >
+        On the nose I could see it being an old Glenfarclas. But with the palate I'm thinking it's not necessarily so old, maybe 14, but the cask is doing a lot of (good) work. The mouthfeel points to red wine or port, though I could see it being sherry. Speyside or Highland. Probably one that's drinkable despite high ABV, around 56%. Perhaps some Signatory 100 proof, so 57.1%? Amazingly, no MBE despite the sample coming from whic.de.
+      after_reveal: >
+        Ah, I should stick to my guns, it is indeed red wine! And amazingly only 4 years old. There sure was something unusual about it, funny that, it being Australian. Different maturation timescale due to climate.
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 87
+
+tamdhu-12-ca:
+  bottle: tamdhu-12-ca
+  date: 2026-11-01
+  post: autumn-black-box
+  market_context:
+    availability: Available from €60
+    estimated_price:
+      amount: 60
+      currency: EUR
+  sample_context:
+    desc: from a sample bottle # check! size
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      Tropical fruit, light, phenolic peat; almost a bit farty/rotten, but within the range of fascinating, not offputting. Passion fruit, apricot, and then I can't decide between mouldy cellar, pebble beach, or wet woodland?
+    sipping: >
+      Tropical fruits like pineapple, coconut water, apricot jam, sugar cane juice, but not very sweet; a bit woody, and a cold, ashy smoke rises.
+    comments:
+      before_reveal: >
+        Certainly tasty whisky, not a style I haven't seen before, but one which is not the most common. It's some form of non-Islay peated. Could certainly be Loch Lomond. Not so strong, 46% or even lower. Ex-bourbon or some kind of refill.
+      after_reveal: >
+        Now that's surprising. Tamdhu 12, refill oloroso. I'm thinking that cask was either a bit funky or most likely it held some peated spirit before. Or I've somehow deluded myself.
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 84
+
+ledaig-10-emil:
+  bottle: ledaig-10-emil
+  date: 2026-11-01
+  post: autumn-black-box
+  market_context:
+    availability: Home-made, not for sale
+    estimated_price:
+      amount: ###
+      currency: EUR
+  sample_context:
+    desc: from my own mix of leftover samples
+    blind: yes
+  review:
+    intro: null
+    nosing: >
+      Now here's an earthy, peaty nose. Clay or mud, vegetal (honestly weed-like) peat, heavily smoked meat, mustard, and fun spices (coriander, anise).
+    sipping: >
+      Islay peat through and through. Very briny, saline, and earthy. Stone fruits, and star fruit, scorched chocolate brownie, smoke, and some bandaids, iodine, but not full-on Laphi. A little lemon zest.
+    comments:
+      before_reveal: >
+        Of the Islays I would say maybe Lagavulin is the one I most associate with this earthy kind of peat. Though I'm expecting it could be a secret Islay, or some malt blend. Ex-bourbon, 54%, probably NAS, but in any case probably around 8 years.
+      after_reveal: >
+        Okay, that's not quite what I had in mind! It's a home-cooked single malt of "3 x Ledaig". Now I have to figure out from my records what could have gone into it. Seems to be leftovers from the September 2023 tasting "Dr. Tobermory and Mr. Ledaig". So the official 10yo, a 16yo from Whisky³ and a 17yo from the SMOS calendar. It's fun, because it tastes better than I remember any of the components did.
+    grade:
+      system: "three-tier-2026"
+      score: ###
+      wb_score: 85
+
+
 #--- VT 80+
 
 vallein-tercinier-rue-34-sample:

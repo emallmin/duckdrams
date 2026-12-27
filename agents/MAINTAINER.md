@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-26.
+Last updated: 2026-12-27.
 
 ---
 
@@ -101,6 +101,8 @@ The `category`/`class`/`region`/`country` **strings must match `categories.yml` 
 ### 3.3 `bottlers.yml`
 
 Key = bottler id → `{ name, wb_code?, kind: bottler, status, country }`. `wb_code` is Whiskybase's short code for the bottler, the part in parentheses of e.g. "Phil & Simon Thompson (PST)". It can be a string or a list, and is used only by the bookmarklet to match bottlers whose WB name differs from `name`. Codes are case as on WB (`ChWh`, `GlMo`, `MoM`, `Lb`, …); matching ignores case. All entries must be top-level (watch indentation). Bottlers will eventually get their own pages (future task); currently `distillery-index.md` links them to non-existent `/distilleries/<bottler-id>/` pages.
+
+**`emil`** ("Emil's home blend") is a pseudo-bottler for the owner's own vattings. Such a bottle has no WB id or image, lists its components in a comment above the entry, and takes the youngest component's age; an empty `abv` is left out of the review header. Example: `ledaig-10-emil`.
 
 ### 3.4 `categories.yml`
 
@@ -214,11 +216,10 @@ Reviewed with the owner 2026-12-25; everything below is **deliberately left for 
 
 - **Expected `check_refs.py` hits** (owner's work in progress, leave alone):
   - 5 G&M reviews (`tomatin-1964-gm`, `lochside-1965-gm`, `dallas-dhu-1972-gm`, `royal-lochnagar-1970-gm`, `port-ellen-1974-gm`) point to post `yesteryear-gm`, not written yet.
-  - Posts include reviews not yet in `reviews.yml`: `clynelish-12-tb` (clynelish-for-the-people), `tobermory-15-mos`, `tutti-frutti`, `laphroaig-10-ad` (autumn-black-box). Recent posts, not finished.
-  - 12 reviews of 2026-12-26 point to posts still in `drafts/` (`emil-goes-daftmill`, `lost-places`, `smaskig-smögen`, `random`). The review index was deliberately not regenerated for them (it would get dead links): run `make_index.py` when the posts move to `_posts/`. The distillery pages read `reviews.yml` live, so they show these reviews as soon as the data is pushed.
+  - Posts include reviews not yet in `reviews.yml`: `clynelish-12-tb` (clynelish-for-the-people). Not finished.
 - `distillery-index.md` bottler links point to non-existent pages (bottler pages = future task).
 - `index.html`: the disabled feature row is "commented out" with `<!-- … -->` *inside the YAML front matter*. YAML doesn't know HTML comments, so it parses as a junk key `<!-- feature_row`. Harmless, but `#` is the right way to comment there. The `intro:` key is still lorem-ipsum (unused).
-- `drafts/_2026-09-30-autumn-black-box copy.md` duplicates the published post.
+- `glasgow-batch01` has `post: autumn-black-box`, but its include was dropped from that post in commit ce298db (2026-12-18), so its index link finds no anchor. Open question: restore it?
 - `review-string.html` is unused and outdated (owner: leave it).
 - Deliberate, don't "fix": Glenfarclas `region: Highlands` (it markets itself as Highland).
 - A bottle may have several reviews with different review keys (e.g. `irish-21-tbwc` and `irish-whiskey-21-tbwc`, two tastings in two posts, one bottle). That's fine; don't "deduplicate" reviews.
@@ -254,3 +255,4 @@ Ask the owner before fixing these; some may be deliberate.
   Later: ported three posts (2025-08-09, 08-10, 08-24; PORTER §8): 8 bottles, 8 reviews, producers `tbwc-spirit-drink` and `thompson-bros-spirit-drink`; index, bookmarklet, distillery pages regenerated.
   Later: categorization overhaul with the owner. `distillery:` → `parent:` on all lines; new kind `blender-line` (TBWC, Compass Box, Johnnie Walker, Thompson Bros., with new parents `tbwc`, `johnnie-walker`, `thompson-bros`); undisclosed Scotch malts as a hierarchy, plus the index section "Undisclosed"; removed producers `ben-nevis-peated`, `bruichladdich-unpeated`, `bunnahabhain-unpeated` and `glenallachie-peated` (and their pages) in favour of `production.peated` on the bottle; default `peated` filled in for 44 producers (from general knowledge, not from the posts); `undisclosed: yes` on 22 more bottles. `review.html` no longer calls unknown peat status "Unpeated". `distillery-index.md` skips children named like their parent. The Liquid changes could not be tested locally.
   Later: prepared four 2026 drafts (Daftmill, Lost places, Smögen, Random; still in `drafts/`): 12 bottles from saved WB pages, 12 reviews (`three-tier-2026`, the numeric score in `wb_score`), bottlers `rolf-kaspar`, `ad-rattray`, `decadent-drinks`; bookmarklet rebuilt, index not (§7). Open: which Daftmill `daftmill-2007-twe` really is (WB252021 or WB171952).
+- **2026-12-27**: Completed the post `autumn-black-box` from the owner's notes and saved WB pages: 5 new bottles, 8 reviews, producer `starward`, country Australia (+ TOC), pseudo-bottler `emil` (§3.3). `review.html` leaves out the ABV when it is empty (untested locally). Index (now including the four posts published since 2026-12-26), distillery pages and bookmarklet regenerated.
