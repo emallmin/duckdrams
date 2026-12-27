@@ -31,6 +31,52 @@ mannochmore:
   founded: 1971
   peated: no
 
+glentauchers:
+  name: "Glentauchers"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  owner: "Pernod Ricard" # check!
+  peated: no
+
+allt-a-bhainne:
+  name: "Allt-a-Bhainne"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  owner: "Pernod Ricard" # check!
+  founded: 1975
+  peated: no
+
+miltonduff:
+  name: "Miltonduff"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  owner: "Pernod Ricard" # check!
+  peated: no
+
+pittyvaich:
+  name: "Pittyvaich"
+  kind: distillery
+  status: closed # 1993
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  owner: "Diageo"
+  founded: 1975 # from the post ghost-safari-pittyvaich-trio
+  peated: no
+
 aberlour:
   name: "Aberlour"
   kind: distillery
@@ -190,6 +236,13 @@ croftengea:
   class: "Single Malt"
   style: "Heavily peated"
   peated: yes
+
+old-rhosdhu:
+  name: "Old Rhosdhu"
+  kind: line
+  parent: loch-lomond
+  class: "Single Malt"
+  peated: no # check!
 
 ben-wyvis:
   name: "Ben Wyvis"
@@ -806,6 +859,16 @@ blair-athol:
   class: Single Malt
   peated: no
 
+glenwyvis:
+  name: "GlenWyvis"
+  kind: distillery
+  status: "Active"
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+
 
 meadowside-blend:
   name: Meadowside Blending
@@ -1292,6 +1355,15 @@ cotswolds:
   category: World Whisky
   class: Single Malt
   founded: 2014
+  peated: no
+
+bimber:
+  name: "Bimber"
+  kind: distillery
+  status: "Active"
+  country: England
+  category: World Whisky
+  class: Single Malt
   peated: no
 
 limestone-branch:

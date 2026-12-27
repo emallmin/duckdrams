@@ -174,6 +174,7 @@ north-star-spirits:
 
 carn-mor:
   name: Càrn Mòr 
+  wb_code: MMcK # WB name: "Morrison and MacKay"
   kind: bottler
   country: UK
 
@@ -326,3 +327,28 @@ whiskynerds:
   wb_code: WN
   kind: bottler
   country: The Netherlands # check! not from the WB page
+
+best-dram:
+  name: Best Dram
+  wb_code: BD
+  kind: bottler
+  country: Germany # check! not from the WB page
+
+c-dully:
+  name: C. Dully Selection
+  wb_code: CDuS
+  kind: bottler
+  country: Switzerland # check! not from the WB page
+
+spirit-stock:
+  name: Spirit Stock
+  wb_code: spst
+  kind: bottler
+  country: Germany # check! not from the WB page
+
+creative-whisky-co:
+  name: Creative Whisky Company
+  wb_code: CWC # from the WB link in the old post (tamdhu-1984-cwc)
+  kind: bottler
+  status: closed # 2005-2018 according to the post 197119781984
+  country: UK

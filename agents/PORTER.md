@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-26 (3 posts 2025-08, 6 posts 2025-09 – 2025-10).
+Last updated: 2026-12-27 (5 posts 2025-08-31 – 2025-09-12).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -120,8 +120,8 @@ Variant of §3.2 a few weeks later:
     Store it verbatim in `mark:` (`"⭐"`, `"⭐ Great Value"`). Only ❤️ is displayed.
   - Spec fields can be copy-paste leftovers ("Bourbon and etc casks" appears for both the
     Ardnamurchan Mezcal and the 1970s Glengoyne 8): keep with `# check!`.
-  - The bottle photo can be the blog logo (`logo_v1_notext.png`): no stopgap then; leave `image:`
-    null (`review.html` skips the figure when `image` is empty).
+  - The bottle photo can be the blog logo (`logo_v1_notext.png`) or `unknown_bottle.png`. With no
+    WB image either, use `url: https://files.emilmallmin.com/unknown_bottle.png`, `source: self` (owner, 2026-12-27).
 - **Blind variant** (Black Box July, 2025-07): sample line "*Blind tasting notes from a 5cl sample
   bottle*", italic *Before reveal*, then Nosing / Sipping / Overall, then italic *After reveal* + a
   short paragraph. Map: `blind: yes`, Overall → `comments.before_reveal`, After reveal →
@@ -397,6 +397,12 @@ Variant of §3.2 a few weeks later:
 | 2026-12-26 | 2025-08-24-a-walk-in-the-park | §3.4 ("Commentary"). 4 official Highland Parks. Two unfinished sentences in the Dragon Legend review were closed off. |
 | 2026-12-26 | (the three above) | Ported without subagents, by script; all 8 bottles from saved WB pages. |
 | 2026-12-26 | (the six from 2025-09 – 2025-10) | Ported without subagents, by script as on 2026-12-25; all 12 bottles from saved WB pages. |
+| 2026-12-27 | 2025-08-31-black-box-august | §3.4 blind. 8 bottles; the two calendar samples (glentauchers-10-eld-xmas, blair-athol-11-eld-xmas) have no WB link or photo. New producers `glentauchers`, `bimber`, `glenwyvis`; bottler `best-dram`. |
+| 2026-12-27 | 2025-09-03-more-tober | §3.4 ("Overall"). tobermory-23-cdus (❤️; the old post said 25yo, owner corrected it to WB's 23), -25-dr, -24-spst (a re-review: #110 in second-first-impression, not ported yet, is the same bottle). Bottlers `c-dully`, `spirit-stock`. |
+| 2026-12-27 | 2025-09-08-killing-spree | §3.4. glencadam-10 (⭐ Great Value), allt-a-bhainne-15-gm (#154 in good-grog-from-gordon, not ported yet, is the same bottle), bunnahabhain-15-cm (❤️, peated), old-rhosdhu-27-dr. New producer `allt-a-bhainne`, line `old-rhosdhu` (→ loch-lomond). |
+| 2026-12-27 | 2025-09-10-ghost-safari-pittyvaich-trio | §3.4. 3 bottles, new closed producer `pittyvaich`. |
+| 2026-12-27 | 2025-09-12-197119781984 | §3.4. tamdhu-26-cwc, benrinnes-19-ca, miltonduff-19-sv; WB pages saved and merged afterwards. New producer `miltonduff`, bottler `creative-whisky-co`. |
+| 2026-12-27 | (the five above) | Ported without subagents, by script; 19 of 21 bottles from saved WB pages. |
 
 ## 9. Known quirks
 
@@ -404,7 +410,9 @@ Variant of §3.2 a few weeks later:
   pair): move paragraphs about the whole post into the post body.
 - A bottle whose old post has no WB link gets no WB data in the sheet, even if the owner saved its
   page. Compare the ids in `port_cache/*.html` with the sheets, and run `pull_info.py` on any left over
-  (Stocking Filler, WB 286039).
+  (Stocking Filler, WB 286039; Rattray Tobermory, WB 143668, whose old link was broken).
+- A post slug made only of digits (`197119781984`) must be quoted in `reviews.yml: post:`; otherwise YAML
+  reads a number and it doesn't match the slug.
 
 - Three 2023-03-23 posts were ported under shorter slugs, and three posts on one date defeat the
   date fallback. `old_blog.py` maps them through its `ALIASES` table (old slug → new stem). Add
