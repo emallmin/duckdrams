@@ -9408,6 +9408,363 @@ tutti-frutti:
       url: https://static.whiskybase.com/storage/whiskies/2/6/5147/477067-big.jpg
       source: whiskybase
 
+#--- Emil goes Daftmill
+
+daftmill-2010-winter:
+  production:
+    vintage: 2010
+    producer: daftmill
+  maturation:
+    age: 12 # WB: calculated age
+    cask: First Fill Bourbon Barrels # WB: 25 casks
+  bottling:
+    bottler:
+    batching:
+    abv: 46.0
+    outturn: 6550
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023
+    size: 700
+  marketing:
+    series: Winter Batch Release
+    name: Winter Batch
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 227709
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/7709/417856-big.jpg
+      source: whiskybase
+
+daftmill-2007-twe:
+  production:
+    vintage: 2007 # WB: 23.01.2007
+    producer: daftmill
+  maturation:
+    age: 15 # WB: calculated age
+    cask: "Bourbon/Short Vacation in PX/Bourbon"
+  bottling:
+    bottler:
+    batching: single-cask # cask 009/2007
+    abv: 56.4
+    outturn: 171
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023
+    size: 700
+  marketing:
+    series: Single Cask
+    name: Bottled for The Whisky Exchange
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 252021
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/2021/453823-big.jpg
+      source: whiskybase
+
+daftmill-15-cs:
+  production:
+    vintage: 2006
+    producer: daftmill
+  maturation:
+    age: 15
+    cask: 1st Fill Bourbon Barrels # WB: 28 casks
+  bottling:
+    bottler:
+    batching:
+    abv: 55.7
+    outturn: 5338
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: Cask Strength
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 206405
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/6405/377958-big.jpg
+      source: whiskybase
+
+daftmill-2008-mom:
+  production:
+    vintage: 2008 # WB: 28.04.2008
+    producer: daftmill
+  maturation:
+    age: 12 # WB: calculated age
+    cask: Ex-Bourbon
+  bottling:
+    bottler:
+    batching: single-cask # cask 025/2008
+    abv: 56.6
+    outturn: 213
+    natural_color: # not stated on WB
+    unchillfiltered: # not stated on WB
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: Single Cask
+    name: # Bottled for Master of Malt
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 217163
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/7163/383578-big.jpg
+      source: whiskybase
+
+#--- Lost places
+
+irish-23-rk-cognac:
+  production:
+    vintage: 2001
+    producer: secret-irish-single-malt
+  maturation:
+    age: 23
+    cask: Ex-Cognac
+  bottling:
+    bottler: rolf-kaspar
+    batching: single-cask # cask 8300
+    abv: 53.9
+    outturn: 227
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025
+    size: 700
+  marketing:
+    series: "Lost Places Historic Series Essen #2"
+    name: Grillo-Theater
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 307788
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/3/0/7788/552596-big.jpg
+      source: whiskybase
+
+irish-23-rk-sherry:
+  production:
+    vintage: 2001
+    producer: secret-irish-single-malt
+  maturation:
+    age: 23
+    cask: Sherry
+  bottling:
+    bottler: rolf-kaspar
+    batching: single-cask # cask 8571
+    abv: 53.1
+    outturn: 224
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: # not stated on WB
+    size: 700
+  marketing:
+    series: "Lost Places Historic Series Essen #1"
+    name: Hauptbahnhof
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 301044
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/3/0/1044/552599-big.jpg
+      source: whiskybase
+
+#--- Smaskig Smögen
+
+smogen-8-askeim-batch-2:
+  production:
+    vintage: 2017
+    producer: smogen
+  maturation:
+    age: 8
+    cask: 2nd Fill Oloroso Sherry Octave
+  bottling:
+    bottler:
+    batching:
+    abv: 57.2
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025
+    size: 500
+  marketing:
+    series: Golden Promise
+    name: Askeim Batch 2
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 280595
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/8/0595/510630-big.jpg
+      source: whiskybase
+
+smogen-15:
+  production:
+    vintage: 2010
+    producer: smogen
+  maturation:
+    age: 15
+    cask: Bourbon Barrel
+  bottling:
+    bottler:
+    batching: # WB: batch L001
+    abv: 55.7
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025
+    size: 500
+  marketing:
+    series:
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 291124
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/9/1124/519911-big.jpg
+      source: whiskybase
+
+smogen-10-sherry:
+  production:
+    vintage: #
+    producer: smogen
+  maturation:
+    age: 10
+    cask: Oloroso Sherry Hogshead
+  bottling:
+    bottler:
+    batching:
+    abv: 51.4
+    outturn: 1490
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025
+    size: 500
+  marketing:
+    series: # WB label: "Peated Concerto Barley, Batch Strength: 90 proof"
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 280584
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/8/0584/510610-big.jpg
+      source: whiskybase
+
+#--- Random (2026-10-30)
+
+aultmore-13-dr:
+  production:
+    vintage: 2009 # WB: 10.02.2009
+    producer: aultmore
+  maturation:
+    age: 13
+    cask: Bourbon Barrel
+  bottling:
+    bottler: ad-rattray
+    batching: single-cask # cask 1007
+    abv: 55.4
+    outturn: 237
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022 # WB: 23.05.2022
+    size: 700
+  marketing:
+    series: Individual Cask Release
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 217338
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/7338/409493-big.jpg
+      source: whiskybase
+
+glencadam-14-dedr:
+  production:
+    vintage: 2011
+    producer: glencadam
+  maturation:
+    age: 14
+    cask: 1st Fill Bourbon Hogshead
+  bottling:
+    bottler: decadent-drinks
+    batching: single-cask
+    abv: 57.1
+    outturn: 164
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025
+    size: 700
+  marketing:
+    series: Decadent Drams
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 287818
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/8/7818/518074-big.jpg
+      source: whiskybase
+
+croftengea-2006-mos:
+  production:
+    vintage: 2006
+    producer: croftengea
+  maturation:
+    age: 20
+    cask: Refill Sherry Hogshead
+  bottling:
+    bottler: mos
+    batching: single-cask # cask MoS 26009
+    abv: 54.2
+    outturn: 279
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2026
+    size: 700 # WB: 50 ml 700 ml
+  marketing:
+    series:
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 297127
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/9/7127/533020-big.jpg
+      source: whiskybase
 
 
 # bottle-key:

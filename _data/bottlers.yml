@@ -298,3 +298,21 @@ compass-box:
   name: Compass Box
   kind: bottler
   country: UK
+
+rolf-kaspar:
+  name: Rolf Kaspar
+  wb_code: RK # WB name: "Rolf Kaspar GmbH"
+  kind: bottler
+  country: Germany
+
+ad-rattray:
+  name: A.D. Rattray
+  wb_code: DR
+  kind: bottler
+  country: UK
+
+decadent-drinks:
+  name: Decadent Drinks
+  wb_code: DeDr
+  kind: bottler
+  country: UK
