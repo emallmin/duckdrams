@@ -9448,7 +9448,7 @@ glasgow-1770-2016:
   bottling:
     bottler:
     batching: single-cask # cask 16/843
-    abv: 56.0
+    abv: 56
     outturn: 330
     natural_color: yes
     unchillfiltered: yes
@@ -9463,7 +9463,9 @@ glasgow-1770-2016:
       currency: EUR
   meta:
     whiskybase_id: 239206
-    image: # no image on WB
+    image:
+      url: https://files.emilmallmin.com/glasgow1770_7_kirsch.png
+      source: self 
 
 starward-4-2017:
   production:
