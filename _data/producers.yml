@@ -599,7 +599,7 @@ glencadam:
   name: "Glencadam"
   kind: distillery
   country: Scotland
-  region: Speyside
+  region: Highlands
   category: Scotch Whisky
   class : Single Malt
   peated: no
