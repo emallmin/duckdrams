@@ -340,6 +340,17 @@ port-charlotte:
   peat_ppm: 40
   style: "Heavily peated, maritime"
 
+ardnahoe:
+  name: "Ardnahoe"
+  kind: distillery
+  status: "Active"
+  region: "Islay"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: yes
+  founded: 2019 # from the old post
+
 octomore:
   name: "Octomore"
   kind: line
@@ -394,7 +405,7 @@ ncnean:
   name: "Nc'Nean"
   kind: distillery
   country: Scotland
-  region: Lowlands
+  region: Highlands
   category: Scotch Whisky
   class: Single Malt
   peated: no
@@ -487,6 +498,26 @@ daftmill:
   region: Lowlands
   category: Scotch Whisky
   class: Single Malt
+  peated: no
+
+lindores:
+  name: "Lindores Abbey"
+  kind: distillery
+  status: "Active"
+  region: "Lowlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+
+kingsbarns:
+  name: "Kingsbarns"
+  kind: distillery
+  status: "Active"
+  region: "Lowlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
   peated: no
 
 
@@ -1216,6 +1247,18 @@ arran:
   class: "Single Malt"
   peated: no # the peated make is sold as Machrie Moor
   founded: 1995 # Lochranza
+
+lagg:
+  name: "Lagg"
+  kind: distillery
+  status: "Active"
+  region: "Islands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: yes
+  owner: Isle of Arran Distillers # from the old post
+  founded: 2019 # from the old post
 
 littlemill:
   name: Littlemill

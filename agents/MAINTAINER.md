@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-27.
+Last updated: 2026-12-28.
 
 ---
 
@@ -134,7 +134,7 @@ review-id:
 | `original-2023` | `score` (emoji label), `heart`, `wb_score`, `punchline` | ~18 |
 | `onlyheart-2025` | `heart`, opt. `mark` (⭐) | ~14 |
 | `categorical-2023`, `categorical-2023-10`, `march-2024` | `score` (emoji label) | |
-| `multidim-2025` | `nose_/sip_deliciousness`, `nose_/sip_fun_factor`, opt. `heart`; numbers not displayed, on purpose | ~25 |
+| `multidim-2025` | `nose_/sip_deliciousness`, `nose_/sip_fun_factor`, opt. `heart`, `overall` (only `port-charlotte-pc7-pc8-pc9`); numbers not displayed, on purpose | ~25 |
 | `Legacy` | `score` | 8 |
 
 **How grades are displayed** (as of the 2026-12 merge):
@@ -258,3 +258,4 @@ Ask the owner before fixing these; some may be deliberate.
 - **2026-12-27**: Completed the post `autumn-black-box` from the owner's notes and saved WB pages: 5 new bottles, 8 reviews, producer `starward`, country Australia (+ TOC), pseudo-bottler `emil` (§3.3). `review.html` leaves out the ABV when it is empty (untested locally). Index (now including the four posts published since 2026-12-26), distillery pages and bookmarklet regenerated.
   Later: moved three reviews from `reviews_draft.yml` into posts: wolfburn-12 and ben-nevis-22-wn to `random`, mortlach-11-sv100proof to `autumn-black-box` (tasted in June, placed first): 2 bottles, bottler `whiskynerds`; fixed the Mortlach's image URL. Renamed `laphroaig-10-ad` → `laphroaig-14-ad`.
   Later: ported five posts (2025-08-31, 09-03, 09-08, 09-10, 09-12; PORTER §8): 21 bottles, 21 reviews, producers `glentauchers`, `allt-a-bhainne`, `miltonduff`, `pittyvaich`, `glenwyvis`, `bimber` and line `old-rhosdhu`, bottlers `best-dram`, `c-dully`, `spirit-stock`, `creative-whisky-co`; `wb_code: MMcK` for `carn-mor`. Index, bookmarklet, distillery pages regenerated.
+- **2026-12-28**: Ported four posts (2025-04-13, 04-30, 05-27, 09-13; PORTER §8): 15 bottles (one a combined entry for three Port Charlottes, PORTER §3.4), 12 reviews, producers `lindores`, `kingsbarns`, `lagg`, `ardnahoe`. Index, bookmarklet, distillery pages regenerated. Then set `ncnean` to `region: Highlands` (owner).

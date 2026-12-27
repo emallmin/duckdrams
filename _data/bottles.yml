@@ -4050,6 +4050,169 @@ caol-ila-19-fc:
       url: https://static.whiskybase.com/storage/whiskies/1/1/1475/183438-big.jpg
       source: whiskybase
 
+#--- Baby Blend #1
+
+# Emil's own vatting of leftover samples from the "newbies" posts (20cl). Components, proportions from the old post (they sum to 96%):
+#   Roseisle 12, 56.5% – 10%
+#   Glenwyvis 4, 46.5% – 8%
+#   Clydeside 2023 ed., 60.6% – 6%
+#   Hearach 5, 46% 🔥 – 10%
+#   Annandale Mo’S 2017, 60.8% 🔥 – 10%
+#   Glasgow 1770, 61.3% 🔥 – 10%
+#   Kingsbarns Bell Rock, 61.1% – 10%
+#   Eden Mill Sherry, 46% – 10%
+#   Raasay, 46.4% 🔥 – 10%
+#   Nc’Nean Huntress Woodland Candy, 48.5% – 4%
+#   Lindores, STR Wine barrique, 49.4% – 8%
+#   🔥 = peated
+baby-blend-1-emil:
+  production:
+    vintage: #
+    producer: home-experiment-spirit-drink
+    peated: yes # ~40% peated components
+  maturation:
+    age: # NAS: several components have no age (youngest stated: 4)
+    cask: various
+  bottling:
+    bottler: emil
+    batching: #
+    abv: 48 # "around 48%" in the old post; the listed components average ~53
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 200
+  marketing:
+    series: #
+    name: "Baby Blend #1"
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image: # TODO: old-blog copy; no WB page for this one, upload to R2
+      url: https://duckdrams.com/wp-content/uploads/2025/04/baby_blend_1.png
+      source: old-blog
+
+#--- Linlagnahoenean
+
+lindores-mcdxciv:
+  production:
+    vintage: #
+    producer: lindores
+  maturation:
+    age: #
+    cask: Bourbon barrel, sherry butt, wine barrique
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # from the WB page; the sample may be another batch
+    size: 700
+  marketing:
+    series: #
+    name: MCDXCIV
+    released: #
+    rrp:
+      amount: 40 # "€40" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 244933
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/4933/439565-big.jpg
+      source: whiskybase
+
+lagg-kilmory:
+  production:
+    vintage: #
+    producer: lagg
+  maturation:
+    age: #
+    cask: Ex-bourbon barrel
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 23.05.2023
+    size: 700
+  marketing:
+    series: #
+    name: Kilmory Edition
+    released: #
+    rrp:
+      amount: 50 # "€50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 238846
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/8846/427737-big.jpg
+      source: whiskybase
+
+ardnahoe-5-inaugural:
+  production:
+    vintage: #
+    producer: ardnahoe
+  maturation:
+    age: 5
+    cask: Ex-bourbon and ex-oloroso sherry
+  bottling:
+    bottler:
+    batching: #
+    abv: 50
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 07.05.2024
+    size: 700
+  marketing:
+    series: #
+    name: Inaugural
+    released: #
+    rrp:
+      amount: 70 # "Original RRP £70" in the old post
+      currency: GBP
+  meta:
+    whiskybase_id: 264485
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/4485/475540-big.jpg
+      source: whiskybase
+
+ncnean-cs-gd06:
+  production:
+    vintage: 2019 # WB: 12.2019
+    producer: ncnean
+  maturation:
+    age: 3 # WB: calculated age
+    cask: 43% bourbon, 55% STR red wine, 2% oloroso
+  bottling:
+    bottler:
+    batching: # WB: batch CS / GD06
+    abv: 59.6
+    outturn: 4998
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 09.2023
+    size: 700
+  marketing:
+    series: Organic Single Malt
+    name: Batch CS / GD06
+    released: #
+    rrp:
+      amount: 85 # "€85" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 243631
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/3631/493301-big.jpg
+      source: whiskybase
+
 #--- Ghost Safari: Double Kill
 
 kinclaith-1966-gm:
@@ -4108,6 +4271,183 @@ killyloch-1972-sv:
     whiskybase_id: 6201
     image:
       url: https://static.whiskybase.com/storage/whiskies/6/2/01/243915-big.jpg
+      source: whiskybase
+
+#--- Black Box: May 2025
+
+ledaig-8-ch:
+  production:
+    vintage: 2015 # WB: 02.12.2015
+    producer: ledaig
+  maturation:
+    age: 8
+    cask: Refill Rioja wine barrique finish # WB doesn't say finish
+  bottling:
+    bottler: caskhound
+    batching: single-cask # cask 132
+    abv: 55.9
+    outturn: 311
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 07.10.2024
+    size: 700
+  marketing:
+    series: Peatwave
+    name: Peallach
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: 64 # "€64" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 264100
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/6/4100/474463-big.jpg
+      source: whiskybase
+
+kingsbarns-7-loch-leven:
+  production:
+    vintage: #
+    producer: kingsbarns
+  maturation:
+    age: 7
+    cask: 1st fill ex-bourbon barrel
+  bottling:
+    bottler:
+    batching: #
+    abv: 57.5
+    outturn: 1680
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 28.03.2024
+    size: 700
+  marketing:
+    series: Vibrant Stills # WB: Germany exclusive
+    name: Loch Leven
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 255546
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/5546/459768-big.jpg
+      source: whiskybase
+
+glen-grant-15-gm:
+  production:
+    vintage: #
+    producer: glen-grant
+  maturation:
+    age: 15
+    cask: # "no info (but sherried)" in the old post
+  bottling:
+    bottler: gordon-macphail
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: #
+    unchillfiltered: # "no info (probably CF)" in the old post
+    bottling_date: 1980s # from the old post; not on WB
+    size: 750
+  marketing:
+    series: Licensed Bottling
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 43963
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/4/3/963/85200-big.jpg
+      source: whiskybase
+
+glenburgie-29-bbr:
+  production:
+    vintage: 1989
+    producer: glenburgie
+  maturation:
+    age: 29
+    cask: Refill sherry butt
+  bottling:
+    bottler: berry-bros-rudd
+    batching: single-cask # cask 14087
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2018
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 124935
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/2/4935/243665-big.jpg
+      source: whiskybase
+
+glen-garioch-10-bd:
+  production:
+    vintage: 2013 # WB: 03.2013
+    producer: glen-garioch
+  maturation:
+    age: 10
+    cask: 1st fill Barbados rum barrel
+  bottling:
+    bottler: best-dram
+    batching: single-cask # cask 2339
+    abv: 54.9
+    outturn: 210
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 07.2023
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 85 # "€85" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 242398
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/2398/435882-big.jpg
+      source: whiskybase
+
+royal-brackla-12:
+  production:
+    vintage: #
+    producer: royal-brackla
+  maturation:
+    age: 12
+    cask: Ex-bourbon, oloroso sherry finish
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: # WB entry: 17.05.2023, but the batch tasted is unknown
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 50 # "€50" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 244719 # unknown batch (old post)
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/4719/439153-big.jpg
       source: whiskybase
 
 #--- Maggie
@@ -5647,6 +5987,125 @@ miltonduff-19-sv:
     image:
       url: https://static.whiskybase.com/storage/whiskies/3/6/980/76041-big.jpg
       source: whiskybase
+
+#--- P C 7 8 9
+
+port-charlotte-pc7:
+  production:
+    vintage: 2001 # WB: 18.07.2001
+    producer: port-charlotte
+  maturation:
+    age: 7
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 61
+    outturn: 24000
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2008
+    size: 700 # WB: "700 ml 750 ml"
+  marketing:
+    series: Sin An Doigh Ileach
+    name: PC7
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 4333
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/4/3/33/58753-big.jpg
+      source: whiskybase
+
+port-charlotte-pc8:
+  production:
+    vintage: 2001 # WB: 18.07.2001
+    producer: port-charlotte
+  maturation:
+    age: 8
+    cask: American oak casks # from WB
+  bottling:
+    bottler:
+    batching: #
+    abv: 60.5
+    outturn: 30000
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2009 # WB: 07.2009
+    size: 700 # WB: "700 ml 750 ml"
+  marketing:
+    series: Ar Dùthchas
+    name: PC8
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 9854
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/9/8/54/422208-big.jpg
+      source: whiskybase
+
+port-charlotte-pc9:
+  production:
+    vintage: 2001 # from the old post's heading; not on WB
+    producer: port-charlotte
+  maturation:
+    age: 9 # check! from the name; no stated age on WB
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 59.2
+    outturn: 6000 # check! from WB; the old post says 20-30’000 per batch
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2011
+    size: 700 # WB: "700 ml 750 ml"
+  marketing:
+    series: An Ataireachd Ard
+    name: PC9
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 24624
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/624/70848-big.jpg
+      source: whiskybase
+
+# Not a real bottle: the three above, reviewed together in one review. Only fields they share are filled in.
+port-charlotte-pc7-pc8-pc9:
+  production:
+    vintage: 2001
+    producer: port-charlotte
+  maturation:
+    age: # 7 / 8 / 9
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: # 61 / 60.5 / 59.2
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700
+  marketing:
+    series: #
+    name: PC7, PC8, PC9
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image: # TODO: old-blog copy; photo of all three, upload to R2
+      url: https://duckdrams.com/wp-content/uploads/2025/09/pc789_1.png
+      source: old-blog
 
 #--- Buy or pass?
 

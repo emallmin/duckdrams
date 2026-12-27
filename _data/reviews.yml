@@ -3911,6 +3911,150 @@ caol-ila-19-fc:
       mark:
       punchline: Peated oatcakes
 
+#--- Baby Blend #1
+
+baby-blend-1-emil:
+  bottle: baby-blend-1-emil
+  date: 2025-04-13
+  post: baby-blend-1
+  market_context:
+    availability: 
+    estimated_price:
+      amount: #
+      currency: EUR
+  sample_context:
+    desc: "from a 20cl bottle"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The nose gives an immediate coastal and peaty impression, through to greener and woody elements (juniper, oak), supported by a richer, fatty and confectionary character (lard, wool, red/dessert wine, vanilla, candy), along with various fruits (grapefruit is quite prominent, waxy oranges, dried apricot, banana, banana peel).
+    sipping: >
+      Very malty, spicy, with balanced sweetness, and a bit bitter in a vegetal and peaty way. Grapefruit, heather, chocolate cake, smoked sausage. More dried berries and grapes in the finish, with the peat peat-ering out quickly.
+    comments: >
+      Would this work as a blended malt on shelves? Absolutely! It tastes young, but full of attitude and flavour. I would indeed say that it has more to offer than most of its components on their own. This makes sense, since each is young and limited in complexity. There is no individual component dominating, though the sum of the peated ones makes this…
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "" # "(not applicable)" in the old post
+      mark: 
+      punchline: Better than the sum of its parts
+
+#--- Linlagnahoenean
+
+lindores-mcdxciv:
+  bottle: lindores-mcdxciv
+  date: 2025-04-30
+  post: linlagnahoenean
+  market_context:
+    availability: €40
+    estimated_price:
+      amount: 40
+      currency: EUR
+  sample_context:
+    desc: "from a 5cl sample bottle"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Fruity, floral, vanilla, and a little yeasty: apples and pears, lemon candy, grape skins, buttercup, elderflower, sourdough bread, sponge cake, hard toffee (knäck).
+    sipping: >
+      Medium-sweet, malty, fruity, clean, lightly grassy/botanical, a little white pepper.
+    comments: >
+      The nose is really lovely! The palate is good too, but here the youth is more apparent.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫🟡⚫"
+      mark: 
+      punchline: Lovely lindores
+
+lagg-kilmory:
+  bottle: lagg-kilmory
+  date: 2025-04-30
+  post: linlagnahoenean
+  market_context:
+    availability: €50
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: "from a 5cl sample bottle"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Phenolic and plastic, dry peat, but also fresh and zesty (lime, lemon drops), and a little mint.
+    sipping: >
+      Very, <em>very</em> dry. Ashy, chalky, peaty, nutty (toasted chestnut?) and quite citrussy.
+    comments: >
+      It’s elemental, and elementary. Very dry and peaty, some citrus. It works, and there’s nothing off per se, but overall this doesn’t capture me. I remember the hype when this was launched, and finding it for like £150. In hindsight, anyone paying such money must have ended up regretting it.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "🔴🟡⚫"
+      value: "⚫🟡⚫"
+      mark: 
+      punchline: Elemental
+
+ardnahoe-5-inaugural:
+  bottle: ardnahoe-5-inaugural
+  date: 2025-04-30
+  post: linlagnahoenean
+  market_context:
+    availability: Original RRP £70 (now €85 online)
+    estimated_price:
+      amount: 70
+      currency: GBP
+  sample_context:
+    desc: "from a 5cl sample bottle"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Peaty, fruity, and maritime: Yellow fruits (peach, apricot, and banana), sponge cake in syrup, fresh seafood in brine, bonfire and barbeque.
+    sipping: >
+      Thick and oily, with sweetness, saltiness and umami. Canned peaches, glazed pork, glazed nuts, miso, nori.
+    comments: >
+      Comparing with the Lagg, here we have more warmth and depth. Among the new distilleries, it might be the best one in the peated category for me. I was a bit disappointed when I visited the distillery in 2023 and they didn’t have any Ardnahoe for us to try! (But the dram bar made up for it.) But it seems to have been worth the wait, and I think it’s sensible to not put out a rough 3yo for people to base their first impression on.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫⚫🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫🟡⚫"
+      mark: 
+      punchline: Worth the wait
+
+ncnean-cs-gd06:
+  bottle: ncnean-cs-gd06
+  date: 2025-04-30
+  post: linlagnahoenean
+  market_context:
+    availability: €85
+    estimated_price:
+      amount: 85
+      currency: EUR
+  sample_context:
+    desc: "from a 2cl sample bottle"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Candy-like, succulent and lemony: candy bracelet, lemon cake, tinned peach, biscuits, fresh yeast, hint of rosemary and white pepper. Improves a lot with water.
+    sipping: >
+      Sweet yet a bit drying and nippy from the alcohol, even with a fair bit of water. Very malty and clean, some stone fruits, and candy again.
+    comments: >
+      At first I wasn’t so convinced, but as progressive dousing with water tempered the spirit and brought out delicate fruits, I was reminded of why I always end up loving Nc’Nean. This one is just shy of 4 years, by the way.<br><br><em>Edit (Aug 2025):</em> Only much later did I realize I had already reviewed this dram, #235. The tasting notes are quite overlapping, and the grade matrix is the same. But how did I end up with two samples?
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "🔴🟡⚫"
+      mark: 
+      punchline: Another neat Nc’Nean
+
 #--- Ghost Safari: Double Kill
 
 kinclaith-1966-gm:
@@ -3968,6 +4112,194 @@ killyloch-1972-sv:
       value: "" # "(no judgement)" in the old post; owner's partial port wrote ⚫⚫⚫
       mark:
       punchline: Killer!
+
+#--- Black Box: May 2025
+
+ledaig-8-ch:
+  bottle: ledaig-8-ch
+  date: 2025-05-27
+  post: black-box-may-2025
+  market_context:
+    availability: "€64"
+    estimated_price:
+      amount: 64
+      currency: EUR
+  sample_context:
+    desc: "from a 2cl sample bottle tasted blindly"
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Sweet and buttery, with savoury, meaty and resinous facets. Golden fruits, smoked meat, bacon, woody, wooly, botanical, heathery. With time and water there’s a clear blue cheese note.
+    sipping: >
+      A satisfying mix of sweet, salty, savoury. Medium-heavy peat, more earthy than coastal. Malty, biscuity, and nutty.
+    comments:
+      before_reveal: >
+        I think it’s a non-Islay peat. Could be a peated Loch Lomond (Croftengea), but then again the savoury notes point me also towards Ballechin. Mix of bourbon and wine or sherry casks.
+      after_reveal: >
+        While the distillery was off, it was indeed non-Islay peated and initial bourbon maturation followed by wine finish. Now towards the end, I’m more reminded of the farmy sides of peated Ben Nevis and Laphroaig. The 2cl were not nearly enough to explore the variety of flavours in here, and how they develop. I’m quite inclined to get one of the 3 bottles that are still available for purchase.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡🟢"
+      value: "⚫⚫🟢"
+      mark: 
+      punchline: Cheap, sheep and cheese!
+
+kingsbarns-7-loch-leven:
+  bottle: kingsbarns-7-loch-leven
+  date: 2025-05-27
+  post: black-box-may-2025
+  market_context:
+    availability: "€45-55"
+    estimated_price:
+      amount: 45
+      currency: EUR
+  sample_context:
+    desc: "from a 5cl sample bottle tasted blindly"
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Crisp and sweetly cereal. Apples and pears, champagne, cotton candy, vanilla custard, bit of oak, malted barley.
+    sipping: >
+      Sweet, and biscuity/cereal, mouth-filling; very spirit-driven. Water drew out some bitterness.
+    comments:
+      before_reveal: >
+        Reminds me of Deanston, but I don’t think that’s in the stash. Then maybe Fettercairn? But could definitely be something young and new. Bourbon cask for sure. Ambivalent on strength, but in the end it leaves quite a burn, without being boozy per se, so 58%.
+      after_reveal: >
+        I didn’t write it out, so no credit, but I <em>did</em> think about this being Kingsbarns! Smelling the empty glass there’s an oily, toasted, and floral character that’s hard to pinpoint.<br><br>I think this clean and spirit-driven expression showcases that Kingsbarns is headed in a great direction.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡⚫"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫🟡🟢"
+      mark: 
+      punchline: Crisp King’
+
+glen-grant-15-gm:
+  bottle: glen-grant-15-gm
+  date: 2025-05-27
+  post: black-box-may-2025
+  market_context:
+    availability: "€400+ auction?"
+    estimated_price:
+      amount: 400
+      currency: EUR
+  sample_context:
+    desc: "from a 5cl sample bottle tasted blindly"
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Toasted spices, cake in the oven, Jaffa cake, vanilla, slightly sour/fermented notes as well.
+    sipping: >
+      Very drinkable. Silky texture, controlled alcohol, with toasty flavours of coffee, cookies, fruit cake, leather, indicative of sherry maturation, yet a clean and malty spirit also shines through.
+    comments:
+      before_reveal: >
+        Glenfarclas I don’t think I have in the stash, so there goes my best distillery guess. I would think this is 43%, or otherwise 46%. An official bottling of some sort, with a sherry maturation. Decent age, 10-15yo, and quite possibly a long-ago bottling.
+      after_reveal: >
+        I have no memory of when and why I bought this, as part of a set or on its own. Mellow ‘old school’ sherry is definitely applicable here. Better than how I imagine a 40% sherried standard 15yo to taste today (admittedly I don’t try many of those), but not exceptional. However, the current bottles coming out of Glen Grant are notoriously bland, so in that comparison this old version would surely be a standout.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫⚫⚫"
+      mark: 
+      punchline: The old days were indeed better
+
+glenburgie-29-bbr:
+  bottle: glenburgie-29-bbr
+  date: 2025-05-27
+  post: black-box-may-2025
+  market_context:
+    availability: "&lt; €300"
+    estimated_price:
+      amount: 300
+      currency: EUR
+  sample_context:
+    desc: "from a 2cl sample bottle tasted blindly"
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Concentrated, tropical, bourbon-y (coconut, vanilla), yet quite austere.
+    sipping: >
+      Medium dry, viscous, some heather, tobacco and leather; old bourbon cask.
+    comments:
+      before_reveal: >
+        My tasting notes did not turn out very informative, and I find this hard to place, except it’s definitely bourbon cask, and feels not-young in some way, either old bottling or age.
+      after_reveal: >
+        Hmm, well the old age was definitely verified, and the refill cask explains perhaps why there’s no clear sherry giveaway. It’s really good, I contemplated a ❤️, but no. Again, can’t remember when and why I bought this sample, but probably it was cheap [well, €9/2cl], and I thought <em>why not?</em> It’s still around for less than €300, which is not that bad given the current market and the specs, though I certainly wouldn’t pay it based on the experience on offer.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡🟢"
+      value: "🔴🟡⚫"
+      mark: 
+      punchline: Old but <s>gold</s> silver
+
+glen-garioch-10-bd:
+  bottle: glen-garioch-10-bd
+  date: 2025-05-27
+  post: black-box-may-2025
+  market_context:
+    availability: "€85"
+    estimated_price:
+      amount: 85
+      currency: EUR
+  sample_context:
+    desc: "from a 5cl sample bottle tasted blindly"
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Light “yellow” aromas: Crème brûlée, vanilla, passion fruit curd, slightly sour grapes, dried apricot, something buttery/greasy.
+    sipping: >
+      Strong, in alcohol and flavour, with very juicy and spicy oak, apricots, some bitterness. Remains spicy, even with plenty of water added, which also makes it drier and more astringent, while revealing some wood char and spirit notes. The finish might be the best, with lingering gooseberries.
+    comments:
+      before_reveal: >
+        It’s not sherry heavy, but I detect a clear buttery yet sour note, that to me said oloroso, but perhaps only a refill. Otherwise the juicy oak flavours and vanilla would draw me towards bourbon cask, or maybe it’s a marriage of casks. Felt very strong at first, so I was quick to add water. We’re around 60%. Has to be something fairly young, and probably new.
+      after_reveal: >
+        Well that rum barrel caught me off guard, not a type of finish I’m prone to buying (and yet I did). It’s not <em>un</em>tasty, but taming the strength while contending with the spiciness and bitterness was a lot of work for too little enjoyment in the end.
+    grade:
+      system: stoplight-2024
+      deliciousness: "🔴🟡⚫"
+      fun_factor: "⚫🟡⚫"
+      value: "🔴🟡⚫"
+      mark: 
+      punchline: Rum for improvement
+
+royal-brackla-12:
+  bottle: royal-brackla-12
+  date: 2025-05-27
+  post: black-box-may-2025
+  market_context:
+    availability: "€50"
+    estimated_price:
+      amount: 50
+      currency: EUR
+  sample_context:
+    desc: "from a 5cl sample bottle tasted blindly"
+    blind: yes
+  review:
+    intro:
+    nosing: >
+      Really fresh and citrussy but with a warming sherry influence. Spices (cardamom, cinnamon), cookie dough, ripe tropical fruit, orange, a little lactic, oak, vanilla.
+    sipping: >
+      Strong, but takes water well. Very juicy, baked apples, lots of fresh citrus, dried apricot, tropical fruits. The malty spirit is shining through.
+    comments:
+      before_reveal: >
+        Really nicely balanced. Not complex, but very yummy. What could it be? Many a Speyside or Highlander could fit.
+      after_reveal: >
+        Right, I bought a bunch of core range samples from various distilleries I don’t usually try. A sherry finish. One could interpret the sour note on the nose as not the best quality casks, but I admit I enjoyed it anyhow. Interesting I should think it strong at only 46%. Overall, not as convincing as, say, Deanston 12, Bunna 12, or Tobermory 12, but still a serious contender in the integrity 12yo league, and something I would consider buying when putting together a whisky tasting for friends.
+    grade:
+      system: stoplight-2024
+      deliciousness: "⚫🟡🟢"
+      fun_factor: "⚫🟡⚫"
+      value: "⚫⚫🟢"
+      mark: 
+      punchline: A strong middle-range contender
 
 #---- Whisky jury
 
@@ -5678,6 +6010,32 @@ miltonduff-19-sv:
       nose_fun_factor: 4
       sip_deliciousness: 4.5
       sip_fun_factor: 4
+
+#--- P C 7 8 9
+
+port-charlotte-pc7-pc8-pc9:
+  bottle: port-charlotte-pc7-pc8-pc9
+  date: 2025-09-13
+  post: p-c-7-8-9
+  market_context:
+    availability: "~€150 at auction"
+    estimated_price:
+      amount: 150
+      currency: EUR
+  sample_context:
+    desc: "Comparative tasting of three x 2cl samples"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      As one might expect, they are not completely different experiences. Each has a coastal vibe with seaweed (like nori), sea spray, tarry smoke, healthy doses of citrus and other yellow fruits, salted peanuts, and perhaps mushroom and soy.<br><br>PC7 is brighter than the other two, with more of freshly squeezed lemon and lime, and refreshing minerality like carbonated water.<br><br>PC8 turns somewhat more sweet, the citrus more towards grapefruit and orange, and it is breadier (banana bread and biscuits).<br><br>PC9 just takes a huge leap on the phenolics, being considerably more farmy, mushroomy, sulphurous, and rubbery.
+    sipping: >
+      We shall dare to try neat before the water goes in. Heavy doses of rich peat, nectarines, lemon drops, pork scratchings, puffed rice, and an ashy aftertaste, especially for the PC7.<br><br>PC8 is richer and spicier, and more biscuity, like digestives.<br><br>PC9 is even more rich, sweet, and savoury, funky/dirty, with more cold cuts and cheese.
+    comments: >
+      Actually, I like all three a lot. I feel the difference can’t be just the age, but the casks as well. I do believe some sherry casks must have been used especially in the vattings for PC9. PC7 is younger and brighter, which works great. PC8 adds a bit more depth, that makes it in some ways a more complete experience. PC9 just really hammers on with the dirtiness, which is really fun but not for the faint hearted. I’ll let all three share a very positive overall score:
+    grade:
+      system: "multidim-2025"
+      overall: 4 # one shared score for all three; no nose/sip scores in the old post
 
 #--- Buy or pass?
 

@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-27 (5 posts 2025-08-31 – 2025-09-12).
+Last updated: 2026-12-28 (4 posts: 2025-04-13, 04-30, 05-27, 09-13).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -139,6 +139,11 @@ Variant of §3.2 a few weeks later:
   `mark: "⭐ Great Value"`.
 - The sheet drops the space after an italic word (`*Very*heathery`): put it back. It isn't a typo of
   the owner's.
+
+- **Several bottles in one review** (P C 7 8 9; owner, 2026-12-28): a real entry in `bottles.yml` per bottle, plus
+  one combined entry (`port-charlotte-pc7-pc8-pc9`, name "PC7, PC8, PC9", a comment saying it isn't a real bottle)
+  with only the fields they share. One review points at the combined entry. An empty age shows as "NAS".
+- One *Overall* score bar instead of the four nose/sip ones → `overall:` (same post only).
 
 ### 3.5 Minimal format (seen 2025-12, Port Charlotte)
 
@@ -403,6 +408,11 @@ Variant of §3.2 a few weeks later:
 | 2026-12-27 | 2025-09-10-ghost-safari-pittyvaich-trio | §3.4. 3 bottles, new closed producer `pittyvaich`. |
 | 2026-12-27 | 2025-09-12-197119781984 | §3.4. tamdhu-26-cwc, benrinnes-19-ca, miltonduff-19-sv; WB pages saved and merged afterwards. New producer `miltonduff`, bottler `creative-whisky-co`. |
 | 2026-12-27 | (the five above) | Ported without subagents, by script; 19 of 21 bottles from saved WB pages. |
+| 2026-12-28 | 2025-04-13-baby-blend-1 | §3.2. Emil's own vatting: `baby-blend-1-emil` (producer `home-experiment-spirit-drink`, bottler `emil`, owner's instruction). Composition table kept in the post. The comments break off mid-sentence in the old post (closed with "…"). Bottle photo is an old-blog URL. |
+| 2026-12-28 | 2025-04-30-linlagnahoenean | §3.2. lindores-mcdxciv, lagg-kilmory, ardnahoe-5-inaugural, ncnean-cs-gd06 (#235 in october-black-box-nourishing-ncnean…, not ported yet, is the same bottle). New producers `lindores`, `lagg`, `ardnahoe`. |
+| 2026-12-28 | 2025-05-27-black-box-may-2025 | §3.2 blind. 6 bottles. New producer `kingsbarns`. Peallach (peated Tobermory) → line `ledaig`, undisclosed. |
+| 2026-12-28 | 2025-09-13-p-c-7-8-9 | §3.4, three bottles in one review (see §3.4). port-charlotte-pc7, -pc8, -pc9 + the combined entry, whose photo is an old-blog URL. |
+| 2026-12-28 | (the four above) | Ported without subagents, by script; all bottles with a WB link from saved WB pages. |
 
 ## 9. Known quirks
 
