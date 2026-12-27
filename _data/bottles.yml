@@ -5122,7 +5122,7 @@ linkwood-2008-wm:
     vintage: 2008
     producer: linkwood
   maturation:
-    age: # not stated; 2008/2021 gives 12 or 13
+    age: 12 # from the owner; not stated on WB or in the old post
     cask: 15 month PX Sherry Finish
   bottling:
     bottler: wilson-morgan
