@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-29 (8 posts: 2024-09-14 – 2024-10-27).
+Last updated: 2026-12-30 (2024-07-24 Edinburgh).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -49,6 +49,7 @@ Given several posts? Read §7 first: you choose whether to port them all yoursel
    - `img_<number>` files must get a descriptive name (`=<new name>`, same extension). Look at the image first. For a
      bottle photo use the bottle key (`glenlossie-14-eld-xmas.jpeg`). Other names stay as they are, unless
      they clash with a different image already on R2.
+   - Gallery images you can't tell apart by name: a slug describing the gallery plus `-1`, `-2`, … (owner, 2026-12-30).
    - First write the old filename in the post / `bottles.yml`, then run the script: it copies the files and changes
      the URLs in `_posts/` and `_data/bottles.yml` to the new names. "used in: NOTHING" means a URL is missing or wrong.
    - The script copies; never move or change files in `old_blog_media/`. The owner empties `r2_upload/` after uploading.
@@ -452,6 +453,7 @@ Variant of §3.2 a few weeks later:
 | 2026-12-29 | 2024-10-19-bowies-from-three-decades | §3.2. 3 Bowmores. New bottler `qvid`. Old WP slug is `bowmore`. |
 | 2026-12-29 | 2024-10-27-craigellachie-x2-again | §3.2. craigellachie-14, craigellachie-23-cr0995 (❤️). |
 | 2026-12-29 | (the eight above) | Ported without subagents, by script; all bottles with a WB link from saved WB pages, then moved to `pull_info/html_done/`. |
+| 2026-12-30 | 2024-07-24-revisiting-edinburgh-my-spirit-ual-home | "⚡Experience / 💡Thoughts" (§3.1) with the emoji spec lines of §3.2; `categorical-2023-10` (the grade links to that system). Travel post: 1 review (bonnington-px, WB page), 3 theme galleries + 1 plain Markdown image. New producer `bonnington`. Jetpack tiled galleries are not marked as GALLERY in the sheet: check the raw JSON for `tiled-gallery`. |
 
 ## 9. Known quirks
 

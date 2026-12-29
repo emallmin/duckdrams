@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-29.
+Last updated: 2026-12-30.
 
 ---
 
@@ -263,3 +263,4 @@ Ask the owner before fixing these; some may be deliberate.
 - **2026-12-29**: Ported six posts (2024-10-27, 10-30, 11-15, 11-20, 12-08, 12-14; PORTER §8): 19 bottles, 21 reviews, producers `dailuaine`, `dalwhinnie`, `undisclosed-cognac`, bottler `spheric-spirits`. Index, bookmarklet, distillery pages regenerated. Then (owner) `imperial` moved to `region: Speyside`, and `springbank-13-local-barely-2023` renamed to `springbank-13-local-barley-2023` (bottle, review, post include).
   Later: ported eight posts (2024-09-14, 09-28, 09-29, 10-04, 10-05, 10-13, 10-19, 10-27 Craigellachie; PORTER §8): 24 bottles, 24 reviews, producers `glenlossie`, `port-dundas`, `torabhaig`, bottlers `old-friends`, `whisky-cellar`, `whiskymax`, `distillers-agency`, `qvid`. Index, bookmarklet, distillery pages regenerated. New rules from the owner: WB pages of ported posts move from `agents/port_cache/` to `pull_info/html_done/`, and old-blog photos of bottles without a WB image go to R2 (PORTER §2, §4).
   Later: the owner added `old_blog_media/` (now in `.gitignore` and `exclude:`). New `agents/collect_images.py` gathers the images to upload in `agents/port_cache/r2_upload/` and renames `img_<number>` files (PORTER §2 step 6). First run: the 12 images of the eight posts above, 3 of them renamed.
+- **2026-12-30**: Ported the Edinburgh travel post (2024-07-24; PORTER §8): 1 bottle, 1 review, producer `bonnington`, 12 images in `r2_upload/`. Index, bookmarklet, distillery pages regenerated.

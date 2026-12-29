@@ -2864,6 +2864,37 @@ ben-nevis-27-twj:
       url: https://static.whiskybase.com/storage/whiskies/2/2/6580/412100-big.jpg
       source: whiskybase
 
+#--- Revisiting Edinburgh
+
+bonnington-px:
+  production:
+    vintage: #
+    producer: bonnington
+  maturation:
+    age: #
+    cask: PX sherry cask
+  bottling:
+    bottler:
+    batching: #
+    abv: 47
+    outturn: 1500
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: #
+    name: Pedro Ximénez Sherry Cask
+    released: #
+    rrp:
+      amount: #
+      currency: GBP
+  meta:
+    whiskybase_id: 253372
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/3372/464850-big.jpg
+      source: whiskybase
+
 #--- A grainy day
 
 girvan-10-mmd:

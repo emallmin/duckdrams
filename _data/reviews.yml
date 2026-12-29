@@ -2716,6 +2716,32 @@ ardbeg-9-gm:
       system: "three-tier-2026"
       score: ⁎
 
+#--- Revisiting Edinburgh
+
+bonnington-px:
+  bottle: bonnington-px
+  date: 2024-07-24
+  post: revisiting-edinburgh-my-spirit-ual-home
+  market_context:
+    availability: "£49"
+    estimated_price:
+      amount: 49
+      currency: GBP
+  sample_context:
+    desc: "Pour from a bottle"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Nose is sugary, oozing with PX sherry, prunes, and a fermented quality that’s slightly pungent, sulphury, in addition to wood glue and spicy oak.
+    sipping: >
+      Sweet on the palate, cake frosting, sultanas, banana bread. Quite spicy. A slightly tannic / quinine aspect is a pleasant counterpoint to the sweetness.
+    comments: >
+      Not great, overall. Very PX cask dominated and funky in a way that’s not too appealing.
+    grade:
+      system: "categorical-2023-10"
+      score: "Unfulfilling ➖"
+
 #--- A grainy day
 
 girvan-10-mmd:

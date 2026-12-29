@@ -522,6 +522,16 @@ daftmill:
   class: Single Malt
   peated: no
 
+bonnington:
+  name: "Bonnington"
+  kind: distillery
+  status: "Active"
+  region: "Lowlands" # Leith, Edinburgh
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: # makes both peated and unpeated spirit
+
 lindores:
   name: "Lindores Abbey"
   kind: distillery
