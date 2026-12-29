@@ -2963,7 +2963,7 @@ cameronbridge-13-tof:
   bottling:
     bottler: old-friends
     batching: single-cask # cask 330835
-    abv: 56.9 # check! WB: 56.4
+    abv: 56.4 # the old post said 56.9
     outturn: 310
     natural_color: yes
     unchillfiltered: yes
@@ -3228,7 +3228,7 @@ vallein-tercinier-1984-flickenschild:
     producer: vallein-tercinier
     cru: Petite Champagne
   maturation:
-    age: # not stated; 1984/2023
+    age: 39 # not stated; 1984/2023 (owner)
     cask: #
   bottling:
     bottler:
@@ -3344,10 +3344,10 @@ glenlossie-14-eld-xmas:
 
 glenlossie-1997-wx:
   production:
-    vintage: 1997 # WB: 26.11.1997; the old post says 17.11.1997
+    vintage: 1997 # 26.11.1997
     producer: glenlossie
   maturation:
-    age: # not stated; probably 19 (old post)
+    age: 19 # not stated on the label (owner)
     cask: Bourbon cask
   bottling:
     bottler: whiskymax

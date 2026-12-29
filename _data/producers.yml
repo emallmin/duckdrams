@@ -86,7 +86,7 @@ pittyvaich:
   category: "Scotch Whisky"
   class: "Single Malt"
   owner: "Diageo"
-  founded: 1975 # from the post ghost-safari-pittyvaich-trio
+  founded: 1974 # owner
   peated: no
 
 aberlour:
