@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-29 (6 posts: 2024-10-27 – 2024-12-14).
+Last updated: 2026-12-29 (8 posts: 2024-09-14 – 2024-10-27).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -16,7 +16,8 @@ Last updated: 2026-12-29 (6 posts: 2024-10-27 – 2024-12-14).
 |---|---|
 | Fetch the old post, HTML → Markdown, split into prose / review blocks, pull out spec lines, WB ids, images, internal links, map old links → new posts | **script** `agents/old_blog.py` |
 | Choose bottle/review keys, fill `bottles.yml` + `reviews.yml`, split tasting text into nosing/sipping, map the grade, write the post body, list doubts | **agent** (needs judgement) |
-| Bottle images + missing specs from Whiskybase (bookmarklet), upload header image to R2, proofread, commit | **owner** |
+| Collect the images to upload in one folder, with sensible names (§2 step 6) | **agent**, with `agents/collect_images.py` |
+| Bottle images + missing specs from Whiskybase (bookmarklet), upload the collected images to R2, proofread, commit | **owner** |
 
 Whiskybase can't be fetched by script (Cloudflare), see MAINTAINER §5. The old blog
 **can**: its WordPress REST API is open (`/wp-json/wp/v2/posts?slug=…`), so no manual
@@ -38,8 +39,22 @@ Given several posts? Read §7 first: you choose whether to port them all yoursel
 4. Run `agents/check_refs.py`, `_pages/make_index.py`, and `agents/make_bookmarklet.py`
    (the bookmarklet's "already exists" warnings use the bottle keys and WB ids). If you added a
    producer, also run `distilleries.py` (repo root; works from any cwd) to create its page.
-5. Report to the owner **in the chat** (not in a file):
-   - the header image to upload (old filename → new filename, §6);
+5. **Move the post's WB pages** from `agents/port_cache/*.html` to `pull_info/html_done/` (owner, 2026-12-29), once
+   the port is merged and checked. `old_blog.py fetch` also looks there, so nothing is lost. Leave pages of
+   posts that aren't ported yet in `port_cache/`.
+6. **Collect every image that needs uploading to R2** in `agents/port_cache/r2_upload/` (owner, 2026-12-29), so the
+   owner can drag them all into R2 at once: header images, body images (§6), and photos of bottles without a WB
+   image (§4). The originals are in `old_blog_media/YYYY/MM/`, the same path as in the old upload URL:
+   `~/miniforge3/envs/whisky/bin/python agents/collect_images.py 2024/09/bunna_logo.png 2024/09/img_5431.jpeg=black-box-1-minis.jpeg …`
+   - `img_<number>` files must get a descriptive name (`=<new name>`, same extension). Look at the image first. For a
+     bottle photo use the bottle key (`glenlossie-14-eld-xmas.jpeg`). Other names stay as they are, unless
+     they clash with a different image already on R2.
+   - First write the old filename in the post / `bottles.yml`, then run the script: it copies the files and changes
+     the URLs in `_posts/` and `_data/bottles.yml` to the new names. "used in: NOTHING" means a URL is missing or wrong.
+   - The script copies; never move or change files in `old_blog_media/`. The owner empties `r2_upload/` after uploading.
+   - If an image isn't in `old_blog_media/`, say so in the report.
+7. Report to the owner **in the chat** (not in a file):
+   - that the images are ready in `agents/port_cache/r2_upload/`, and which were renamed (old → new);
    - every typo you corrected (old → new), so the owner can review them;
    - suspected inconsistencies: old post vs WB page, contradictory numbers, headings vs
      text, odd sentences;
@@ -104,6 +119,10 @@ Per bottle, a WP group block:
   - Seen from 2024-10 too (batch of 6, ported 2026-12-29). Headings can hold copy-paste leftovers (Brora 35yo
     had the 34yo's ABV; Glenfarclas 10yo was headed 12yo): compare with the WB page. *Before reveal* can sit
     inline ("Before reveal: …"). The value row can be ⚫⚫⚫ for unavailable bottles: copied verbatim.
+  - Seen from 2024-09 too (batch of 8, ported 2026-12-29). The fourth label can be "Verdict" or "In a nutshell"
+    → `punchline:`; *Sipping* can be *Drinking*; comments can be "Thoughts"/"Reflections". Blind tasting notes can
+    be unlabelled paragraphs (nose / palate / finish; the finish goes into `sipping`).
+  - A bottle without a WB link (the cognacs) lands in a PROSE section of the sheet, as in §3.4.
   - Blind variant (WC calendar, Black Friday): "💭 Comments" with italic *Before reveal* / *After reveal*.
 
 ### 3.3 "Bullet spec line / Nosing / Sipping / Overall" format (seen 2025-06, Glen Elgin)
@@ -186,6 +205,9 @@ Variant of §3.2 a few weeks later:
   (The sheet gives the original upload URL with the `i0.wp.com` proxy stripped; keep the
   original filename. The owner has OK'd this stopgap.) Don't leave
   `image:` with an empty `url`: `review.html` then renders a broken `<img>`.
+- **No WB image at all** (no WB link in the old post, or a WB page without a photo; owner, 2026-12-29): the owner
+  uploads the old-blog photo to R2. Use `url: https://files.emilmallmin.com/<filename>`, `source: self`,
+  and collect the photo with `collect_images.py` (§2 step 6). The stopgap above is only for bottles whose WB image is still to come.
 - Old posts sometimes link a "comparable batch" on WB. Use that id, with a comment.
 - Some bottles were entered from WB before their post was ported (e.g. the 2025 ghost-safari
   ones). The sheet then says "ALREADY IN bottles.yml": compare, don't re-add.
@@ -279,11 +301,10 @@ Variant of §3.2 a few weeks later:
   → `[Review, "Fairs & Festivals"]`; quote values containing `&`). Mention your choice in the
   report when it isn't obvious. Post URLs are `/:year/:month/:day/:title/` (`permalink:` in
   `_config.yml`, set 2026-12-23), so categories don't affect URLs.
-- **Header image**: the old featured image, **under its original filename** (from the sheet):
-  `https://files.emilmallmin.com/<original filename>`. The owner needs the original name to find
-  the file locally; they then rename it, upload it to R2, and fix the front matter themselves.
-  Don't rename it yourself. Name the file in the report. Until it's uploaded the header is
-  broken, so don't push before then.
+- **Header image**: the old featured image (named in the sheet), as
+  `https://files.emilmallmin.com/<filename>`. Collect it with `collect_images.py` (§2 step 6), which also
+  renames `img_<number>` files (owner, 2026-12-29; before that the owner did the renaming). Until the
+  owner has uploaded it the header is broken, so remind them to upload before pushing.
 - Body: prose paragraphs in Markdown, one `{% include review.html id="…" %}` per review block,
   in the old order. Drop the old per-bottle layout (heading, photo, specs); `review.html`
   renders it from the data.
@@ -292,9 +313,8 @@ Variant of §3.2 a few weeks later:
   GitHub build. A target that is still a placeholder is fine (it links on to the old blog).
   Links with no new target keep the duckdrams.com URL.
 - **Images in the body** (outside review blocks; bottle photos in review blocks are dropped,
-  since `review.html` shows the bottle image). Same R2 rule as the header: original filename at
-  `https://files.emilmallmin.com/<original filename>`, listed in the report for the owner to
-  rename and upload. The sheet marks WP galleries (`<!-- GALLERY start/end -->`) and gives each
+  since `review.html` shows the bottle image). Same R2 rule as the header: write
+  `https://files.emilmallmin.com/<filename>` and collect the files with `collect_images.py`. The sheet marks WP galleries (`<!-- GALLERY start/end -->`) and gives each
   image's original size.
   - **2+ images, or a WP gallery → theme gallery**, the pattern already used in published posts
     (Limburg 2025, Copenhagen). A list in the front matter, one per gallery, with a descriptive id:
@@ -334,7 +354,7 @@ Variant of §3.2 a few weeks later:
 - **With subagents**, tell them to write only to temporary files in `agents/port_cache/` (step 2
   below), to avoid I/O conflicts. Only you, the master agent, edit the project files.
 - **Either way the owner gets one composite report** from you, in the chat, covering all posts
-  (contents: §2 step 5). Merge the subagents' notes into it; don't pass them on one by one, and
+  (contents: §2 step 7). Merge the subagents' notes into it; don't pass them on one by one, and
   check their claims against the merged data first.
 - `bottles.yml` and `reviews.yml` are shared, hand-edited files. Parallel agents editing them
   will conflict. **Subagent workflow (tried 2026-12-24 with 3 posts, worked well):**
@@ -423,6 +443,15 @@ Variant of §3.2 a few weeks later:
 | 2026-12-29 | 2024-12-08-ghost-safari-imperial-strikes-back | §3.2. Status table (Markdown table) + imperial-18-gm, imperial-24-mos (❤️). |
 | 2026-12-29 | 2024-12-14-bottle-kills-of-2024 | §3.2. 5 bottles, sutherland-5-pst ❤️. New producer `undisclosed-cognac`, bottler `spheric-spirits`; the cognac has no WB link (old-blog photo). |
 | 2026-12-29 | (the six above) | Ported without subagents, by script; all bottles with a WB link from saved WB pages. |
+| 2026-12-29 | 2024-09-14-a-grainy-day | §3.2. 5 single grains. New producer `port-dundas`, bottler `old-friends`. |
+| 2026-12-29 | 2024-09-28-the-helmsman-and-smoky-two | §3.2. bunnahabhain-stiuireadair (the old post spelled it "Stiùredair"), -toiteach-a-dha (peated). Batches unknown. |
+| 2026-12-29 | 2024-09-29-the-black-box-1 | §3.2 blind. 4 bottles. New producer `torabhaig`, bottler `whisky-cellar`. |
+| 2026-12-29 | 2024-10-04-vt | §3.2. 3 Vallein Tercinier cognacs without WB links (photos to R2); the 1989 ❤️. |
+| 2026-12-29 | 2024-10-05-glenwinnie | §3.2. 3 Glenlossies, the 1997 Whiskymax ❤️. Calendar sample glenlossie-14-eld-xmas has no WB photo (label photo to R2). New producer `glenlossie`, bottler `whiskymax`. |
+| 2026-12-29 | 2024-10-13-ghost-safari-rosebank-pittyvaich | §3.2. rosebank-8-tda, pittyvaich-12-ff. New bottler `distillers-agency`. |
+| 2026-12-29 | 2024-10-19-bowies-from-three-decades | §3.2. 3 Bowmores. New bottler `qvid`. Old WP slug is `bowmore`. |
+| 2026-12-29 | 2024-10-27-craigellachie-x2-again | §3.2. craigellachie-14, craigellachie-23-cr0995 (❤️). |
+| 2026-12-29 | (the eight above) | Ported without subagents, by script; all bottles with a WB link from saved WB pages, then moved to `pull_info/html_done/`. |
 
 ## 9. Known quirks
 

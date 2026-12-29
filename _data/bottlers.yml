@@ -358,3 +358,33 @@ spheric-spirits:
   # wb_code: # check! WB code not known (no WB page)
   kind: bottler
   country: Germany # check! from memory, not from a source in the repo
+
+old-friends:
+  name: The Old Friends
+  wb_code: TOF
+  kind: bottler
+  country: # check! not on the WB page
+
+whisky-cellar:
+  name: The Whisky Cellar
+  wb_code: TWCe
+  kind: bottler
+  country: UK # check! not from the WB page
+
+whiskymax:
+  name: Whiskymax
+  wb_code: Wx
+  kind: bottler
+  country: Germany # from the old post glenwinnie ("seems to be a German spirits importer")
+
+distillers-agency:
+  name: The Distillers Agency
+  wb_code: TDA
+  kind: bottler
+  country: UK # check! not from the WB page
+
+qvid:
+  name: QV.ID
+  wb_code: QV.ID
+  kind: bottler
+  country: # check! not on the WB page
