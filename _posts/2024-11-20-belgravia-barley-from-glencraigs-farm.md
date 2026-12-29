@@ -8,6 +8,8 @@ header:
   overlay_image: https://files.emilmallmin.com/springbank_localbarley_cover.png
   overlay_filter: 0.5
   teaser: https://files.emilmallmin.com/springbank_localbarley_cover.png
+excerpt: >
+  One of Springbank’s most anticipated (and hence hardest-to-get) annual releases is the Local Barley: an annual release made from barley grown in or around Campbeltown.
 ---
 One of Springbank’s most anticipated (and hence hardest-to-get) annual releases is the Local Barley:
 
