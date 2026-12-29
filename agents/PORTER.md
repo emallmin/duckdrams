@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-28 (4 posts: 2025-04-13, 04-30, 05-27, 09-13).
+Last updated: 2026-12-29 (6 posts: 2024-10-27 – 2024-12-14).
 `agents/port_cache/` is git-ignored (regenerable scratch space).
 
 ---
@@ -101,6 +101,9 @@ Per bottle, a WP group block:
     line above the table ("Fun to try") → `mark:`.
   - A heading's "(year)" isn't always the vintage: it can be the bottling year (Glen Albyn 15yo "(1996)").
   - A block may lack the 🪵/🔆 lines.
+  - Seen from 2024-10 too (batch of 6, ported 2026-12-29). Headings can hold copy-paste leftovers (Brora 35yo
+    had the 34yo's ABV; Glenfarclas 10yo was headed 12yo): compare with the WB page. *Before reveal* can sit
+    inline ("Before reveal: …"). The value row can be ⚫⚫⚫ for unavailable bottles: copied verbatim.
   - Blind variant (WC calendar, Black Friday): "💭 Comments" with italic *Before reveal* / *After reveal*.
 
 ### 3.3 "Bullet spec line / Nosing / Sipping / Overall" format (seen 2025-06, Glen Elgin)
@@ -413,6 +416,13 @@ Variant of §3.2 a few weeks later:
 | 2026-12-28 | 2025-05-27-black-box-may-2025 | §3.2 blind. 6 bottles. New producer `kingsbarns`. Peallach (peated Tobermory) → line `ledaig`, undisclosed. |
 | 2026-12-28 | 2025-09-13-p-c-7-8-9 | §3.4, three bottles in one review (see §3.4). port-charlotte-pc7, -pc8, -pc9 + the combined entry, whose photo is an old-blog URL. |
 | 2026-12-28 | (the four above) | Ported without subagents, by script; all bottles with a WB link from saved WB pages. |
+| 2026-12-29 | 2024-10-27-ghost-safari-brora-port-ellen | §3.2. brora-34-sr2017, brora-35-sr2014 (both ❤️), port-ellen-21-dl (no WB id: the post links to a search over sister casks). |
+| 2026-12-29 | 2024-10-30-october-black-box-nourishing-ncnean… | §3.2 blind. 4 new bottles + ncnean-cs-gd06 (review key `ncnean-cs-gd06-2024`). Dailuaine is a calendar sample (54.9%) of a cask later bottled at 54.7%. New producer `dailuaine`. |
+| 2026-12-29 | 2024-11-15-sampling-the-whisky-loch | §3.2. 4 bottles from the 1980s. New producer `dalwhinnie`. |
+| 2026-12-29 | 2024-11-20-belgravia-barley-from-glencraigs-farm | §3.2. springbank-11-local-barley-2022, and a second review (`springbank-13-local-barley-2024`) of the existing bottle `springbank-13-local-barley-2023`. |
+| 2026-12-29 | 2024-12-08-ghost-safari-imperial-strikes-back | §3.2. Status table (Markdown table) + imperial-18-gm, imperial-24-mos (❤️). |
+| 2026-12-29 | 2024-12-14-bottle-kills-of-2024 | §3.2. 5 bottles, sutherland-5-pst ❤️. New producer `undisclosed-cognac`, bottler `spheric-spirits`; the cognac has no WB link (old-blog photo). |
+| 2026-12-29 | (the six above) | Ported without subagents, by script; all bottles with a WB link from saved WB pages. |
 
 ## 9. Known quirks
 

@@ -299,6 +299,16 @@ edradour:
   class: "Single Malt"
   peated: no
 
+dalwhinnie:
+  name: "Dalwhinnie"
+  kind: distillery
+  status: "Active"
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+
 ballechin:
   name: "Ballechin"
   kind: line
@@ -395,7 +405,7 @@ imperial:
   name: "Imperial"
   kind: distillery
   country: Scotland
-  region: Lowlands
+  region: Speyside
   category: Scotch Whisky
   class: Single Malt
   peated: no
@@ -632,6 +642,16 @@ craigellachie:
   region: Speyside
   category: Scotch Whisky
   class : Single Malt
+  peated: no
+
+dailuaine:
+  name: "Dailuaine"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
   peated: no
 
 aultmore:
@@ -1437,6 +1457,13 @@ vallein-tercinier:
   category: Eau-de-vie
   class: Cognac
   country: France
+
+undisclosed-cognac:
+  name: "Undisclosed Cognac"
+  kind: undisclosed
+  country: France
+  category: Eau-de-vie
+  class: Cognac
 
 gortinore-irish:
   name: Gortinore Distillers & Co. Irish Whiskey

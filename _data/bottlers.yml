@@ -352,3 +352,9 @@ creative-whisky-co:
   kind: bottler
   status: closed # 2005-2018 according to the post 197119781984
   country: UK
+
+spheric-spirits:
+  name: Spheric Spirits
+  # wb_code: # check! WB code not known (no WB page)
+  kind: bottler
+  country: Germany # check! from memory, not from a source in the repo

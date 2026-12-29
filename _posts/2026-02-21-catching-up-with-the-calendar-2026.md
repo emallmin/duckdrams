@@ -44,7 +44,7 @@ Another year, another whisky advent calendar. For the third time, I have entrust
 
 {% include review.html id="girvan-40-mom" %}
 
-{% include review.html id="springbank-13-local-barely-2023" %}
+{% include review.html id="springbank-13-local-barley-2023" %}
 
 {% include review.html id="bunnahabhain-17-feis-ile" %}
 
