@@ -10,7 +10,7 @@ header:
   teaser: https://files.emilmallmin.com/old_map_scotland.jpg
 ---
 
-Tonight I'll let my good old fried Gordon & MacPhail transport me back in time for yet another taste of what whisky made in the 1960s and 1970s tasted like. Proper old school.
+Tonight I'll let my good old friend Gordon & MacPhail transport me back in time for yet another taste of what whisky made in the 1960s and 1970s tasted like. Proper old school.
 
 {% include review.html id="tomatin-1964-gm" %}
 
@@ -23,7 +23,7 @@ Tonight I'll let my good old fried Gordon & MacPhail transport me back in time f
 {% include review.html id="port-ellen-1974-gm" %}
 
 
-Some conclusion I draw, is that compared to modern whisky, these old schoolers tend to:
+Some conclusions I draw are that, compared to modern whisky, these old schoolers tend to:
 - Are plenty expressive and often decently mouthfilling despite only 40% or 43% ABV
 - Follow a style with a subtle sherry influence with lots of depth, not a heavy overcoat
 - Become splendidly waxy on the nose with time in the glass

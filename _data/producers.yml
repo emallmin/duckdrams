@@ -444,6 +444,16 @@ imperial:
   peated: no
   status: closed
 
+glen-mhor:
+  name: "Glen Mhor"
+  kind: distillery
+  country: Scotland
+  region: Highlands
+  category: Scotch Whisky
+  class: Single Malt
+  peated: no
+  status: closed
+
 ncnean:
   name: "Nc'Nean"
   kind: distillery
@@ -591,6 +601,14 @@ kingsbarns:
   category: "Scotch Whisky"
   class: "Single Malt"
   peated: no
+
+kingsbarns-new-make:
+  name: "Kingsbarns"
+  kind: line
+  parent: kingsbarns
+  category: "Other"
+  class: "Spirit Drink" # new make isn't whisky
+  style: "New make"
 
 
 signatory-blended-malt:
@@ -892,6 +910,16 @@ glen-garioch:
   peated: no
   status: active
 
+glenglassaugh:
+  name: "Glenglassaugh"
+  kind: distillery
+  status: "Active"
+  region: "Highlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+
 meikle-toir:
   name: "Meikle Tòir"
   kind: line
@@ -1010,6 +1038,13 @@ thompson-bros-blended-malt:
   class: Blended Malt
 
 mossburn-blended-malt:
+  name: "Blended Malt"
+  kind: blender
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Blended Malt"
+
+spheric-blended-malt:
   name: "Blended Malt"
   kind: blender
   country: "Scotland"
@@ -1386,6 +1421,62 @@ torabhaig:
   class: "Single Malt"
   founded: 2017
   peated: yes
+
+holyrood:
+  name: "Holyrood"
+  kind: distillery
+  status: "Active"
+  region: "Lowlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 2019
+  peated: no
+
+harris:
+  name: "Isle of Harris"
+  kind: distillery
+  status: "Active"
+  region: "Islands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 2015
+  peated: yes
+  style: "Lightly peated"
+
+clydeside:
+  name: "Clydeside"
+  kind: distillery
+  status: "Active"
+  region: "Lowlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 2017
+  peated: no
+
+annandale:
+  name: "Annandale"
+  kind: distillery
+  status: "Active"
+  region: "Lowlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 2014 # the revived distillery; first founded 1836, mothballed 1924
+  peated: # both: Man O' Sword is peated, Man O' Words is not
+
+eden-mill:
+  name: "Eden Mill"
+  kind: distillery
+  status: "Active"
+  region: "Lowlands"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  founded: 2012
+  peated: no
 
 arran:
   name: "Arran"

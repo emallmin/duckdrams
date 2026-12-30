@@ -355,9 +355,39 @@ creative-whisky-co:
 
 spheric-spirits:
   name: Spheric Spirits
-  # wb_code: # check! WB code not known (no WB page)
+  wb_code: SpSp
   kind: bottler
   country: Germany # check! from memory, not from a source in the repo
+
+wemyss:
+  name: Wemyss Malts
+  wb_code: Wy
+  kind: bottler
+  country: UK
+
+global-whisky:
+  name: Global Whisky Limited
+  wb_code: GWhL
+  kind: bottler
+  country: UK # check! from memory, not on the WB page
+
+whisky-druid:
+  name: Whisky Druid
+  wb_code: WhDr
+  kind: bottler
+  country: # check! not on the WB page
+
+scotch-universe:
+  name: Scotch Universe
+  wb_code: SU
+  kind: bottler
+  country: # check! not on the WB page
+
+alba-import:
+  name: Alba Import
+  wb_code: AI
+  kind: bottler
+  country: # check! not on the WB page
 
 old-friends:
   name: The Old Friends

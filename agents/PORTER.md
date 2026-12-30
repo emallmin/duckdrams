@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-30 (13 posts, 2024-04-26 to 2024-09-04).
+Last updated: 2026-12-30 (14 posts, 2024-01-12 to 2024-04-21; every 2024 post is now ported).
 `agents/port_cache/` is git-ignored scratch space, regenerable except `wb_html/` (saved by hand by the owner: never delete).
 
 ---
@@ -98,6 +98,10 @@ Per bottle, a WP group block:
   `nosing: <em>July 2023:</em> … <br><br><em>October 2023:</em> …`, and the same for `sipping`.
   The comments compare the two tastings, so splitting them into two reviews would cut the
   comments in half.
+- **Seen 2024-01 – 2024-04 too** (14 posts, ported 2026-12-30), with `⚡Experience` / `💡Thoughts` headings. Blind
+  variant (Christmas calendar): *Before reveal* / *After reveal* inside Thoughts → `comments.before_reveal` /
+  `.after_reveal`. The nose/palate split is still by hand: find the first palate sentence.
+- An asterisk in the review text can be the owner's own footnote mark (G&M, 2024-03-24: "coconut*"), not italics.
 - The spec lines can be copy-paste leftovers (two Indian single casks said `Type: Scotch
   single malt`). `Type` isn't stored anywhere (the producer gives category/class), so ignore
   it, but mention it in the report.
@@ -274,7 +278,8 @@ Variant of §3.2 a few weeks later:
   | 2023-03 – 2023-04 | `original-2023` (score label, `heart`, `wb_score`, `punchline`) | linkwood-24-glmo-2023 |
   | 2023-07 – 2023-09 | `categorical-2023` | jura-12, cambus-*, jura-30-wf |
   | 2023-10-12 → | `categorical-2023-10` (after "Revising scoring again") | bushmills-9 |
-  | 2024-03 **(?)** | `march-2024` | |
+  | 2024-03 **(?)** | `march-2024` (used for the posts of 2024-03-15 and 03-24; the exact boundary is a guess) | tullibardine-15-gm |
+  | 2024-04 – 2024-08-07 | `categorical-2023-10` again | springbank-10-2022 |
   | 2024-08-11 → | `stoplight-2024` (after "New stop-light scoring system") | |
   | 2025 | `onlyheart-2025`, `multidim-2025` | |
 
@@ -480,6 +485,21 @@ Variant of §3.2 a few weeks later:
 | 2026-12-30 | 2024-08-31-bowies-and-laphies | `stoplight-2024`. into-the-bleak-sv (blind), cult-of-islay-33-mmd, laphroaig-28-sv ("Unnamed Islay", ❤️), malts-of-islay-34-mmd. New blender `murray-mcdavid` with two lines. |
 | 2026-12-30 | 2024-09-04-two-tullies | tullibardine-10-1990s, tullibardine-4-mmd. |
 | 2026-12-30 | (the 13 above) | Ported without subagents, by script; 25 images in `r2_upload/`. |
+| 2026-12-30 | 2024-01-12-the-newbies-part-i | holyrood-arrival, glenwyvis-3-2019, roseisle-12-sr2023, torabhaig-2017. New producer `holyrood`. Body graph kept. |
+| 2026-12-30 | 2024-01-26-the-girl-with-the-clarinet-first-tune | ben-nevis-24-bwh. |
+| 2026-12-30 | 2024-01-27-the-departed | rosebank-16-gm, banff-20-sv, glen-mhor-33-dt. New producer `glen-mhor`. |
+| 2026-12-30 | 2024-01-28-ten-more-days-of-blind-belated-christmas | Blind, 10 bottles of the Brühler calendar 2023. New bottlers `wemyss`, `global-whisky`. Whitlaw → `highland-park`, undisclosed. |
+| 2026-12-30 | 2024-02-02-man-nochmore-down | mannochmore-11-eld-xmas (no WB link or photo), mannochmore-13-ch (❤️). Old WP slug `mannochmore`. |
+| 2026-12-30 | 2024-02-03-leapfrog | laphroaig-12-am ("Williamson"), laphroaig-7-eld-xmas (WB id is The Nectar's bottling of the same cask at another ABV: post's data kept). Old WP slug `lefrog`. |
+| 2026-12-30 | 2024-02-16-christmas-calendar-2023-second-half | Blind, 12 bottles. New producer `glenglassaugh`, bottlers `whisky-druid`, `scotch-universe`, `alba-import`. Undisclosed: Williamson, Mothership II, Speyside (M), Burnside, Cragabus (→ `undisclosed-islay`). |
+| 2026-12-30 | 2024-03-15-the-newbies-pt-ii | lochlea-our-barley, harris-5-hearach, clydeside-2023, annandale-5-man-o-sword. New producers `harris`, `clydeside`, `annandale`. Progress table kept as a Markdown table. |
+| 2026-12-30 | 2024-03-24-good-grog-from-gordon | tullibardine-15-gm (❤️), and a second review (`allt-a-bhainne-15-gm-2024`) of the existing bottle `allt-a-bhainne-15-gm`. |
+| 2026-12-30 | 2024-04-20-the-newbies-pt-iii | eden-mill-sherry-cask, ncnean-huntress-woodland-candy, raasay-r01-1, glasgow-1770-fresh-fruity. New producer `eden-mill`. The placeholder was dated 2024-04-10; renamed to the old post's date (owner). |
+| 2026-12-30 | 2024-04-12-springtime | springbank-10-2022, -15-2023, -18-2023, -21-2023. |
+| 2026-12-30 | 2024-04-17-the-barn-of-the-king | kingsbarns-balcomie, -doocot, -bell-rock, -new-make (line `kingsbarns-new-make`; no WB link, no grade). |
+| 2026-12-30 | 2024-04-21-glen-keith-im-vergleich | glen-keith-26-bwh, glen-keith-24-ca. |
+| 2026-12-30 | 2024-04-21-missing-number-36 | blended-malt-44-spsp. New producer `spheric-blended-malt`. |
+| 2026-12-30 | (the 14 above) | Ported without subagents, by script; every bottle with a WB link from saved WB pages; 17 images in `r2_upload/`. |
 
 ## 9. Known quirks
 
