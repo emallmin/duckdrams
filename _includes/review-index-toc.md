@@ -1,3 +1,5 @@
+Total reviews: 557
+
 - [Scotch Whisky](#scotch-whisky) (497)
   - [Single Malt](#single-malt) (445)
     - [Speyside](#speyside) (125), [Lowlands](#lowlands) (42), [Islay](#islay) (62), [Highlands](#highlands) (139), [Islands](#islands) (56), [Campbeltown](#campbeltown) (20), [Undisclosed](#undisclosed) (1)

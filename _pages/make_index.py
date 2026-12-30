@@ -285,7 +285,8 @@ def render_toc(toc):
     def inline(nodes):
         return ", ".join(link(n) for n in nodes)
 
-    lines = []
+    # The blank line is needed for Markdown to start the list
+    lines = [f"Total reviews: {sum(cat['count'] for cat in toc)}", ""]
     for cat in toc:
         lines.append(f"- {link(cat)}")
         if any(item["items"] for item in cat["items"]):
