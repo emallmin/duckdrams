@@ -150,6 +150,8 @@ ALIASES = {
     "goodbye-to-a-well-aged-friend-linkwood-24yo": "2023-03-23-goodbye-to-a-well-aged-friend",
     "ben-nevis-bottle-kill": "2023-03-23-ben-nevis-bottle-kills",
     "trio-of-old-grain-north-of-scotland-46yo-cameronbridge-39yo-blended-grain-45yo": "2023-03-23-trio-of-old-grains",
+    "whos-that-whiskemon": "2023-05-23-whos-that-whisk-mon",
+    "a": "2023-05-23-a-starts-the-alphabet",
 }
 
 

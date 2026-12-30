@@ -453,3 +453,15 @@ whisky3: # joint label of Flickenschild, Schlüter's Genießertreff and Whiskyho
   # wb_code: WB files it under "UD - bottler (UD)", with Whisky³ as the series; not set, UD isn't specific to this label
   kind: bottler
   country: Germany # WB: "Market: Germany"
+
+langside: # bottles the Hepburn's Choice range; the old blog treats it as part of Hunter Laing
+  name: Langside Distillers
+  wb_code: LsD
+  kind: bottler
+  country: UK
+
+edition-spirits: # bottles The First Editions; a Hunter Laing company # check!
+  name: Edition Spirits
+  wb_code: ED
+  kind: bottler
+  country: UK

@@ -25,7 +25,7 @@ Last updated: 2026-12-31.
 - The owner works from **more than one machine**; expect the working tree to change under you between sessions (re-read files, don't trust old snapshots). After a pull, `git diff <before> <after> --stat` is a quick way to catch up.
 - **Build environment = GitHub Pages' `jekyll-build-pages` action** (github-pages gem v232, **Jekyll 3.10**, not 4). It auto-enables extra plugins, notably **`jekyll-optional-front-matter`: every `.md` in the repo is rendered as a page, Liquid included, even without front matter.** A Liquid snippet in a notes file (e.g. `post_url` with a placeholder) **breaks the whole build**. Non-site files are therefore listed under `exclude:` in `_config.yml` (`agents/`, `CLAUDE.md`, `README.md`, `TODO.md`, `pull_info/`, the `.py` scripts…). **When adding any new non-site file or folder, add it to `exclude:`.** In Jekyll 3, `exclude:` replaces the default list instead of merging with it.
 - **No local build** yet (no Ruby/Jekyll installed, no `Gemfile`). Making it buildable locally is a possible future task. Until then, Liquid changes can only be verified after deploy — reason carefully about them.
-- The old blog lived at `duckdrams.com` (URLs `/YYYY/MM/DD/slug/`). Many 2023–2024 posts are "Legacy" placeholders being ported from it.
+- The old blog lived at `duckdrams.com` (URLs `/YYYY/MM/DD/slug/`). All its posts have been ported here (finished 2026-12-31).
 
 ## 2. Directory map
 
@@ -40,7 +40,7 @@ Last updated: 2026-12-31.
 | `_data/reviews.yml` | **Reviews** (tasting notes), each pointing at one bottle and one post. ~139 entries. |
 | `_data/reviews_draft.yml` | **Staging area** for work-in-progress reviews; entries move to `reviews.yml` when published. Not used by the site. |
 | `_data/navigation.yml` | Top nav menu (theme feature). Currently only "All drams" (`/review-index/`) and "All posts" (`/posts/`); Distilleries/Categories/Tags entries are commented out. |
-| `_posts/` | Published posts `YYYY-MM-DD-slug.md` (~190). Also contains `make_post.py` and its input list `input.txt`. Many 2023–2025 posts are 14-line legacy placeholders (`categories: Legacy`, `coming_soon.png` header, link to the old blog) waiting to be ported. |
+| `_posts/` | Published posts `YYYY-MM-DD-slug.md` (~190). Also contains `make_post.py` and its input list `input.txt`. The legacy placeholders for old-blog posts have all been ported (2026-12-31). |
 | `drafts/` | **Staging area** for unpublished posts, filenames prefixed `_` (Jekyll ignores them). Move to `_posts/` (drop the `_`) to publish. Notable files: `_template.md` (post template, see §6), `_old_blog_drafts.md`, `_2025-12-26-test-post.md` (theme-feature test post). |
 | `_pages/` | Static pages: `review-index.md` ("All drams"), `old-blog-review-index.md` (static, hand-ported index of the old blog 2023–2025 linking to duckdrams.com), `distillery-index.md`, `posts.md` ("All posts"), `categories.md`, `tags.md`, plus `make_index.py`. Included via `include: ["_pages"]`. |
 | `_pages/distilleries/*.md` | One generated page per producer (`/distilleries/<id>/`). |
@@ -133,7 +133,7 @@ review-id:
 |---|---|---|
 | `three-tier-2026` | `score` (`⁎`, `⁎⁎`, `⁎⁎⁎`, or empty = no award), opt. `wb_score` | ~112 (current) |
 | `stoplight-2024` | `mark` (may be `❤️`), `deliciousness`, `fun_factor`, `value`, `punchline` | ~25 |
-| `original-2023` | `score` (emoji label), `heart`, `wb_score`, `punchline` | ~18 |
+| `original-2023` | `score` (emoji label), `heart`, `wb_score`, `punchline`, opt. `qualities` | ~24 |
 | `onlyheart-2025` | `heart`, opt. `mark` (⭐) | ~14 |
 | `categorical-2023`, `categorical-2023-10`, `march-2024` | `score` (emoji label) | |
 | `multidim-2025` | `nose_/sip_deliciousness`, `nose_/sip_fun_factor`, opt. `heart`, `overall` (only `port-charlotte-pc7-pc8-pc9`); numbers not displayed, on purpose | ~25 |
@@ -224,7 +224,7 @@ Reviewed with the owner 2026-12-25; everything below is **deliberately left for 
 - `index.html`: the disabled feature row is "commented out" with `<!-- … -->` *inside the YAML front matter*. YAML doesn't know HTML comments, so it parses as a junk key `<!-- feature_row`. Harmless, but `#` is the right way to comment there. The `intro:` key is still lorem-ipsum (unused).
 - `glasgow-batch01` has `post: autumn-black-box`, but its include was dropped from that post in commit ce298db (2026-12-18), so its index link finds no anchor. Open question: restore it?
 - `review-string.html` is unused and outdated (owner: leave it).
-- Deliberate, don't "fix": Glenfarclas `region: Highlands` (it markets itself as Highland).
+- Deliberate, don't "fix": Glenfarclas `region: Highlands` (it markets itself as Highland). Ardmore `region: Speyside` (owner, 2026-12-31).
 - A bottle may have several reviews with different review keys (e.g. `irish-21-tbwc` and `irish-whiskey-21-tbwc`, two tastings in two posts, one bottle). That's fine; don't "deduplicate" reviews.
 - The `irish-whiskey` pseudo-producer has no class and is currently unused.
 
@@ -235,7 +235,7 @@ Ask the owner before fixing these; some may be deliberate.
 - Make the site buildable locally.
 - Bottler pages.
 - ~~Display the (three-tier-2026) score.~~ Done by owner (2026-12 merge).
-- Port legacy placeholder posts from the old blog.
+- ~~Port legacy placeholder posts from the old blog.~~ Done 2026-12-31.
 - See also `TODO.md`.
 
 ## 9. Changelog
@@ -278,3 +278,4 @@ Ask the owner before fixing these; some may be deliberate.
   Later: ported the 14 posts from 2023-10-13 to 2023-12-19 (PORTER §8): 29 bottles, 30 reviews, producers `knockdhu` (+ line `ancnoc`), `kyro`, `hart-brothers-blended-malt`, `north-star-blended-malt`, `hunter-laing-blended-malt`, `home-experiment-blended-grain`, bottlers `wallace-young`, `hart-brothers`, `glenscoma`. Index, bookmarklet, distillery pages regenerated.
 - **2026-12-31**: Ported the 11 remaining posts from 2023-05-28 to 2023-10-12 (PORTER §8): 20 bottles, 21 reviews, line `dornoch-new-make`, bottler `whisky3`, 62 images in `r2_upload/`. Index, bookmarklet, distillery pages regenerated.
   Later: `make_index.py` keeps each line's reviews together (own reviews first, then lines) and marks blind tastings with ◼️ (§5). Index regenerated.
+  Later: ported the last 10 posts from 2023 (2023-04-20 to 2023-05-27; PORTER §8), so no placeholders are left: 14 bottles, 14 reviews, producer `ardmore`, bottlers `langside`, `edition-spirits`, 118 images in `r2_upload/`. Two aliases added to `old_blog.py`. Index, bookmarklet, distillery pages regenerated.

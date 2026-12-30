@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-31 (11 posts, 2023-05-28 to 2023-10-12; everything from 2023-05-28 on is now ported).
+Last updated: 2026-12-31 (the last 10 posts from 2023, 2023-04-20 to 2023-05-27; no placeholders are left in `_posts/`).
 `agents/port_cache/` is git-ignored scratch space, regenerable except `wb_html/` (saved by hand by the owner: never delete).
 
 ---
@@ -101,6 +101,7 @@ Per bottle, a WP group block:
 - **Seen 2024-01 – 2024-04 too** (14 posts, ported 2026-12-30), with `⚡Experience` / `💡Thoughts` headings. Blind
   variant (Christmas calendar): *Before reveal* / *After reveal* inside Thoughts → `comments.before_reveal` /
   `.after_reveal`. The nose/palate split is still by hand: find the first palate sentence.
+- Notes that can't be split into nose and palate go in `sipping`, with `nosing` empty (owner, 2026-12-31; ledaig-17-eld-xmas).
 - An asterisk in the review text can be the owner's own footnote mark (G&M, 2024-03-24: "coconut*"), not italics.
 - The spec lines can be copy-paste leftovers (two Indian single casks said `Type: Scotch
   single malt`). `Type` isn't stored anywhere (the producer gives category/class), so ignore
@@ -194,6 +195,16 @@ Variant of §3.2 a few weeks later:
   `⚡**Experience**` (nose and palate in one paragraph) and `⚖️**Verdict**` → `comments`, then the grade ("⭐ Quality Dram").
   `categorical-2023`. Sample and price are often only in the prose around the review.
 - The sheet drops spaces next to bold text, and can glue the post's outro onto the last review (§9).
+- Blind variant (2023-05-27): blocks headed "Blind Tasting Sample #1" (→ `intro`, because the texts refer to the numbers), Verdict →
+  `comments.before_reveal`. The reveal is in the post's outro and stays there.
+
+### 3.7 First symbol systems (seen 2023-05-02)
+
+- Two short-lived systems from before the "Experience / Verdict" layout, both explained in "Thoughts on how to score" (2023-05-23):
+  a symbol string (`⚖️🍷/✔️`: qualities / overall enjoyment), and "Qualities / My enjoyment / My WB score" lines. Both are stored as
+  `original-2023`: `score` = the enjoyment (or the whole string), `qualities` = the Qualities line, `wb_score`.
+- One comparative review can hold all bottles as unlabelled paragraphs with the grades in a list at the end (Bowmore): one
+  review per bottle, the italic lead-in lines → `intro`, the list of grades dropped from the post.
 
 ## 4. Bottles (`_data/bottles.yml`)
 
@@ -282,7 +293,7 @@ Variant of §3.2 a few weeks later:
 
   | old post date | system | example |
   |---|---|---|
-  | 2023-03 – 2023-04 | `original-2023` (score label, `heart`, `wb_score`, `punchline`) | linkwood-24-glmo-2023 |
+  | 2023-03 – 2023-05-02 | `original-2023` (score label, `heart`, `wb_score`, `punchline`, `qualities`; §3.7) | linkwood-24-glmo-2023, tamdhu-20-hl |
   | 2023-05-20 – 2023-10-11 | `categorical-2023` | benrinnes-14-ch, jura-12, jura-30-wf |
   | 2023-10-12 → | `categorical-2023-10` (after "Revising scoring again") | bushmills-9 |
   | 2024-03 **(?)** | `march-2024` (used for the posts of 2024-03-15 and 03-24; the exact boundary is a guess) | tullibardine-15-gm |
@@ -290,6 +301,7 @@ Variant of §3.2 a few weeks later:
   | 2024-08-11 → | `stoplight-2024` (after "New stop-light scoring system") | |
   | 2025 | `onlyheart-2025`, `multidim-2025` | |
 
+  No reviews were posted between 2023-05-02 and 05-20; the owner revamped the marks around 2023-05-15 (addendum in "Tamdhu times two").
   The scoring-explanation posts (2023-05-23, 2023-09-14, 2023-10-12, 2024-08-11) are the
   sources of truth for these. `❤️ Personal Favourite` → add `heart: yes`.
   **`stoplight-2024` fields** (2024-08 – 2025-06 at least): `deliciousness`, `fun_factor`, `value`
@@ -534,11 +546,25 @@ Variant of §3.2 a few weeks later:
 | 2026-12-31 | 2023-09-16-the-beast-of-dufftown | §3.1. mortlach-14, -10-hl (❓), -12-hb, -22-spsp (❤️). Two without a grade. |
 | 2026-12-31 | 2023-10-12-revising-scoring-again-whod-have-thought | Perspective, no reviews. |
 | 2026-12-31 | (the 11 above) | All `categorical-2023`. Ported without subagents, by script; every bottle with a WB link from saved WB pages; 62 images in `r2_upload/`. |
+| 2026-12-31 | 2023-04-20-the-islay-trip-day-1-ferry-and-bruichladdich | Travel, no reviews. 3 tiled galleries, 21 images. |
+| 2026-12-31 | 2023-05-01-the-islay-trip-day-2-islay-rum-lagavulin-ardbeg-kilchoman | Travel, no reviews. 4 tiled galleries + 1 single image, 40 images. Half the headings were `h3` in the old post; all `##` now. |
+| 2026-12-31 | 2023-05-02-the-islay-trip-day-3-ardnahoe-bunnahabhain-caol-ila-laphroaig-bowmore | Travel, no reviews. 5 tiled galleries + 1 single image, 40 images. The dram tally counts on from day to day (`{: start="26"}`). |
+| 2026-12-31 | 2023-05-02-the-islay-trip-day-4-back-to-edinburgh-via-deanston | Travel, no reviews. 1 gallery, 4 images. |
+| 2026-12-31 | 2023-05-02-bowmore-straight-from-the-source | §3.7, `original-2023`. bowmore-no-1, -12, -15, -18 (batches unknown). |
+| 2026-12-31 | 2023-05-02-tamdhu-times-two | §3.7, `original-2023`. tamdhu-10-lsd, tamdhu-20-hl. New bottler `langside` (WB and the label; the post says Hunter Laing). |
+| 2026-12-31 | 2023-05-23-whos-that-whisk-mon | §3.6. glenallachie-12, glenallachie-10-eld-xmas (its WB id is a sister cask). Old WP slug `whos-that-whiskemon`. |
+| 2026-12-31 | 2023-05-23-a-starts-the-alphabet | §3.6. auchroisk-24-ed (new bottler `edition-spirits`), auchentoshan-24-noble-oak (❓), ardmore-23-eld-xmas (new producer `ardmore`; no WB link). Old WP slug `a`. |
+| 2026-12-31 | 2023-05-23-thoughts-on-how-to-score | Perspective, no reviews. |
+| 2026-12-31 | 2023-05-27-glenwood-and-link-elgin | §3.6, blind. glen-elgin-, linkwood-, deanston-13-eld-xmas (no WB links or photos). The post only reveals #1; that #2 is the Linkwood and #3 the Deanston is inferred. |
+| 2026-12-31 | (the 10 above) | `categorical-2023` unless noted. Ported without subagents, by script; every bottle with a WB link from saved WB pages; 118 images in `r2_upload/`. |
 
 ## 9. Known quirks
 
 - Placeholders whose old WP slug differs from the new filename make `fetch _posts/<file>` fail ("No old post with slug"):
   look the slug up in `status.md` and pass that instead.
+- Once ported, a post whose old slug differs loses the old URL, and `status` then finds it only by its date. If several posts share the
+  date it shows as MISSING: add it to `ALIASES` in `old_blog.py`.
+- The sheet drops the start number of ordered lists (`<ol start="10">` in the JSON). Kramdown: `{: start="10"}` on the line after the list **(?)**.
 - `status` and `wb-links` recognise a placeholder only by "will soon be ported from the old blog"; a partial port with
   another note counts as ported.
 

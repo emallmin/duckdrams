@@ -2864,6 +2864,422 @@ ben-nevis-27-twj:
       url: https://static.whiskybase.com/storage/whiskies/2/2/6580/412100-big.jpg
       source: whiskybase
 
+#--- Bowmore straight from the source
+
+bowmore-no-1:
+  production:
+    vintage: #
+    producer: bowmore
+  maturation:
+    age: #
+    cask: First Fill Bourbon
+  bottling:
+    bottler:
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: no
+    unchillfiltered: no # presumed in the old post
+    bottling_date: 2019 # check! the WB entry's batch; the sample's isn't known
+    size: 700
+  marketing:
+    series: #
+    name: No. 1
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 147189 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/4/7189/249209-big.jpg
+      source: whiskybase
+
+bowmore-12:
+  production:
+    vintage: #
+    producer: bowmore
+  maturation:
+    age: 12
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: no # presumed in the old post
+    unchillfiltered: no # presumed in the old post
+    bottling_date: 2021 # check! the WB entry's batch (15.07.2021); the sample's isn't known
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 201055 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/1055/352025-big.jpg
+      source: whiskybase
+
+bowmore-15:
+  production:
+    vintage: #
+    producer: bowmore
+  maturation:
+    age: 15
+    cask: Bourbon Barrel + Oloroso Sherry Cask Finish
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: no
+    unchillfiltered: no
+    bottling_date: 2021 # check! the WB entry's batch (01.11.2021); the sample's isn't known
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 226791 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/6791/403913-big.jpg
+      source: whiskybase
+
+bowmore-18:
+  production:
+    vintage: #
+    producer: bowmore
+  maturation:
+    age: 18
+    cask: Bourbon, Sherry
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: no
+    unchillfiltered: no # presumed in the old post
+    bottling_date: 2022 # check! the WB entry's batch (16.08.2022); the sample's isn't known
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 224099 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/4099/398763-big.jpg
+      source: whiskybase
+
+#--- Tamdhu times two
+
+tamdhu-10-lsd:
+  production:
+    vintage: 2007
+    producer: tamdhu
+  maturation:
+    age: 10
+    cask: Sherry Butt
+  bottling:
+    bottler: langside # from WB; the old post said Hunter Laing
+    batching: single-cask
+    abv: 46
+    outturn: 452
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2018
+    size: 700
+  marketing:
+    series: Hepburn's Choice
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 111447
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/1/1447/286514-big.jpg
+      source: whiskybase
+
+tamdhu-20-hl:
+  production:
+    vintage: 1998 # WB: 03.1998
+    producer: tamdhu
+  maturation:
+    age: 20
+    cask: # not on WB; the old post marks it as sherried
+  bottling:
+    bottler: hunter-laing
+    batching: single-cask # cask HL 17095
+    abv: 50
+    outturn: 231
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2018 # from WB (08.2018) and the label; the old post said 2020
+    size: 700
+  marketing:
+    series: The Old Malt Cask - 20th Anniversary
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 120423
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/2/0423/212815-big.jpg
+      source: whiskybase
+
+#--- Who’s that Whiskémon?
+
+glenallachie-12:
+  production:
+    vintage: #
+    producer: glenallachie
+  maturation:
+    age: 12
+    cask: Oloroso, PX & Virgin Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 08.06.2021
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 40 # "bought for €39,90" (early 2022) in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 204266 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/4266/357160-big.jpg
+      source: whiskybase
+
+glenallachie-10-eld-xmas:
+  production:
+    vintage: 2011 # WB (sister cask): 20.04.2011
+    producer: glenallachie
+  maturation:
+    age: 10
+    cask: Sherry Butt # from WB (sister cask)
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 900222
+    abv: 60.7 # calendar sample; WB (sister cask): 59.7
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 225917 # not this calendar sample: the sister cask the old post links to
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+#--- “A” starts the alphabet
+
+auchroisk-24-ed:
+  production:
+    vintage: 1994
+    producer: auchroisk
+  maturation:
+    age: 24
+    cask: Refill Hogshead
+  bottling:
+    bottler: edition-spirits # from WB; the old post said Douglas Laing
+    batching: single-cask # cask HL 15396
+    abv: 48.3
+    outturn: 275
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2018
+    size: 700
+  marketing:
+    series: The First Editions
+    name: #
+    released: #
+    rrp:
+      amount: 150 # "€150 in the EU" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 124153
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/2/4153/221601-big.jpg
+      source: whiskybase
+
+auchentoshan-24-noble-oak:
+  production:
+    vintage: #
+    producer: auchentoshan
+  maturation:
+    age: 24
+    cask: Ex-Bourbon and Oloroso Sherry # WB: ExBc and Oloroso Sherry
+  bottling:
+    bottler:
+    batching: #
+    abv: 50.3
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2015
+    size: 700
+  marketing:
+    series: # travel retail exclusive
+    name: Noble Oak
+    released: #
+    rrp:
+      amount: 200 # "€200 bottle price" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 72484
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/7/2/484/116827-big.jpg
+      source: whiskybase
+
+ardmore-23-eld-xmas:
+  production:
+    vintage: 1998
+    producer: ardmore
+  maturation:
+    age: 23
+    cask: #
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 750784
+    abv: 47.9
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+#--- Glenwood and Link Elgin
+
+glen-elgin-13-eld-xmas:
+  production:
+    vintage: 2008
+    producer: glen-elgin
+  maturation:
+    age: 13
+    cask: # the old post guesses ex-bourbon from the colour
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 803873
+    abv: 52.4
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+linkwood-13-eld-xmas:
+  production:
+    vintage: 2008
+    producer: linkwood
+  maturation:
+    age: 13
+    cask: # the old post guesses ex-bourbon from the colour
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 804632
+    abv: 55.4
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+deanston-13-eld-xmas:
+  production:
+    vintage: 2008
+    producer: deanston
+  maturation:
+    age: 13
+    cask: # the old post guesses ex-bourbon from the colour
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 182
+    abv: 56.8
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
 #--- Craigellachie x2
 
 craigellachie-13-2022:

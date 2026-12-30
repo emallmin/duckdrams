@@ -246,6 +246,18 @@ deanston:
   class: Single Malt
   peated: no
 
+ardmore:
+  name: "Ardmore"
+  kind: distillery
+  status: Active
+  region: Speyside # the owner's choice (2026-12-31)
+  country: Scotland
+  category: Scotch Whisky
+  class: Single Malt
+  peated: yes
+  owner: Suntory Global Spirits # check!
+  founded: 1898 # check!
+
 macduff:
   name: "Macduff"
   kind: distillery

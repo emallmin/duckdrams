@@ -2716,6 +2716,366 @@ ardbeg-9-gm:
       system: "three-tier-2026"
       score: ⁎
 
+#--- Bowmore straight from the source
+
+bowmore-no-1:
+  bottle: bowmore-no-1
+  date: 2023-05-02
+  post: bowmore-straight-from-the-source
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "25ml sample collected at the distillery"
+    blind: no
+  review:
+    intro: >
+      I will start with No 1. Since the sample is so small, I’ll have all of it straight away before proceeding to the next whiskies.
+    nosing: >
+      The nose offers very gentle peat, allowing space for fruity notes of banana chips and papaya to shine through, as well as vanilla and milk chocolate; certainly a coastal, sea spray character is there too. Unfortunately there is a distinctive barley note (not of malt but of fresh barley on the malting floor) whose strong presence is rather inelegant, albeit not unpleasant.
+    sipping: >
+      The mouthfeel is a letdown in its thinness; flavours lack intensity; especially shy are the fruits promised by the nose. The flavour grows a few seconds in, when the light peat and soft wood tannins enter the scene and lead the way into an unremarkable finish.
+    comments: >
+      A rather lacklustre whisky on the whole, although the nose has its merits.
+    grade:
+      system: "original-2023"
+      score: "✔️/💤"
+
+bowmore-12:
+  bottle: bowmore-12
+  date: 2023-05-02
+  post: bowmore-straight-from-the-source
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "25ml sample collected at the distillery, from a 3-dram pack (12, 15, 18yo) for £13"
+    blind: no
+  review:
+    intro: >
+      Now onto the core range.
+    nosing: >
+      There’s honey and toffee. I suspect there might be sherry involved here as I’m picking up some orange and Christmas spices – but it ain’t no bomb. Again, gentle smoke but more presence of a vegetal peat than the No 1.
+    sipping: >
+      The palate is a lot peatier too, although not heavy by Islay standards. The mouthfeel is not as thin as No 1., but nor is it satisfyingly dense. The taste is a little salty, has some sweetness, but more engagement comes from the bitterness which works well with the peat.
+    comments: >
+      I struggle to pick out any very particular flavours, and the overall impression is rather generic to me.
+    grade:
+      system: "original-2023"
+      score: "✔️"
+
+bowmore-15:
+  bottle: bowmore-15
+  date: 2023-05-02
+  post: bowmore-straight-from-the-source
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "25ml sample collected at the distillery, from a 3-dram pack (12, 15, 18yo) for £13"
+    blind: no
+  review:
+    intro: >
+      The 15 is darker in colour. To what extent this betrays sherry/wine casks or E150 remains to be discovered…
+    nosing: >
+      Butter! There is likely much more sherry here. Actually, I’ll be damned if there isn’t some port or wine casks in here too. There’s also a briney note here that was missing in the 12 until just now that I went back looking for it…
+    sipping: >
+      The texture is denser than the 12; oilier, and also helped by more sweetness, but the latter feels a bit more “sweetened” than naturally sweet, in a sense. The peat is at a comparable level to the 12, but it and the winey flavours stay on for a longer finish.
+    comments: >
+      Overall quite nice, if a tad generic.
+    grade:
+      system: "original-2023"
+      score: "🍷/✔️"
+
+bowmore-18:
+  bottle: bowmore-18
+  date: 2023-05-02
+  post: bowmore-straight-from-the-source
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "25ml sample collected at the distillery, from a 3-dram pack (12, 15, 18yo) for £13"
+    blind: no
+  review:
+    intro: >
+      And for the pièce de résistance, the 18yo:
+    nosing: >
+      Well, well, more sherry – who would have thought? I’d venture to guess PX. On the nose, the peat has all but disappeared (but perhaps it’s me becoming fatigued.) For the first time I sense leather and dusty books, as one might expect from this more venerable age statement. There’s some fresher, juicy orange too.
+    sipping: >
+      Finally, the mouthfeel is convincing: thick and silky. There is a lot more umami to the taste, while the sweetness stays moderate. The flavours arrive immediately, and stay on long enough. It’s got a somewhat generic leather-toffee-peat triad going on that lacks a bit of originality or identity, but I’m asking for too much here.
+    comments: >
+      Overall, this whisky delivers a full experience, although not an exceedingly distinctive one.
+    grade:
+      system: "original-2023"
+      score: "⚖️🍷/✔️"
+
+#--- Tamdhu times two
+
+tamdhu-10-lsd:
+  bottle: tamdhu-10-lsd
+  date: 2023-05-02
+  post: tamdhu-times-two
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "Takeaway dram from the Ardnahoe distillery bar for £3.50"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      First impression on the nose is predominantly fruity and floral, quite fresh. Citrus (mandarin) and peach. The floral aspect grows with time in the glass, becoming almost soapy.
+    sipping: >
+      The texture is light, the tastes (slightly sweet and bitter) are well-enough balanced, but where are the flavours? I get some hint of melon, but there’s not much going on here.
+    comments: >
+      A shame, as with a bit more flavour this could’ve been quite decent.
+    grade:
+      system: "original-2023"
+      score: "✔️ (okay)"
+      qualities: "🎖️ (integrity bottling) 💤 (boring)"
+      wb_score: 80
+
+tamdhu-20-hl:
+  bottle: tamdhu-20-hl
+  date: 2023-05-02
+  post: tamdhu-times-two
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "Takeaway dram from the Ardnahoe distillery bar for £5"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Indeed, waxy! Orange zest, pancakes and syrup, prunes, vanilla and oak. Some leather and dust in there too. Elegant, well-aged sherry profile that doesn’t shove a Christmas cake down your throat. With water and time in the glass there is definitely a pineapple note appearing.
+    sipping: >
+      Oily mouthfeel, with umami, sweetness, and bitterness in perfect balance. The alcohol is a bit much neat, but some water rounds it off. Long, satisfying finish.
+    comments: >
+      Overall, very subtle and elegant. If I had to hold something against it, it would be a lack of distinctiveness, but that is easily forgiven.
+    grade:
+      system: "original-2023"
+      score: "⭐ (great)"
+      qualities: "🧠 (mature complexity) 🎖️ (integrity bottling) 🍷 (sherried)"
+      wb_score: 88
+
+#--- Who’s that Whiskémon?
+
+glenallachie-12:
+  bottle: glenallachie-12
+  date: 2023-05-23
+  post: whos-that-whisk-mon
+  market_context:
+    availability: "€45 – 50 in Germany (I paid €39,90 in early 2022)"
+    estimated_price:
+      amount: 45
+      currency: EUR
+  sample_context:
+    desc: "70cl bottle bought for €39,90"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      A sherried nose: cinnamon, vanilla, clove, milk chocolate, baked apples, dark bread loaf, hazelnut, autumn leaves. Also some banana. Against these richer aromas, citric freshness.
+    sipping: >
+      On the palate, the tastes are bitter and sour foremost, some drying oakiness, and just a touch of salty and sweet. The flavours are consistent with the nose, and vibrant. Once the finish overcomes the acidity, it leaves a pleasant trail of gooseberry, chocolate and very mild tobacco.
+    comments: >
+      A competent whisky, that is definitely not bland, but nor does it wow or woo me. I suspect the bitter-sour taste will be perceived as either invigorating or too tart, depending on the drinker and their expectations from a sherried Speysider. Personally, I lean towards the first camp.
+    grade:
+      system: "categorical-2023"
+      score: "⭐Notable Quality"
+
+glenallachie-10-eld-xmas:
+  bottle: glenallachie-10-eld-xmas
+  date: 2023-05-23
+  post: whos-that-whisk-mon
+  market_context:
+    availability: "Only in whisky calendar. €59,90 for a bottle from a similar cask (Germany)"
+    estimated_price:
+      amount: 60
+      currency: EUR
+  sample_context:
+    desc: "3cl sample from advent calendar"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The nose goes along the lines of the 12yo, but is more closed and boozy at the feisty 60.7% (we are going to need some water here, eventually). The chocolate note is now 85% cocoa.
+    sipping: >
+      Let’s taste it neat. Intense! Cherries and coffee. There is an oily, buttery aspect to both mouthfeel and flavour that is not present in the 12yo. This lingers long in the finish, and with time in the glass, appears also on the nose. A dollop of water takes the edge off the booze. A very faint smoky note is then to be found, probably from the inside charring of the cask.
+    comments: >
+      The unctuous, oily character adds a dimension over the 12yo that I think complements the other tastes well. This, ultimately, wins me over, although some of the nose’s subtlety gets lost in the increased ABV. To be truly memorable, I would like to see something a little unexpected flavour-wise, that is not so clearly sherry-derived. For those who sigh over ‘modern’ sherry drams, this one will not be a hit.
+    grade:
+      system: "categorical-2023"
+      score: "⭐Notable Quality"
+
+#--- “A” starts the alphabet
+
+auchroisk-24-ed:
+  bottle: auchroisk-24-ed
+  date: 2023-05-23
+  post: a-starts-the-alphabet
+  market_context:
+    availability: "€150 in the EU"
+    estimated_price:
+      amount: 150
+      currency: EUR
+  sample_context:
+    desc: "25ml sample bottle for £7,50"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The nose is fresh and crisp: green apples and lemon. White wine, cantaloup melon, cake icing, ever so slightly chlorine.
+    sipping: >
+      On the palate: dry, bitter, wood-spicy, with a puff of smoke (not peat), tonic water and some herbal notes (going back to the nose I now detect some heather). The finish lingers long, and returns more to the fruity promise of the nose.
+    comments: >
+      On the whole a bit of a letdown. The nose is good, but not fantastic, and the palate quite austere and not really conveying a compelling idea of what it wants to achieve. For a 24 year maturation I expect so much more.<br><br>One can still buy this bottle for €150 in the EU, which I believe is about what it would’ve cost at launch. Just don’t. <em>Next!</em>
+    grade:
+      system: "categorical-2023"
+      score: "✔️Decent"
+
+auchentoshan-24-noble-oak:
+  bottle: auchentoshan-24-noble-oak
+  date: 2023-05-23
+  post: a-starts-the-alphabet
+  market_context:
+    availability: "€200"
+    estimated_price:
+      amount: 200
+      currency: EUR
+  sample_context:
+    desc: "2cl sample bottle for €7,90"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The nose is shy. Gentle sherry, some orange and peach, cardamom buns, oak.
+    sipping: >
+      The flavour is grassy, cardboardy, and ‘flat’; slightly bitter in taste. Something is amiss! The finish is the most convincing aspect, generic but clean and with apricot.
+    comments: >
+      I do believe we have a sample bottle that has been spoilt. Indeed, it might have been filled as long as 8 years ago. The screw top looked well sealed, but I cannot know how it was stored.<br><br>A right shame, because looking at the reviews online this should’ve been a fine bottle. (Well, for the €200 bottle price anything else would be outrageous.)
+    grade:
+      system: "categorical-2023"
+      score: "❓Inconclusive"
+
+ardmore-23-eld-xmas:
+  bottle: ardmore-23-eld-xmas
+  date: 2023-05-23
+  post: a-starts-the-alphabet
+  market_context:
+    availability: "Only in whisky calendar. Around €200 for bottles from presumable sister casks (Germany)"
+    estimated_price:
+      amount: 200
+      currency: EUR
+  sample_context:
+    desc: "3cl sample bottle from advent calendar"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Light peat on the nose, as a backdrop for tropical fruit, candy cane, vanilla, mineral, and pickled meat.
+    sipping: >
+      The peat is heavier on the palate, and a tad ‘dirty’. Otherwise flavours go along the lines of the nose. Nice smoke and sweetness in the finish; a bit of rubber as I return to the nose one last time.
+    comments: >
+      This is a well-rounded whisky, although the peat profile doesn’t entirely speak to my preferences.<br><br>This was yet another sample from the advent calendar, so no full bottle from this particular cask was released. But bottles from presumable sister casks sell at German retailers for around €200. Yikes!
+    grade:
+      system: "categorical-2023"
+      score: "⭐Notable Quality"
+
+#--- Glenwood and Link Elgin
+
+glen-elgin-13-eld-xmas:
+  bottle: glen-elgin-13-eld-xmas
+  date: 2023-05-27
+  post: glenwood-and-link-elgin
+  market_context:
+    availability: "Only in whisky calendar"
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "Sample from the Single Malts of Scotland advent calendar"
+    blind: yes
+  review:
+    intro: >
+      Blind Tasting Sample #1
+    nosing: >
+      Green apple and pear, somewhat floral; very crisp and fresh. Some green grass and fresh cream.
+    sipping: >
+      Palate is again fruity, just a little sweet. The finish is not long or complex but clean.
+    comments:
+      before_reveal: >
+        A great clean, fruit-forward summer dram. Not the best in its class, but nonetheless very good.
+    grade:
+      system: "categorical-2023"
+      score: "⭐Quality Dram"
+
+linkwood-13-eld-xmas:
+  bottle: linkwood-13-eld-xmas
+  date: 2023-05-27
+  post: glenwood-and-link-elgin
+  market_context:
+    availability: "Only in whisky calendar"
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "Sample from the Single Malts of Scotland advent calendar"
+    blind: yes
+  review:
+    intro: >
+      Blind Tasting Sample #2
+    nosing: >
+      Fresh and minerally, like a dry white wine; a bit ‘musty’ or perfumed. Perhaps some apple and pear too, but much less fruity than #1.
+    sipping: >
+      Dry and bitter, with a musty (almost sulphurous) and ‘heavy’ flavour profile.
+    comments:
+      before_reveal: >
+        A quality dram, but I would like something a little more distinct, flavour-wise.
+    grade:
+      system: "categorical-2023"
+      score: "⭐Quality Dram"
+
+deanston-13-eld-xmas:
+  bottle: deanston-13-eld-xmas
+  date: 2023-05-27
+  post: glenwood-and-link-elgin
+  market_context:
+    availability: "Only in whisky calendar"
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "Sample from the Single Malts of Scotland advent calendar"
+    blind: yes
+  review:
+    intro: >
+      Blind Tasting Sample #3
+    nosing: >
+      Nothing… this one is very closed neat. After a while I pick out malt, honey, perhaps semi-ripe mangoes, crystallized ginger, grapefruit, vanilla — but I’m trying hard here.
+    sipping: >
+      On the palate it’s fat and malty, bitter, with a slight “smoketrail” in the finish (not peaty, though).
+    comments:
+      before_reveal: >
+        A bit closed; nothing off, but again I’d like something a little more distinct. Still, this is a competent dram.
+    grade:
+      system: "categorical-2023"
+      score: "⭐Quality Dram"
+
 #--- Craigellachie x2
 
 craigellachie-13-2022:
@@ -3132,9 +3492,9 @@ ledaig-17-eld-xmas:
   review:
     intro: >
       In all honesty, palate fatigue is setting in, hastened by the peat in these Ledaigs, but I can do a side by side comparison with the 2005 to pick out some notes by contrast.
-    nosing: >
+    nosing:
+    sipping: >
       They are indeed very similar, but perhaps this one is slightly more rounded and gives more of an impression of tropical fruit. The seaweed is not so prominent anymore.
-    sipping:
     comments: >
       Again it’s very good, but personally a bit unexciting. While I do like my bourbon casks in general, perhaps a little sherry would help spice things up here in peat land?
     grade:
