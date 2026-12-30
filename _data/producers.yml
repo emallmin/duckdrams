@@ -145,6 +145,21 @@ balmenach:
   owner: "Inver House Distillers"
   founded: 1824
 
+knockdhu:
+  name: "Knockdhu"
+  kind: distillery
+  status: "Active"
+  region: "Speyside"
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Single Malt"
+  peated: no
+
+ancnoc:
+  name: "AnCnoc"
+  kind: line # Knockdhu's single malt brand
+  parent: knockdhu
+
 glen-elgin:
   name: "Glen Elgin"
   kind: distillery
@@ -1044,6 +1059,27 @@ mossburn-blended-malt:
   category: "Scotch Whisky"
   class: "Blended Malt"
 
+hunter-laing-blended-malt:
+  name: "Blended Malt"
+  kind: blender
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Blended Malt"
+
+north-star-blended-malt:
+  name: "Blended Malt"
+  kind: blender
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Blended Malt"
+
+hart-brothers-blended-malt:
+  name: "Blended Malt"
+  kind: blender
+  country: "Scotland"
+  category: "Scotch Whisky"
+  class: "Blended Malt"
+
 spheric-blended-malt:
   name: "Blended Malt"
   kind: blender
@@ -1589,6 +1625,15 @@ teerenpeli:
   country: Finland
   category: World Whisky
 
+kyro:
+  name: "Kyrö"
+  kind: distillery
+  status: "Active"
+  country: Finland
+  category: World Whisky
+  class: Malt Rye Whisky
+  peated: # no peat, but some bottlings use alder-smoked malt
+
 smogen:
   name: Smögen
   kind: distillery
@@ -1858,3 +1903,10 @@ home-experiment-blended-malt:
   country: Scotland
   category: Scotch Whisky
   class: Blended Malt
+
+home-experiment-blended-grain:
+  name: "Emil's experiment"
+  kind: blender
+  country: Scotland
+  category: Scotch Whisky
+  class: Blended Grain

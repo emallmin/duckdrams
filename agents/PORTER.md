@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-30 (14 posts, 2024-01-12 to 2024-04-21; every 2024 post is now ported).
+Last updated: 2026-12-30 (14 posts, 2023-10-13 to 2023-12-19; everything after 2023-10-12 is now ported).
 `agents/port_cache/` is git-ignored scratch space, regenerable except `wb_html/` (saved by hand by the owner: never delete).
 
 ---
@@ -500,6 +500,21 @@ Variant of §3.2 a few weeks later:
 | 2026-12-30 | 2024-04-21-glen-keith-im-vergleich | glen-keith-26-bwh, glen-keith-24-ca. |
 | 2026-12-30 | 2024-04-21-missing-number-36 | blended-malt-44-spsp. New producer `spheric-blended-malt`. |
 | 2026-12-30 | (the 14 above) | Ported without subagents, by script; every bottle with a WB link from saved WB pages; 17 images in `r2_upload/`. |
+| 2026-12-30 | 2023-10-13-whisky-from-the-1940s | glen-grant-21-gm (the post names no bottler; WB and the label: Gordon & MacPhail, licensed). The 1940s are the seller's claim, so `vintage` is empty. |
+| 2026-12-30 | 2023-10-14-catching-up-with-the-bunnas-12-18-25yo | bunnahabhain-12 ("⭐ Great value & Iconic"), -18, -25 (❤️), all official. |
+| 2026-12-30 | 2023-10-14-cigar-malt | Experiment/Perspective, no reviews. |
+| 2026-12-30 | 2023-10-20-bunnagain | bunnahabhain-12-eld-xmas (not on WB; header photo doubles as bottle photo; vintage from the old review index), bunnahabhain-18-ch. |
+| 2026-12-30 | 2023-10-21-tamdhu-times-two-ii | tamdhu-15, tamdhu-34-dl. |
+| 2026-12-30 | 2023-11-10-b-whiskies | ben-bracken-28, mr-bonds-choice-25-whdr, both `undisclosed-speyside`. New bottler `wallace-young` (`old_blog.py` had mapped its WB code W&Y to `wemyss`). |
+| 2026-12-30 | 2023-11-25-blended-malts-in-a-paris-airbnb | blended-malt-17-hb (no grade in the post), supersonic-mach-3-nss, islay-journey-hl. New producers `hart-brothers-`, `north-star-`, `hunter-laing-blended-malt`; bottler `hart-brothers`. |
+| 2026-12-30 | 2023-11-28-kyr | 4 Kyrö ryes; kyro-choice has no WB link or photo. New producer `kyro`. Old WP slug `kyro`. |
+| 2026-12-30 | 2023-12-09-cnoc-cnoc | ancnoc-12, -24. New producer `knockdhu` + line `ancnoc`. |
+| 2026-12-30 | 2023-12-10-100-celebration-with-my-friend-ben-n | ben-nevis-22-tbwc, -29-gs (❤️), -20-lt, -26-mb (❤️). New bottler `glenscoma`. The sheet drops strikethrough (`<s>`): check the raw JSON when a sentence has a doubled word. |
+| 2026-12-30 | 2023-12-15-cambus-comeback-and-a-grain-surprise | cambus-30-sv (one of three possible SV bottlings, so no WB id or ABV), cambus-34-ac, blended-grain-1-emil (the owner's vatting; new producer `home-experiment-blended-grain`). |
+| 2026-12-30 | 2023-12-16-the-first-of-first-impressions | jura-30-dr (❤️). |
+| 2026-12-30 | 2023-12-17-catching-up-with-the-calendar-blindly | Blind. maltman-45, benrinnes-22-cm (❤️). |
+| 2026-12-30 | 2023-12-19-second-first-impression | Second review (`tobermory-24-spst-2023`) of the existing bottle `tobermory-24-spst`. |
+| 2026-12-30 | (the 14 above) | §3.1 format; from 2023-12-15 with ⚡Experience / 💡Thoughts and the grade shown as an image (`icon_we` = W&E, `icon_weheart` = + ❤️, `icon_westar` = + ⭐). All `categorical-2023-10`. Ported without subagents, by script; every bottle with a WB link from saved WB pages; 21 images in `r2_upload/`. |
 
 ## 9. Known quirks
 

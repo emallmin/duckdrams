@@ -429,3 +429,21 @@ darroze: # armagnac house; the estate is the producer
   name: Darroze
   kind: bottler
   country: France
+
+wallace-young:
+  name: Wallace & Young Distillers Co.
+  wb_code: "W&Y"
+  kind: bottler
+  country: UK # check! not on the WB page
+
+hart-brothers:
+  name: Hart Brothers
+  wb_code: HB
+  kind: bottler
+  country: UK # check! not on the WB page
+
+glenscoma:
+  name: Glenscoma # the old post calls it SCOMA, the shop behind the label
+  wb_code: Gs
+  kind: bottler
+  country: Germany # check! not on the WB page
