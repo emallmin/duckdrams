@@ -1851,3 +1851,10 @@ home-experiment-spirit-drink:
   country: null
   category: Other
   class: Spirit Drink
+
+home-experiment-blended-malt:
+  name: "Emil's experiment"
+  kind: blender
+  country: Scotland
+  category: Scotch Whisky
+  class: Blended Malt

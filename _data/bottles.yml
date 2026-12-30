@@ -7978,7 +7978,7 @@ caol-ila-19-fc:
 baby-blend-1-emil:
   production:
     vintage: #
-    producer: home-experiment-spirit-drink
+    producer: home-experiment-blended-malt
     peated: yes # ~40% peated components
   maturation:
     age: # NAS: several components have no age (youngest stated: 4)
