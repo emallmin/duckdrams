@@ -126,6 +126,8 @@ def review_string(review_id):
     if bottler:
         html += f" <em>{bottler['name']}</em>"
     html += "</a>"
+    if (r.get("sample_context") or {}).get("blind"):
+        html += '<span title="Blind tasting"> ◼️</span>'
     if system == "three-tier-2026":
         score = r["review"]["grade"]["score"]
         if score in ["⁎","⁎⁎","⁎⁎⁎"]:
@@ -169,6 +171,11 @@ def group_name_of(review_id):
     if producer.get("kind") in ("line", "blender-line"):
         producer = producers.get(producer.get("parent")) or producer
     return producer["name"] or ""
+
+def is_line(review_id):
+    """True for lines and blender-lines, which are listed after the parent's own reviews."""
+    producer = producers[bottles[reviews[review_id]["bottle"]]["production"]["producer"]]
+    return producer.get("kind") in ("line", "blender-line")
 
 def category_path_of(review_id):
     c, cl, country, region = resolve_cccr(review_id)
@@ -222,6 +229,7 @@ def build_table():
             "review_id": review_id,
             "category_path": cat_path,
             "group": group_name_of(review_id),
+            "is_line": is_line(review_id),
             "has_distillery": dist_name is not None,
             "age": age,
             "age_sort_key": (0, None) if age is None else (1, age),
@@ -240,14 +248,16 @@ def sort_reviews(df):
         by=[
             "has_distillery",
             "group",
+            "is_line",        # the distillery's own reviews first, then line by line
+            "producer_name",
             "age_sort_key",
             "display"
         ],
-        ascending=[False, True, True, True]
+        ascending=[False, True, True, True, True, True]
     )
 
 # --------------------------------------------------------------------
-# Rendering with spacing between distilleries
+# Rendering with spacing between distilleries and their lines
 # --------------------------------------------------------------------
 
 def render_group(df):

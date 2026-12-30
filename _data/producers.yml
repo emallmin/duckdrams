@@ -914,6 +914,13 @@ dornoch:
   peated: no
   status: active
 
+dornoch-new-make:
+  name: "Dornoch"
+  kind: line
+  parent: dornoch
+  category: "Other"
+  class: "Spirit Drink" # new make isn't whisky
+  style: "New make"
 
 glen-garioch:
   name: Glen Garioch

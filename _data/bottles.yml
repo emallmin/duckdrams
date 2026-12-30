@@ -2864,6 +2864,602 @@ ben-nevis-27-twj:
       url: https://static.whiskybase.com/storage/whiskies/2/2/6580/412100-big.jpg
       source: whiskybase
 
+#--- Craigellachie x2
+
+craigellachie-13-2022:
+  production:
+    vintage: #
+    producer: craigellachie
+  maturation:
+    age: 13
+    cask: Ex bourbon + sherry, 1st fill sherry + bourbon
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: # WB: No. 04-6137
+    name: #
+    released: #
+    rrp:
+      amount: 40 # "around €40" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 228151
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/8151/406583-big.jpg
+      source: whiskybase
+
+craigellachie-10-eld-xmas:
+  production:
+    vintage: 2011
+    producer: craigellachie
+  maturation:
+    age: 10
+    cask: Sherry Butt # from WB233863, see below
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 90093 in the old post; probably cask 900093, i.e. craigellachie-10-eld (WB233863, bottled at 60.0%)
+    abv: 61.1
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+#--- Dea(n)ston
+
+deanston-23-hl:
+  production:
+    vintage: 1996 # WB: 01.1996
+    producer: deanston
+  maturation:
+    age: 23
+    cask: Refill Hogshead
+  bottling:
+    bottler: hunter-laing
+    batching: single-cask # cask HL 15954
+    abv: 50
+    outturn: 322
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2019 # WB: 10.2019
+    size: 700
+  marketing:
+    series: The Old Malt Cask
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 149062
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/4/9062/273621-big.jpg
+      source: whiskybase
+
+#--- More ‘bow
+
+bowmore-25-distillers-anthology-01:
+  production:
+    vintage: 1996
+    producer: bowmore
+  maturation:
+    age: 25
+    cask: Oloroso Sherry
+  bottling:
+    bottler:
+    batching: #
+    abv: 50.2
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 700 # check!
+  marketing:
+    series: # distillery exclusive
+    name: Distiller’s Anthology 01
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: # check! the old post has no WB link
+    image:
+      url: https://files.emilmallmin.com/bowmore-25-distillers-anthology-01.jpeg
+      source: self
+
+#--- Glencadam ’91 & ’94
+
+glencadam-27-gm:
+  production:
+    vintage: 1994 # WB: 03.10.1994
+    producer: glencadam
+  maturation:
+    age: 27
+    cask: Refill American Hogshead
+  bottling:
+    bottler: gordon-macphail
+    batching: single-cask # cask 4016
+    abv: 49.9
+    outturn: 159
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 16.11.2021
+    size: 700
+  marketing:
+    series: Connoisseurs Choice - Cask Strength
+    name: #
+    released: #
+    rrp:
+      amount: 260 # "€260" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 206032
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/6032/376326-big.jpg
+      source: whiskybase
+
+glencadam-29-gm:
+  production:
+    vintage: 1991 # WB: 12.07.1991
+    producer: glencadam
+  maturation:
+    age: 29
+    cask: Refill Bourbon Barrel
+  bottling:
+    bottler: gordon-macphail
+    batching: single-cask # cask 3249
+    abv: 53.9
+    outturn: 181
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 13.01.2021
+    size: 700
+  marketing:
+    series: Connoisseurs Choice - Cask Strength
+    name: #
+    released: #
+    rrp:
+      amount: 300 # "€300" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 181239
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/8/1239/313411-big.jpg
+      source: whiskybase
+
+#--- Open up for the Dornochs
+
+dornoch-new-make:
+  production:
+    vintage: #
+    producer: dornoch-new-make
+  maturation:
+    age: #
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 60
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: #
+  marketing:
+    series: #
+    name: New Make Spirit
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: #
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+dornoch-4-cask-83:
+  production:
+    vintage: 2018 # WB: 13.04.2018
+    producer: dornoch
+  maturation:
+    age: 4
+    cask: First Fill Bourbon Octave
+  bottling:
+    bottler:
+    batching: single-cask # cask 83; Plumage Archer barley
+    abv: 55.32
+    outturn: 86
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022 # WB: 01.09.2022
+    size: 500
+  marketing:
+    series: #
+    name: "Cask #83"
+    released: #
+    rrp:
+      amount: 100 # "€100 / 50cl (RRP)" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 219907
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/9907/390046-big.jpg
+      source: whiskybase
+
+dornoch-5-cask-14:
+  production:
+    vintage: 2017 # WB: 26.08.2017
+    producer: dornoch
+  maturation:
+    age: 5
+    cask: First Fill Bourbon Octave
+  bottling:
+    bottler:
+    batching: single-cask # cask 14
+    abv: 58.4
+    outturn: 91
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 02.2023
+    size: 500
+  marketing:
+    series: #
+    name: "Cask #14"
+    released: #
+    rrp:
+      amount: 100 # "€100 / 50cl (RRP)" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 228158
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/8158/415432-big.jpg
+      source: whiskybase
+
+#--- An empire lost
+
+imperial-25-eld-xmas:
+  production:
+    vintage: 1997
+    producer: imperial
+  maturation:
+    age: 25
+    cask: #
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask ref. 203
+    abv: 51.1
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: # "No WhiskyBase entry" in the old post
+    image:
+      url: https://files.emilmallmin.com/imperial-25-eld-xmas.png
+      source: self
+
+#--- Dr. Tobermory and Mr. Ledaig
+
+tobermory-12:
+  production:
+    vintage: #
+    producer: tobermory
+  maturation:
+    age: 12
+    cask: 1st Fill ex-Bourbon & Virgin Oak
+  bottling:
+    bottler:
+    batching: #
+    abv: 46.3
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 02.09.2021
+    size: 700 # reviewed from a miniature
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 45 # "€45" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 202638 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/2638/354562-big.jpg
+      source: whiskybase
+
+tobermory-21-mom:
+  production:
+    vintage: 1994
+    producer: tobermory
+  maturation:
+    age: 21
+    cask: Refill Hogshead
+  bottling:
+    bottler: master-of-malt
+    batching: single-cask
+    abv: 56.9
+    outturn: 36
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2016
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 140 # "£140 (sold out)" in the old post
+      currency: GBP
+  meta:
+    whiskybase_id: 222957
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/2957/396239-big.jpg
+      source: whiskybase
+
+tobermory-24:
+  production:
+    vintage: #
+    producer: tobermory
+  maturation:
+    age: 24
+    cask: Bourbon + González Byass Oloroso Sherry Finish
+  bottling:
+    bottler:
+    batching: #
+    abv: 52.5
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: The Hebridean Series - Expression 2
+    name: #
+    released: #
+    rrp:
+      amount: 280 # "£280 – €380" in the old post
+      currency: GBP
+  meta:
+    whiskybase_id: 207191
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/7191/389920-big.jpg
+      source: whiskybase
+
+ledaig-10:
+  production:
+    vintage: #
+    producer: ledaig
+  maturation:
+    age: 10
+    cask: Ex-Bourbon Casks
+  bottling:
+    bottler:
+    batching: #
+    abv: 46.3
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 18.02.2021
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: 45 # "€45" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 210195 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/0195/369314-big.jpg
+      source: whiskybase
+
+ledaig-16-w3:
+  production:
+    vintage: 2005
+    producer: ledaig
+  maturation:
+    age: 16
+    cask: Bourbon
+  bottling:
+    bottler: whisky3
+    batching: single-cask # cask 300330
+    abv: 54.2
+    outturn: 281
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: # WB: bottled for Flickenschild, Schlüter's Genießertreff, Whiskyhort
+    name: #
+    released: #
+    rrp:
+      amount: 155 # "€155 (Germany, 2023)" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 208276
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/8276/367375-big.jpg
+      source: whiskybase
+
+ledaig-17-eld-xmas:
+  production:
+    vintage: # WB (similar cask): 03.02.2005
+    producer: ledaig
+  maturation:
+    age: 17
+    cask: # not stated; WB (similar cask): Barrel
+  bottling:
+    bottler: elixir
+    batching: single-cask # check! cask number not known
+    abv: 53.8 # calendar sample; WB (similar cask): 54.2
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 227966 # not this calendar sample: a similar cask (cask 78, 54.2%)
+    image:
+      url: https://files.emilmallmin.com/ledaig-17-eld-xmas.png
+      source: self
+
+#--- The Beast of Dufftown
+
+mortlach-14:
+  production:
+    vintage: #
+    producer: mortlach
+  maturation:
+    age: 14
+    cask: Ex-Sherry & ex-Bourbon
+  bottling:
+    bottler:
+    batching: #
+    abv: 43.4
+    outturn: #
+    natural_color: no
+    unchillfiltered: no
+    bottling_date: 2022 # WB: 29.03.2022
+    size: 700
+  marketing:
+    series: # travel retail
+    name: Alexander's Way
+    released: #
+    rrp:
+      amount: 65 # "€65 in Germany" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 220520
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/0520/390354-big.jpg
+      source: whiskybase
+
+mortlach-10-hl:
+  production:
+    vintage: 2009
+    producer: mortlach
+  maturation:
+    age: 10
+    cask: Redwine Finish
+  bottling:
+    bottler: hunter-laing
+    batching: single-cask
+    abv: 46
+    outturn: 364
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2020
+    size: 700
+  marketing:
+    series: Hepburn's Choice
+    name: #
+    released: #
+    rrp:
+      amount: 60 # "around €60 (Germany)" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 166800
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/6/6800/284493-big.jpg
+      source: whiskybase
+
+mortlach-12-hb:
+  production:
+    vintage: 1990 # WB: 05.1990
+    producer: mortlach
+  maturation:
+    age: 12
+    cask: Sherry Cask
+  bottling:
+    bottler: hart-brothers
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2003 # WB: 01.2003
+    size: 50 # miniature; WB also lists 700 ml
+  marketing:
+    series: Finest Collection
+    name: #
+    released: #
+    rrp:
+      amount: 55 # "estimated RRP €55" in the old post
+      currency: EUR
+  meta:
+    whiskybase_id: 7704
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/7/7/04/61315-big.jpg
+      source: whiskybase
+
+mortlach-22-spsp:
+  production:
+    vintage: 1999
+    producer: mortlach
+  maturation:
+    age: 22
+    cask: Refill Hogshead
+  bottling:
+    bottler: spheric-spirits
+    batching: single-cask # cask 3874
+    abv: 54.7
+    outturn: 226
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 198324
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/9/8324/562321-big.jpg
+      source: whiskybase
+
 #--- Whisky from the 1940s
 
 glen-grant-21-gm:

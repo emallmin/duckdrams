@@ -2716,6 +2716,530 @@ ardbeg-9-gm:
       system: "three-tier-2026"
       score: ⁎
 
+#--- Craigellachie x2
+
+craigellachie-13-2022:
+  bottle: craigellachie-13-2022
+  date: 2023-05-28
+  post: craigellachie-x2
+  market_context:
+    availability: "Around €40"
+    estimated_price:
+      amount: 40
+      currency: EUR
+  sample_context:
+    desc: "Sample gifted as part of a larger whisky order"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      A fruit-forward nose (green grapes, ripe melon); some sweetness (caramel and vanilla); just a little dusty (hessian cloth, touch of white pepper).
+    sipping: >
+      The flavours are more robust: tobacco smoke, and slightly sulphurous (broiled meats). The fruits are not gone, but do not take centre stage here. The finish is more herbal.
+    comments: >
+      The combination of fruits, subtle smoke, meatiness, and herbaceousness makes for an interesting taste experience that overall works well.
+    grade:
+      system: "categorical-2023"
+      score: "⭐ Quality Dram"
+
+craigellachie-10-eld-xmas:
+  bottle: craigellachie-10-eld-xmas
+  date: 2023-05-28
+  post: craigellachie-x2
+  market_context:
+    availability: "Only in whisky calendar. A bottle would be around €60"
+    estimated_price:
+      amount: 60
+      currency: EUR
+  sample_context:
+    desc: "Sample from the SMoS 2022 advent calendar"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      A soft sherry influence on the nose (butter, wild strawberry, toffee); added water entices a fresher citrus note.
+    sipping: >
+      On the palate: full-bodied, meaty, smoky, and earthy / vegetal (notably tobacco). The taste is particularly salty, but there is also some sweetness and vegetal bitterness. Somewhat drying finish, holding on to the tobacco note.
+    comments: >
+      A robust and meaty dram, where I feel the distillate is speaking more than the sherry cask (refill?). Very decent, but the nose could be more forthcoming.
+    grade:
+      system: "categorical-2023"
+      score: "⭐ Quality Dram"
+
+#--- Dea(n)ston
+
+deanston-23-hl:
+  bottle: deanston-23-hl
+  date: 2023-06-12
+  post: dea-n-ston
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "Sample from the Ardnahoe distillery bar on Islay"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Fresh minerality, sourdough bread, dusty books and ripe fruits (juicy cantaloupe melon, banana, and pear). With time some floral impressions as well.
+    sipping: >
+      On the palate it is exceptionally oily, especially after added water which tames the feisty alcohol. The taste is salty-sweet, the flavour bready and creamy.
+    comments: >
+      A luscious dram, not flaunting its relatively high age statement.
+    grade:
+      system: "categorical-2023"
+      score: "⭐High Quality"
+
+#--- More ‘bow
+
+bowmore-25-distillers-anthology-01:
+  bottle: bowmore-25-distillers-anthology-01
+  date: 2023-06-14
+  post: more-bow
+  market_context:
+    availability: "Distillery exclusive. €700 on auction"
+    estimated_price:
+      amount: 700
+      currency: EUR
+  sample_context:
+    desc: "2cl sample for £20"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Rather complex nose: sweet peat, iodine, ripe fruits (tropical) and apple pie, leather and jute cloth.
+    sipping: >
+      On the palate, the arrival brings smoldering, earthy peat, followed by rum-raisin, fruity cigar notes, and some menthol. The long finish is akin to a nutty oloroso sherry.
+    comments: >
+      Overall quite elegant and finding good balance between peat and sherry. One I’d like to sip slowly, and just enjoy without over-analyzing — in an armchair discussing philosophy late at night?
+    grade:
+      system: "categorical-2023"
+      score: "⭐Quality Dram"
+
+#--- Glencadam ’91 & ’94
+
+glencadam-27-gm:
+  bottle: glencadam-27-gm
+  date: 2023-07-16
+  post: glencadam-91-94
+  market_context:
+    availability: "€260 (Germany, July 2023)"
+    estimated_price:
+      amount: 260
+      currency: EUR
+  sample_context:
+    desc: "4cl sample"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Lots of tropical fruits (mango, papaya), both over- and underripe; some fresh citrus and earthiness (petrichor) besides. There is a clear oak presence that gives a slightly resinous impression in conjunction with the unripe fruit notes, but not out of balance. More fleeting notes of fragrant rice, black pepper, basil, and solvent dance around.
+    sipping: >
+      The palate is quite sweet, with luscious fruits, and there is weight to the spirit; mildly pungent, even a little ashy. Some thyme and dried oregano in the early finish, but the fruits win out in the end. Adding water dulled down the tropical fruits and was not an improvement for me.
+    comments: >
+      A great dram, quite assertive with its fruits and robust spirit, yet also many delicate notes to explore. I believe enjoying a bottle over time, with some significant oxidization, might bring an elevated experience. As for this single sample, it falls a little short of being one of the more memorable in its category for me.
+    grade:
+      system: "categorical-2023"
+      score: "Quality Spirit ⭐ | Premium 💰"
+
+glencadam-29-gm:
+  bottle: glencadam-29-gm
+  date: 2023-07-16
+  post: glencadam-91-94
+  market_context:
+    availability: "€300 (Germany, July 2023)"
+    estimated_price:
+      amount: 300
+      currency: EUR
+  sample_context:
+    desc: "4cl sample"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      The close relation to the ’94 is clear, but the ripe tropical fruits are less prominent; instead, tart passion fruit, grapefruit and lemon sorbet. More presence of vanilla, even a touch of cinnamon and some green peppercorn.
+    sipping: >
+      The taste is musty, salty-sweet and full of delicious fruits, lingering in the finish.
+    comments: >
+      Also a great dram, with a tastier palate but a more restricted nose as compared to the ’94. At €300 it’s not an easy sell, however, as more memorable experiences can be had for just over half the price.
+    grade:
+      system: "categorical-2023"
+      score: "Quality Spirit ⭐ | Premium 💰"
+
+#--- Open up for the Dornochs
+
+dornoch-new-make:
+  bottle: dornoch-new-make
+  date: 2023-07-20
+  post: open-up-for-the-dornochs
+  market_context:
+    availability: #
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "3cl from my pal Andy"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Yes, this has the honied smell of new make; also citrus (pomelo, grapefruit) and other fruits (watermelon), as well as yeasty, slightly earthy notes (sourdough bread, mushroom).
+    sipping: >
+      Strong alcohol on the palate, but not too nippy despite the 60%. The taste is creamy and malty, with some sweetness in the finish.
+    comments: >
+      I’m no connoisseur of new make, but this to me is a very promising starting point on the way to whisky.
+    grade:
+      system: "categorical-2023"
+      score: # no grade given in the old post
+
+dornoch-4-cask-83:
+  bottle: dornoch-4-cask-83
+  date: 2023-07-20
+  post: open-up-for-the-dornochs
+  market_context:
+    availability: "€100 / 50cl (RRP)"
+    estimated_price:
+      amount: 100
+      currency: EUR
+  sample_context:
+    desc: "2cl from Thompson Bros. at Limburg whisky fair"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Immediate impression on the nose is sour fruits and citrus (orange) and then something dusty-dunnage-oaky-yeasty. A wax note is certainly there, and a subtle floral note as well (lavender?).
+    sipping: >
+      In the mouth the whisky is full-bodied, honied and fruity, and just a tad bitter (in a nice way). Water and time in the glass bring enhanced earthiness.
+    comments: >
+      Not all too dissimilar from a Bladnoch on the nose, with perhaps a little too much wood (could be the octave). But at 4yo it’s already substantial and enjoyable.
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+dornoch-5-cask-14:
+  bottle: dornoch-5-cask-14
+  date: 2023-07-20
+  post: open-up-for-the-dornochs
+  market_context:
+    availability: "€100 / 50cl (RRP)"
+    estimated_price:
+      amount: 100
+      currency: EUR
+  sample_context:
+    desc: "25ml bought from Hop/Scotch"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Intense nose of toasted almond, marzipan, and estery fruit notes; also oak and vanilla; Swedish punch liqueur.
+    sipping: >
+      The taste is quite drying (tannic) yet simultaneously sweet and savoury; flavours of Chinese dumplings and deep fried banana; more vanilla in the finish.
+    comments: >
+      Unusually intense nose, but perhaps a bit overexuberant. The overall impression is of a tasty but somewhat strange dram.
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+#--- An empire lost
+
+imperial-25-eld-xmas:
+  bottle: imperial-25-eld-xmas
+  date: 2023-07-22
+  post: an-empire-lost
+  market_context:
+    availability: "€350 for a bottle of comparable batch, Germany, July 2023"
+    estimated_price:
+      amount: 350
+      currency: EUR
+  sample_context:
+    desc: "Review sample: 3cl from SMoS advent calendar 2022"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Fresh fruits on the nose (crisp red apples, papaya, sour grapes, green banana), and a fine minerality and earthiness (chalk, petrichor, dunnage warehouse). There is a subtly savoury note in the background (parmesan), and a little vanilla and oak spice.
+    sipping: >
+      The palate is exceptionally juicy, with a thick texture, and ample umami; ripe tropical fruit at the fore, even some tobacco, and hint of smoke.
+    comments: >
+      This could serve as a reference for what a long ex-bourbon maturation of a Speyside whisky should strive for. I personally think the minerally aspect is what elevates and <em>completes</em> this whisky. It’s not overly complex or quirky, just well-balanced, clean, and delicious. That said, there is nothing uniquely ‘Imperial’ about this; it could just as well have been a Linkwood in my estimation.
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐ Personal Favourite ❤️"
+      heart: yes
+
+imperial-28-gm-2023:
+  bottle: imperial-28-gm
+  date: 2023-07-22
+  post: an-empire-lost
+  market_context:
+    availability: "Only in secondary market"
+    estimated_price:
+      amount: #
+      currency: #
+  sample_context:
+    desc: "Review sample: 2cl for €13 from Brühler Whiskyhaus"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Red forest fruits (strawberry, blackberry), some confectionery (toffee, cream), as well as old-age notes (dunnage warehouse, polished leather).
+    sipping: >
+      Sour cherries on the viscous palate; spicy oak, and a definite tobacco note that lingers in the finish.
+    comments: >
+      Also a successful long maturation; the sherry cask is not overbearing despite being first-fill. Nothing not to like here, and a worthy old-age bottle, but also not hitting a very special note with me.
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐"
+
+#--- Dr. Tobermory and Mr. Ledaig
+
+tobermory-12:
+  bottle: tobermory-12
+  date: 2023-09-03
+  post: dr-tobermory-and-mr-ledaig
+  market_context:
+    availability: "€45"
+    estimated_price:
+      amount: 45
+      currency: EUR
+  sample_context:
+    desc: "Official mini-bottle for €6.90"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Immediately nutty on the nose (walnuts), and oiled oak, hints of something old, dusty and decayed, leading me onto herbal (dried oregano, perhaps). At the same time, there is definitely citrus (orange) and stewed or baked fruits (apples, pears), chocolate, and dessert spices (clove, cinnamon) and vanilla. Lots to discover here.
+    sipping: >
+      The palate is well-balanced: neither very sweet nor dry, there is a robustness to the spirit, a whiff of smoke, fruity tobacco.
+    comments: >
+      I’m really pleasantly surprised. This whisky has complexity beyond its 12 years (actually, there could be older components in here) and exemplifies an ‘island’ style of nutty-herbal-fruity that recently I’m becoming attracted to. Like a good Jura, but where Jura 12 disappoints, Tobermory 12 convinces. I should buy a bottle of this! If I still like it as much next time, I’d not hesitate to call it a personal favourite.
+    grade:
+      system: "categorical-2023"
+      score: "Quality Approved ⭐"
+
+tobermory-21-mom:
+  bottle: tobermory-21-mom
+  date: 2023-09-03
+  post: dr-tobermory-and-mr-ledaig
+  market_context:
+    availability: "£140 (sold out)"
+    estimated_price:
+      amount: 140
+      currency: GBP
+  sample_context:
+    desc: "3cl sample from MoM (forgot what I paid)"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Oooh! This has some real depth to it. Fresh peaches, toasted nuts, grappa, and oaky spices (cinnamon) and soft vanilla. It gives more of a fresh fruit, perhaps even floral, impression than the 12yo, and delivers these notes delicately, in that way you’d expect from a long, slow maturation in a refill bourbon cask.
+    sipping: >
+      In the mouth it arrives gently, almost insipidly, but then blooms over the next 20 seconds, becoming robust, malty (rye bread), spicy and fruity, leading into a long finish where a little of the herbal notes from the 12yo can be sensed. The alcohol, although high, is very well integrated. After adding water, I discovered a subtle strawberry note on the nose.
+    comments: >
+      Meesa like. Strangely, this one was bottled in 2016 with an outturn of only 36 bottles! And, as far as I can tell, was sold at MoM sometime 2021-22. I wonder what happened there? Maybe some of the cask was bottled in ’16 and the rest transferred to a different cask to continue to mature. We may never know…
+    grade:
+      system: "categorical-2023"
+      score: "Quality Approved ⭐ Personal Favourite ❤️"
+      heart: yes
+
+tobermory-24:
+  bottle: tobermory-24
+  date: 2023-09-03
+  post: dr-tobermory-and-mr-ledaig
+  market_context:
+    availability: "£280 – €380"
+    estimated_price:
+      amount: 280
+      currency: GBP
+  sample_context:
+    desc: "2cl from BWH for €14.90"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Sherry notes: baking spices (cinnamon), leather, fig chutney, orange, chocolate — but it’s an elegant sherry presence, not a sherry bomb. It also has some autumnal, dusty notes that I found in the 12yo, but at the same time a kind of citrussy freshness, that combine to something almost paradoxical but wonderful.
+    sipping: >
+      On the palate it’s graceful, carrying the flavours of spices but not a spicy heat; there’s also leather and plums. I find parallels with really old Armagnac (although my experience with that is limited) but less sweet. The oak tannins are just about right.
+    comments: >
+      This, I think, could serve as a reference for a good sherry cask influence. I don’t know how long the sherry finish lasted, but it’s just about right, and I really think the oak tannins hit the sweet spot of a slight dryness that doesn’t become bitter. Bottled at an optimal age, I reckon. The sherry finish really brings a rather different character than the juicy 21yo, but it is just as successful.
+    grade:
+      system: "categorical-2023"
+      score: "Quality Approved ⭐ Personal Favourite ❤️"
+      heart: yes
+
+ledaig-10:
+  bottle: ledaig-10
+  date: 2023-09-03
+  post: dr-tobermory-and-mr-ledaig
+  market_context:
+    availability: "€45"
+    estimated_price:
+      amount: 45
+      currency: EUR
+  sample_context:
+    desc: "4cl from HomeOfMalts for €6.99"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      A coastal freshness (hot stones, green seaweed), dried citrus peels and apple juice. And, of course, peat—a soft and sweet peat that blends into caramel and vanilla.
+    sipping: >
+      The palate is consistent with the nose, bringing a warm, earthy peat with fresh seaweed. It’s on the sweeter side, with notes of toffee and banana. Lingering smoke and banana bread in the finish.
+    comments: >
+      This is a really good peaty whisky. But is it as good as Port Charlotte 10? I shall have to do a side by side someday soon! I think the sweetness is not perfectly balanced for me. It feels a little sugary, rather than carried by honey or fruit, for example. I’m perhaps being picky or palate fatigued here, though.
+    grade:
+      system: "categorical-2023"
+      score: "Quality Approved ⭐"
+
+ledaig-16-w3:
+  bottle: ledaig-16-w3
+  date: 2023-09-03
+  post: dr-tobermory-and-mr-ledaig
+  market_context:
+    availability: "€155 (Germany, 2023)"
+    estimated_price:
+      amount: 155
+      currency: EUR
+  sample_context:
+    desc: "4cl sample for €11.90 from Flickenschild"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      For the nose, the tasting notes from the 10yo would not be wrong here, but there is more integration, and more stone fruits (nectarine).
+    sipping: >
+      The spirit has good viscosity, and even minutes after adding water one can see the ripples of it trying to mix in. The peat has more power on the palate than the 10yo; there is also buttery pastry and plenty of vanilla sweetness. Naturally, some ashiness in the finish, accompanied by yellow fruits.
+    comments: >
+      This is really good, with no particular flaws, but if I were to nit-pick I’m maybe missing some surprising elements that make this expression stand out from other quality peat offerings. It is perhaps the case that the peat masks those subtle nuances that I appreciate so much in delicate unpeated whiskies.
+    grade:
+      system: "categorical-2023"
+      score: "Quality Approved ⭐"
+
+ledaig-17-eld-xmas:
+  bottle: ledaig-17-eld-xmas
+  date: 2023-09-03
+  post: dr-tobermory-and-mr-ledaig
+  market_context:
+    availability: "€170 for similar bottling"
+    estimated_price:
+      amount: 170
+      currency: EUR
+  sample_context:
+    desc: "3cl from whisky calendar"
+    blind: no
+  review:
+    intro: >
+      In all honesty, palate fatigue is setting in, hastened by the peat in these Ledaigs, but I can do a side by side comparison with the 2005 to pick out some notes by contrast.
+    nosing: >
+      They are indeed very similar, but perhaps this one is slightly more rounded and gives more of an impression of tropical fruit. The seaweed is not so prominent anymore.
+    sipping:
+    comments: >
+      Again it’s very good, but personally a bit unexciting. While I do like my bourbon casks in general, perhaps a little sherry would help spice things up here in peat land?
+    grade:
+      system: "categorical-2023"
+      score: "Quality Approved ⭐"
+
+#--- The Beast of Dufftown
+
+mortlach-14:
+  bottle: mortlach-14
+  date: 2023-09-16
+  post: the-beast-of-dufftown
+  market_context:
+    availability: "€65 in Germany, or comparable price in global travel retail"
+    estimated_price:
+      amount: 65
+      currency: EUR
+  sample_context:
+    desc: "From friend’s bottle"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Very zesty (orange peel, trocadero), and with some toasted almonds, crème brûlée, and a cinnamon dusting. That is to say, rather generically sherried profile, but with an extra zestiness.
+    sipping: >
+      The palate is flavourful, quite sweet, but a little thin. The particular gooseberry note I often find in the finish of sherried whisky is there.
+    comments: >
+      Not in any way bad, and a step up from what I imagine most casual whisky drinkers imbibe. Yet, it is rather generic for the experienced palate and lacks the meaty character I was hoping for, but had also not expected to find in this bottling given online complaints about modern Mortlach. As such it is a bit disappointing, and falls short of a star.
+    grade:
+      system: "categorical-2023"
+      score: # deliberately none: "falls short of a star"
+
+mortlach-10-hl:
+  bottle: mortlach-10-hl
+  date: 2023-09-16
+  post: the-beast-of-dufftown
+  market_context:
+    availability: "Still available around €60 (Germany)"
+    estimated_price:
+      amount: 60
+      currency: EUR
+  sample_context:
+    desc: "3cl bought at Ardnahoe distillery for £3.50"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Citrus (orange, lemon) and red apples, salted caramel / toffee and smoked butter, some cinnamon.
+    sipping: >
+      On the palate, sweet, viscous, salty, and the alcohol is not too much. Salted caramel and buttery notes, a bready maltiness, but alas — there is clearly a storage defect here, a sort of unmistakable cardboard-y note (see future post about this phenomenon).
+    comments: >
+      As it is I can’t fully appreciate this dram, but I’m quite sure a ⭐ would’ve been in order for an untainted sample.
+    grade:
+      system: "categorical-2023"
+      score: "Inconclusive ❓"
+
+mortlach-12-hb:
+  bottle: mortlach-12-hb
+  date: 2023-09-16
+  post: the-beast-of-dufftown
+  market_context:
+    availability: "Estimated RRP €55, but not available anymore except samples"
+    estimated_price:
+      amount: 55
+      currency: EUR
+  sample_context:
+    desc: "5cl from DeinWhisky for €12.90"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Oh my, this is an unusual nose, for a modern whisky at least. It’s hard for me to place, but I get vaguely Halloween-y associations: rubber/latex, and the sort of sweet fragrance that sits somewhere between fruit and vegetable, perhaps pumpkin. There is again some orange, and spices (clove, cinnamon), and buttery notes (for the first time ever, I had a buttercup association). So something sherry-like, but not what I think of as a modern one. Rather it draws towards the sour, almost vinegary qualities of some Olorosos. On top of this some yeasty, bready notes.
+    sipping: >
+      Ooops, I forgot to write down notes for the palate before I drank it up, but it was slightly spicy, just a little sweet and sour.
+    comments: >
+      My senses are here confronted with something really different than I had expected or have often experienced, and I’m not sure what to make of it. Also, I must point out that this whisky has been sitting in this mini-bottle for <em>20 fucking years</em>, and yet does not have the cardboard syndrome, while the Hepburn sitting in a mini-bottle (albeit of a different type) for just 5 months was ruined. What’s the deal here?! I quite like this dram, but if it’s for the novelty or something more, I’m not sure of yet.
+    grade:
+      system: "categorical-2023"
+      score: # no grade given in the old post
+
+mortlach-22-spsp:
+  bottle: mortlach-22-spsp
+  date: 2023-09-16
+  post: the-beast-of-dufftown
+  market_context:
+    availability: "Currently just under €400 (Germany, 2023)"
+    estimated_price:
+      amount: 400
+      currency: EUR
+  sample_context:
+    desc: "2cl from the bottler at Whisky Fair for €10"
+    blind: no
+  review:
+    intro:
+    nosing: >
+      Wonderful tropical fruit (coconut and papaya most of all, also lime), and spices (vanilla, cinnamon, yes, but more so clove and pine-needles). All these smells are carried by fresh cream.
+    sipping: >
+      Really oily palate, some waxy orange peels, and candied tropical fruit mix. The vanilla grows. Is there a tiny hint of cardboard catastrophe? It’s lurking nearby, but not yet compromising the dram. Subtle clove in the finish, and a clinginess of the oily, gingery, vanilla flavours. Do I also detect a wee sulphury note? If I do, it’s not a detraction from the experience in this case – maybe it’s even a bit… meaty?
+    comments: >
+      The famed meatiness of Mortlach is not so prominent. But the oily quality is a real treat, and maybe that qualifies as “old-school”. I really like this! But close to €400 for a bottle is bonkers.
+    grade:
+      system: "categorical-2023"
+      score: "Great Quality ⭐ Personal Favourite ❤️"
+      heart: yes
+
 #--- Whisky from the 1940s
 
 glen-grant-21-gm:

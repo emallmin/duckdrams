@@ -447,3 +447,9 @@ glenscoma:
   wb_code: Gs
   kind: bottler
   country: Germany # check! not on the WB page
+
+whisky3: # joint label of Flickenschild, Schlüter's Genießertreff and Whiskyhort
+  name: Whisky³
+  # wb_code: WB files it under "UD - bottler (UD)", with Whisky³ as the series; not set, UD isn't specific to this label
+  kind: bottler
+  country: Germany # WB: "Market: Germany"

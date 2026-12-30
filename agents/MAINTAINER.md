@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-30.
+Last updated: 2026-12-31.
 
 ---
 
@@ -169,7 +169,7 @@ review-id:
 
 All work from any cwd unless noted; use the `whisky` env python.
 
-- **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery (or blender) then age, `<br>` between producers, lines shown as `Distillery: Line` (§3.2), hrefs via `review-href.html`, stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
+- **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery (or blender), then the distillery's own reviews before its lines (alphabetical), then age; `<br>` between producers and between lines; lines shown as `Distillery: Line` (§3.2), hrefs via `review-href.html`, a ◼️ after blind tastings (`sample_context.blind`), then stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
   - Heading ids are slugs of the names; a repeated name gets its parent's slug as prefix (`irish-whiskey-single-malt`, `irish-whiskey-single-grain`). The TOC (`_includes/review-index-toc.md`) is generated too since 2026-12-30, with the number of reviews after each name; it follows the order and names in `categories.yml`.
   - `UNPUBLISHED_POSTS` in the script lists posts still in `drafts/` whose reviews are left out of the index and counts. An entry has no effect once the post is in `_posts/`.
   - Blenders and undisclosed producers come after the distilleries in their section, grouped by name.
@@ -276,3 +276,5 @@ Ask the owner before fixing these; some may be deliberate.
   Later: `yesteryear-gm` turned out to duplicate the owner's post `proper-old-school` (same date, same 5 reviews). Deleted it and pointed the 5 G&M reviews to `proper-old-school`. Index regenerated.
   Later: `baby-blend-1-emil` is a Scotch blended malt, not a spirit drink (owner): new producer `home-experiment-blended-malt`. `home-experiment-spirit-drink` stays for the other home experiment. Index, bookmarklet, distillery pages regenerated.
   Later: ported the 14 posts from 2023-10-13 to 2023-12-19 (PORTER §8): 29 bottles, 30 reviews, producers `knockdhu` (+ line `ancnoc`), `kyro`, `hart-brothers-blended-malt`, `north-star-blended-malt`, `hunter-laing-blended-malt`, `home-experiment-blended-grain`, bottlers `wallace-young`, `hart-brothers`, `glenscoma`. Index, bookmarklet, distillery pages regenerated.
+- **2026-12-31**: Ported the 11 remaining posts from 2023-05-28 to 2023-10-12 (PORTER §8): 20 bottles, 21 reviews, line `dornoch-new-make`, bottler `whisky3`, 62 images in `r2_upload/`. Index, bookmarklet, distillery pages regenerated.
+  Later: `make_index.py` keeps each line's reviews together (own reviews first, then lines) and marks blind tastings with ◼️ (§5). Index regenerated.

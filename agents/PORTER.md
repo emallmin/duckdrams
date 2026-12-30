@@ -5,7 +5,7 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-30 (14 posts, 2023-10-13 to 2023-12-19; everything after 2023-10-12 is now ported).
+Last updated: 2026-12-31 (11 posts, 2023-05-28 to 2023-10-12; everything from 2023-05-28 on is now ported).
 `agents/port_cache/` is git-ignored scratch space, regenerable except `wb_html/` (saved by hand by the owner: never delete).
 
 ---
@@ -188,6 +188,13 @@ Variant of §3.2 a few weeks later:
   System `onlyheart-2025`; the ⭐ goes in `mark: "⭐ Great Value"`.
 - Every block has an empty, invisible link to WB 284736 (Glenrothes): template leftover, ignore it.
 
+### 3.6 "Experience / Verdict" format (seen 2023-05 – 2023-06)
+
+- Predecessor of §3.1: a bold heading line with the specs (`**Craigellachie 10yo** 2011 61.1% “Cask #90093” *Elixir Distillers*`),
+  `⚡**Experience**` (nose and palate in one paragraph) and `⚖️**Verdict**` → `comments`, then the grade ("⭐ Quality Dram").
+  `categorical-2023`. Sample and price are often only in the prose around the review.
+- The sheet drops spaces next to bold text, and can glue the post's outro onto the last review (§9).
+
 ## 4. Bottles (`_data/bottles.yml`)
 
 - Key: `<distillery>-<age>-<bottler abbrev>` (MAINTAINER §3.1); for official bottlings,
@@ -276,7 +283,7 @@ Variant of §3.2 a few weeks later:
   | old post date | system | example |
   |---|---|---|
   | 2023-03 – 2023-04 | `original-2023` (score label, `heart`, `wb_score`, `punchline`) | linkwood-24-glmo-2023 |
-  | 2023-07 – 2023-09 | `categorical-2023` | jura-12, cambus-*, jura-30-wf |
+  | 2023-05-20 – 2023-10-11 | `categorical-2023` | benrinnes-14-ch, jura-12, jura-30-wf |
   | 2023-10-12 → | `categorical-2023-10` (after "Revising scoring again") | bushmills-9 |
   | 2024-03 **(?)** | `march-2024` (used for the posts of 2024-03-15 and 03-24; the exact boundary is a guess) | tullibardine-15-gm |
   | 2024-04 – 2024-08-07 | `categorical-2023-10` again | springbank-10-2022 |
@@ -515,6 +522,18 @@ Variant of §3.2 a few weeks later:
 | 2026-12-30 | 2023-12-17-catching-up-with-the-calendar-blindly | Blind. maltman-45, benrinnes-22-cm (❤️). |
 | 2026-12-30 | 2023-12-19-second-first-impression | Second review (`tobermory-24-spst-2023`) of the existing bottle `tobermory-24-spst`. |
 | 2026-12-30 | (the 14 above) | §3.1 format; from 2023-12-15 with ⚡Experience / 💡Thoughts and the grade shown as an image (`icon_we` = W&E, `icon_weheart` = + ❤️, `icon_westar` = + ⭐). All `categorical-2023-10`. Ported without subagents, by script; every bottle with a WB link from saved WB pages; 21 images in `r2_upload/`. |
+| 2026-12-31 | 2023-05-28-craigellachie-x2 | §3.6. craigellachie-13-2022, craigellachie-10-eld-xmas (no WB link; probably the same cask as `craigellachie-10-eld`, at another ABV). |
+| 2026-12-31 | 2023-06-12-dea-n-ston | §3.6. deanston-23-hl. The new make is only discussed in the prose, so it has no review. Old WP slug `deanston`. |
+| 2026-12-31 | 2023-06-14-more-bow | §3.6. bowmore-25-distillers-anthology-01 (no WB link; the header photo doubles as bottle photo). |
+| 2026-12-31 | 2023-07-16-glencadam-91-94 | §3.1. glencadam-27-gm, glencadam-29-gm. The 29yo's age/vintage line was a leftover from the 27yo. |
+| 2026-12-31 | 2023-07-20-open-up-for-the-dornochs | §3.1. dornoch-new-make (new line; no WB link or photo, no grade), dornoch-4-cask-83, dornoch-5-cask-14. |
+| 2026-12-31 | 2023-07-22-an-empire-lost | §3.1. imperial-25-eld-xmas (❤️, not on WB), and a second review (`imperial-28-gm-2023`) of the existing bottle `imperial-28-gm`. |
+| 2026-12-31 | 2023-09-01-tokyo-whisky-mission | Travel, no reviews. 7 theme galleries, 46 images. |
+| 2026-12-31 | 2023-09-03-dr-tobermory-and-mr-ledaig | §3.1. tobermory-12, -21-mom (❤️), -24 (❤️), ledaig-10, -16-w3, -17-eld-xmas (its WB id is a similar cask). New bottler `whisky3`: WB says "UD - bottler". |
+| 2026-12-31 | 2023-09-14-a-last-tweak-to-the-scoring-system | Perspective, no reviews. Two legend lines broke off in the old post. |
+| 2026-12-31 | 2023-09-16-the-beast-of-dufftown | §3.1. mortlach-14, -10-hl (❓), -12-hb, -22-spsp (❤️). Two without a grade. |
+| 2026-12-31 | 2023-10-12-revising-scoring-again-whod-have-thought | Perspective, no reviews. |
+| 2026-12-31 | (the 11 above) | All `categorical-2023`. Ported without subagents, by script; every bottle with a WB link from saved WB pages; 62 images in `r2_upload/`. |
 
 ## 9. Known quirks
 
