@@ -1,6 +1,6 @@
 // DuckDrams Whiskybase "save page" bookmarklet: source.
 // Run on a Whiskybase bottle page; downloads the page's HTML as <wb_id>.html
-// (the filename pull_info.py / old_blog.py expect in agents/port_cache/).
+// (the filename pull_info.py / old_blog.py expect in agents/port_cache/wb_html/).
 // Built by agents/make_bookmarklet.py, same minifier rules as wb_bookmarklet.js:
 // whole-line // comments only, every statement ends with a semicolon.
 (function () {

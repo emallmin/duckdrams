@@ -301,8 +301,7 @@ Variant of §3.2 a few weeks later:
     `ledaig` → `tobermory`. Bottles point at the line, so the header reads "Indri …" and the
     index "Piccadily: Indri …".
   - **New World Whisky country**: add `- type: country` to `categories.yml` (World Whisky
-    items; category string `World Whisky` since 2026-12-25) **and** add the link by hand to the TOC in `_pages/review-index.md` (line
-    "Sweden, Denmark, …"); the TOC isn't generated. The anchor is the slug of the name (`#india`).
+    items; category string `World Whisky` since 2026-12-25). `make_index.py` adds it to the index and its table of contents.
 
 ## 6. The post file
 
@@ -473,7 +472,7 @@ Variant of §3.2 a few weeks later:
 | 2026-12-30 | 2024-06-07-try-before-you-buy | jura-13-bnsp, croftengea-16-ac. |
 | 2026-12-30 | 2024-06-08-remarkable-rocky-hill-hooch | craigellachie-13 ("⭐ Super Value"), -17, -19 (❤️). Old WP slug `prime-rocky-hill-whisky`. |
 | 2026-12-30 | 2024-07-26-blend-it-up | ballantines-1960s (no WB link), white-heather-15, blend-30-mom. New producers `ballantines`, `white-heather` (line → glenallachie). |
-| 2026-12-30 | 2024-07-27-birthplace-of-the-water-of-life | lindores-new-make (no WB link), -casks-2-bourbon, -casks-str. Old WP slug `the-birthplace-of-whisky`. |
+| 2026-12-30 | 2024-07-27-birthplace-of-the-water-of-life | lindores-new-make (no WB link; line `lindores-new-make`, Other / Spirit Drink, owner), -casks-2-bourbon, -casks-str. Old WP slug `the-birthplace-of-whisky`. |
 | 2026-12-30 | 2024-08-03-wiener-whisky | Travel, no reviews. 3 tiled galleries → theme galleries. |
 | 2026-12-30 | 2024-08-07-son-of-a-bad-bottom | macduff-13-cm, -14-gm, -17-ca. New producer `macduff`. |
 | 2026-12-30 | 2024-08-11-new-stop-light-scoring-system | Perspective, no reviews. The two scales are Markdown tables. |

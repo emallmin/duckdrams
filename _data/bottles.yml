@@ -3438,7 +3438,7 @@ blend-30-mom:
 lindores-new-make:
   production:
     vintage: #
-    producer: lindores
+    producer: lindores-new-make
   maturation:
     age: # new make
     cask: # unoaked

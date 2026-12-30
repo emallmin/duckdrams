@@ -574,6 +574,14 @@ glenkinchie:
   class: Single Malt
   peated: no
 
+lindores-new-make:
+  name: "Lindores Abbey"
+  kind: line
+  parent: lindores
+  category: "Other"
+  class: "Spirit Drink" # as on the label; new make isn't whisky
+  style: "New make"
+
 kingsbarns:
   name: "Kingsbarns"
   kind: distillery

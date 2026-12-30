@@ -95,6 +95,7 @@ Key = producer id. `kind` is one of:
 **Peat status**: bottle `production.peated` → producer `peated` → parent `peated`; the first non-empty one wins. A producer's value describes its *usual* make (`tobermory: no`, `ledaig: yes`, `undisclosed-islay: yes`). Empty = not known or no usual style (e.g. `ardnamurchan`, `raasay`, and `jura`, blank by the owner's choice: some peated spirit in the core range since 2018), and `review.html` then shows no "Style". A producer's `style:` text is shown instead of Peated/Unpeated, unless the bottle has its own `peated:`.
 
 - Compass Box *single malts* keep the distillery as producer, with `bottler: compass-box` (owner, 2026-12-25).
+- **New make** isn't whisky: give it a `line` of the distillery with the same `name`, `category: Other`, `class: Spirit Drink`, `style: New make` (`lindores-new-make`; owner, 2026-12-30).
 - `producers.yml` has no section comments any more (the old ones were outdated); entries are in no particular order.
 
 The `category`/`class`/`region`/`country` **strings must match `categories.yml` exactly** or the review silently falls out of the index. `status: closed` (any case) shows a 💀 in the review header.
@@ -160,7 +161,7 @@ review-id:
 | `review-href.html` | Returns the URL of the post containing a review (`site.posts` matched by `slug` == `review.post`) + `#<review-id>`. Used by the index so entries jump to the review header in its post. |
 | `review-string.html` | One-line review label (Liquid version; superseded by `make_index.py`, unused). Has had heart/score logic added but still refers to undefined `review` instead of `_review`. |
 | `category-class-country-region.html` | Resolves category/class/country/region for a review incl. inheritance from `parent`; returns a `^`-joined string. |
-| `review-index.html` | **Generated** by `make_index.py`; included by `_pages/review-index.md`. Do not hand-edit; regenerate. |
+| `review-index.html`, `review-index-toc.md` | **Generated** by `make_index.py` (the index, and its table of contents with review counts); included by `_pages/review-index.md`. Do not hand-edit; regenerate. |
 | `reviews-from-distillery.html` | Lists all reviews for a producer id, including reviews of producers whose `parent` it is; used by `_pages/distilleries/*.md`. |
 | `legacy.html` | Grey note "post from the old blog using a legacy scoring system". |
 
@@ -169,7 +170,8 @@ review-id:
 All work from any cwd unless noted; use the `whisky` env python.
 
 - **Regenerate the review index**: `~/miniforge3/envs/whisky/bin/python _pages/make_index.py` → writes **`_includes/review-index.html` directly** (since 2026-12-22). Groups by `categories.yml`, sorts by distillery (or blender) then age, `<br>` between producers, lines shown as `Distillery: Line` (§3.2), hrefs via `review-href.html`, stars/heart as in §3.5. Regenerate after any change to reviews/bottles/producers that affects the index, **and after every merge** — git can't merge this generated file sensibly (the 2026-12 merge produced a duplicated Speyside block).
-  - Heading ids are slugs of the names; a repeated name gets its parent's slug as prefix (`irish-whiskey-single-malt`, `irish-whiskey-single-grain`). The TOC in `_pages/review-index.md` is hand-written: keep its anchors in sync when adding categories/classes/countries.
+  - Heading ids are slugs of the names; a repeated name gets its parent's slug as prefix (`irish-whiskey-single-malt`, `irish-whiskey-single-grain`). The TOC (`_includes/review-index-toc.md`) is generated too since 2026-12-30, with the number of reviews after each name; it follows the order and names in `categories.yml`.
+  - `UNPUBLISHED_POSTS` in the script lists posts still in `drafts/` whose reviews are left out of the index and counts. An entry has no effect once the post is in `_posts/`.
   - Blenders and undisclosed producers come after the distilleries in their section, grouped by name.
 - **Check data integrity**: `~/miniforge3/envs/whisky/bin/python agents/check_refs.py` — checks duplicate keys at any level in all `_data` YAML files incl. `reviews_draft.yml` (with line numbers), that each review's resolved category/class/country/region matches `categories.yml` (i.e. the review lands in the index), review→bottle/post, bottle→producer/bottler, producer `kind`/`parent`/`peated` values, malformed/odd bottler entries, and `review.html` includes in `_posts/` pointing at unknown review ids. Run after data edits and pulls. Some hits are expected work-in-progress (reviews still in `reviews_draft.yml`, posts not yet published).
 - **Distillery pages**: `~/miniforge3/envs/whisky/bin/python distilleries.py` writes `_pages/distilleries/<id>.md` for every producer (overwrites; pure template output). Paths resolve from the script's location since 2026-12-23, so it runs from any cwd. Run it after adding producers.
@@ -217,7 +219,7 @@ Reviewed with the owner 2026-12-25; everything below is **deliberately left for 
 
 - **Expected `check_refs.py` hits** (owner's work in progress, leave alone):
   - 5 G&M reviews (`tomatin-1964-gm`, `lochside-1965-gm`, `dallas-dhu-1972-gm`, `royal-lochnagar-1970-gm`, `port-ellen-1974-gm`) point to post `yesteryear-gm`, not written yet.
-  - 7 High Coast reviews point to post `whisky-unboxed`, still in `drafts/`. `make_index.py` lists them anyway: until it's published, delete the 7 High Coast lines from the index after each run (dead links).
+  - 7 High Coast reviews point to post `whisky-unboxed`, still in `drafts/`. `make_index.py` skips them until it's published (`UNPUBLISHED_POSTS`, §5).
   - Posts include reviews not yet in `reviews.yml`: `clynelish-12-tb` (clynelish-for-the-people). Not finished.
 - `distillery-index.md` bottler links point to non-existent pages (bottler pages = future task).
 - `index.html`: the disabled feature row is "commented out" with `<!-- … -->` *inside the YAML front matter*. YAML doesn't know HTML comments, so it parses as a junk key `<!-- feature_row`. Harmless, but `#` is the right way to comment there. The `intro:` key is still lorem-ipsum (unused).
@@ -269,3 +271,4 @@ Ask the owner before fixing these; some may be deliberate.
   Later: prepared the draft `drafts/_2026-10-02-whisky-unboxed.md`: producer `high-coast`, 7 bottles from saved WB pages, 7 reviews; the owner's loose notes left in the post. Distillery pages and bookmarklet regenerated, index not (post unpublished). The core-range batches can't be verified, so their age and vintage are empty (WB values in comments; owner).
   Later: `old_blog.py wb-links` (PORTER §2). First run: 61 unported posts, 128 WB pages to save in 9 batches, 7 optional. The old posts' JSON is now cached in `port_cache/`. The owner then saved all 128 pages to the new folder `agents/port_cache/wb_html/`, now the one place for unused WB pages (docs and `old_blog.py` updated).
   Later: ported the 13 remaining posts from 2024-04-26 to 2024-09-04 (PORTER §8): 33 bottles, 33 reviews, producers `deanston`, `macduff`, `glenkinchie`, `white-heather`, `ballantines`, `master-of-malt-blend`, `tbwc-blend`, `murray-mcdavid` (+ 2 lines) and three Armagnac estates, bottlers `home-of-malts`, `darroze`; `wb_code` MSWD for `carn-mor`. Index (High Coast lines removed by hand, §7), bookmarklet, distillery pages regenerated. New rules from the owner: WB's value wins over the post's (PORTER §4), and obvious typo fixes aren't reported (PORTER §2, §5).
+  Later: the "All drams" table of contents is now generated by `make_index.py`, with review counts; `UNPUBLISHED_POSTS` replaces removing the High Coast lines by hand (§5).

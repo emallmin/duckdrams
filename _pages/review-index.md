@@ -9,22 +9,7 @@ classes: wide
 
 Below is the auto-generated for index for all reviews from late 2025 onward, as well as older reviews as I port them from the old blog. You can find review index of all bottles up until late 2025 <a href="http://emilmallmin.com/duckdrams/old-blog-review-index/">here</a>.
  
-- [Scotch Whisky](#scotch-whisky)
-  - [Single Malt](#single-malt)
-    - [Speyside](#speyside), [Lowlands](#lowlands), [Islay](#islay), [Highlands](#highlands), [Islands](#islands), [Campbeltown](#campbeltown), [Undisclosed](#undisclosed)
-  - [Blended Malt](#blended-malt)
-  - [Single Grain](#single-grain)
-  - [Blended Grain](#blended-grain)
-  - [Blended Scotch Whisky](#blended-scotch-whisky)
-- [Irish Whiskey](#irish-whiskey)
-  - [Single Malt](#irish-whiskey-single-malt), [Single Pot Still](#single-pot-still), [Single Grain](#irish-whiskey-single-grain), [Blended Irish Whiskey](#blended-irish-whiskey)
-- [World Whisky](#world-whisky)
-  - [Sweden](#sweden), [Denmark](#denmark), [Finland](#finland), [Germany](#germany), [Taiwan](#taiwan), [Netherlands](#the-netherlands), [India](#india), [England](#england), [USA](#usa), [Australia](#australia)
-- [Eau-de-vie](#eau-de-vie)
-  - [Cognac](#cognac), [Armagnac](#armagnac)
-- [Other](#other)
-  - [Spirit Drink](#spirit-drink), [Rum](#rum)
-  
+{% include review-index-toc.md %}
 
 <!-- <h2 id="scotch-whisky">Scotch Whisky</h2>
 <h3 id="single-malt">Single Malt</h3>

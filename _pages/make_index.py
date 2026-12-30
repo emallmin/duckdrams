@@ -20,6 +20,16 @@ producers = load_yaml("producers")
 bottlers = load_yaml("bottlers")
 posts = load_yaml("posts") if (DATA_DIR / "posts.yml").exists() else []
 
+# Posts still in drafts/ whose reviews are left out of the index (and its counts).
+# An entry stops having any effect once the post is in _posts/.
+UNPUBLISHED_POSTS = {"whisky-unboxed"}
+
+def is_hidden(review_id):
+    slug = reviews[review_id].get("post")
+    return slug in UNPUBLISHED_POSTS and not any(
+        (REPO_ROOT / "_posts").glob(f"????-??-??-{slug}.md")
+    )
+
 # --------------------------------------------------------------------
 # 1. category-class-country-region.html
 # --------------------------------------------------------------------
@@ -200,6 +210,8 @@ def category_path_of(review_id):
 def build_table():
     rows = []
     for review_id in reviews:
+        if is_hidden(review_id):
+            continue
         dist_name = distillery_name_of(review_id)
         age = bottles[reviews[review_id]["bottle"]]["maturation"].get("age")
         display = review_string(review_id)
@@ -251,10 +263,34 @@ def render_group(df):
 
 
 # --------------------------------------------------------------------
-# 4. review-index.html (new Pandas-based version)
+# 4. review-index.html (new Pandas-based version) and its table of contents
 # --------------------------------------------------------------------
 
+def render_toc(toc):
+    """Markdown table of contents with the number of reviews under each heading.
+    toc: nested list of {name, id, count, items}, in heading order."""
+    def link(node):
+        return f"[{node['name']}](#{node['id']}) ({node['count']})"
+
+    def inline(nodes):
+        return ", ".join(link(n) for n in nodes)
+
+    lines = []
+    for cat in toc:
+        lines.append(f"- {link(cat)}")
+        if any(item["items"] for item in cat["items"]):
+            # Classes with regions: one line per class
+            for item in cat["items"]:
+                lines.append(f"  - {link(item)}")
+                if item["items"]:
+                    lines.append(f"    - {inline(item['items'])}")
+        else:
+            lines.append(f"  - {inline(cat['items'])}")
+    return "\n".join(lines) + "\n"
+
+
 def generate_index():
+    """Return (index HTML, table of contents Markdown)."""
     table = build_table()
     out = []
     out.append('<div class="review-index">')
@@ -271,24 +307,34 @@ def generate_index():
         used_ids.add(hid)
         return hid
 
+    toc = []
+
+    def add_heading(level, name, parent, siblings):
+        node = {"name": name, "id": heading_id(name, parent), "count": 0, "items": []}
+        siblings.append(node)
+        out.append(f'<h{level} id="{node["id"]}">{name}</h{level}>')
+        return node
+
     for category in categories:
         cat_name = category["name"]
-        out.append(f'<h2 id="{heading_id(cat_name, "")}">{cat_name}</h2>')
+        cat_node = add_heading(2, cat_name, "", toc)
 
         for item in category["items"]:
             item_name = item["name"]
-            out.append(f'<h3 id="{heading_id(item_name, cat_name)}">{item_name}</h3>')
+            item_node = add_heading(3, item_name, cat_name, cat_node["items"])
 
             if "items" in item:
                 for subitem in item["items"]:
                     sub_name = subitem["name"]
-                    out.append(f'<h4 id="{heading_id(sub_name, item_name)}">{sub_name}</h4>')
+                    sub_node = add_heading(4, sub_name, item_name, item_node["items"])
 
                     subset = table[
                         table["category_path"] == (cat_name, item_name, sub_name)
                     ]
                     sorted_subset = sort_reviews(subset)
                     out.extend(render_group(sorted_subset))
+                    sub_node["count"] = len(subset)
+                    item_node["count"] += len(subset)
 
             else:
                 subset = table[
@@ -296,14 +342,21 @@ def generate_index():
                 ]
                 sorted_subset = sort_reviews(subset)
                 out.extend(render_group(sorted_subset))
+                item_node["count"] = len(subset)
+
+            cat_node["count"] += item_node["count"]
 
     out.append("</div>")
-    return "\n".join(out)
+    return "\n".join(out), render_toc(toc)
 
 # --------------------------------------------------------------------
-# 5. Write output file
+# 5. Write output files
 # --------------------------------------------------------------------
 
 OUTPUT = REPO_ROOT / "_includes" / "review-index.html"
-OUTPUT.write_text(generate_index(), encoding="utf-8")
+TOC_OUTPUT = REPO_ROOT / "_includes" / "review-index-toc.md"
+index_html, toc_md = generate_index()
+OUTPUT.write_text(index_html, encoding="utf-8")
+TOC_OUTPUT.write_text(toc_md, encoding="utf-8")
 print(f"Wrote {OUTPUT}")
+print(f"Wrote {TOC_OUTPUT}")
