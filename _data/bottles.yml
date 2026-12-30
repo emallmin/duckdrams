@@ -1962,12 +1962,12 @@ ncnoch:
 ncnoch-px:
   production: 
     vintage: 
-    producer: home-experiment-spirit-drink
+    producer: home-experiment-blended-malt
   maturation:
     age: 5
     cask: 
   bottling:
-    bottler: thompson-bros
+    bottler: emil
     batching: small-batch
     abv: 48.5
     outturn: 377
@@ -1977,7 +1977,7 @@ ncnoch-px:
     size: 700 
   marketing:
     series: 
-    name: NcNoch (spiked with PX)
+    name: "PX-spiked Nc'Noch"
     released: 2023
     rrp:
       amount: 

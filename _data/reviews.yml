@@ -2279,7 +2279,7 @@ ncnoch:
       heart: no
 
 ncnoch-px:
-  bottle: ncnoch
+  bottle: ncnoch-px
   date: 2025-12-12
   post: ncnoch-whos-there
   market_context:

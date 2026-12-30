@@ -8,6 +8,8 @@ header:
   overlay_image: https://files.emilmallmin.com/glenmon_hidden.png
   overlay_filter: 0.5
   teaser: https://files.emilmallmin.com/glenmon_hidden.png
+excerpt: >
+  I have here the standard 12yo of Glenallachie, which by the way is an integrity bottling (i.e. natural colour, non-chillfiltered), good on them! And yummy for us. It’s been in my cupboard for a bit over a year since the (in)famous first whisky tasting / super-spreader event I hosted for my colleagues, and it’s nearing a bottle kill. Perhaps it’s sat a bit too long at low fill level already.
 ---
 
 ![](https://files.emilmallmin.com/glenmon_reveal.png){: .align-center width="600"}
