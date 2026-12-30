@@ -221,6 +221,27 @@ old-pulteney:
   peated: no
   owner: "Inver House Distillers" # check! WB calls the distillery "Pulteney"
 
+deanston:
+  name: "Deanston"
+  kind: distillery
+  status: Active
+  region: Highlands
+  country: Scotland
+  category: Scotch Whisky
+  class: Single Malt
+  peated: no
+
+macduff:
+  name: "Macduff"
+  kind: distillery
+  status: Active
+  region: Highlands # official single malt sold as The Deveron
+  owner: John Dewar & Sons (Bacardi)
+  country: Scotland
+  category: Scotch Whisky
+  class: Single Malt
+  peated: no
+
 loch-lomond:
   name: "Loch Lomond"
   kind: distillery
@@ -542,6 +563,17 @@ lindores:
   class: "Single Malt"
   peated: no
 
+glenkinchie:
+  name: "Glenkinchie"
+  kind: distillery
+  status: Active
+  region: Lowlands
+  owner: Diageo
+  country: Scotland
+  category: Scotch Whisky
+  class: Single Malt
+  peated: no
+
 kingsbarns:
   name: "Kingsbarns"
   kind: distillery
@@ -786,6 +818,12 @@ glenallachie:
   country: Scotland
   region: Speyside
   peated: no
+
+white-heather:
+  name: "White Heather"
+  kind: line
+  parent: glenallachie
+  class: Blended Scotch Whisky
 
 royal-lochnagar:
   name: "Royal Lochnagar"
@@ -1086,6 +1124,46 @@ tbwc-irish-whiskey:
   class: Blended Irish Whiskey
   country: Ireland
   peated: no
+
+tbwc-blend:
+  name: "TBWC Blended Whisky"
+  kind: blender-line
+  parent: tbwc
+  category: Scotch Whisky
+  class: Blended Scotch Whisky
+  country: Scotland
+
+master-of-malt-blend:
+  name: "MoM Blended Whisky"
+  kind: blender
+  country: Scotland
+  category: Scotch Whisky
+  class: Blended Scotch Whisky
+
+ballantines:
+  name: "Ballantine’s"
+  kind: blender
+  country: Scotland
+  category: Scotch Whisky
+  class: Blended Scotch Whisky
+
+murray-mcdavid:
+  name: "Murray McDavid"
+  kind: blender
+  country: Scotland
+  category: Scotch Whisky
+
+murray-mcdavid-blend:
+  name: "Murray McDavid Blend"
+  kind: blender-line
+  parent: murray-mcdavid
+  class: Blended Scotch Whisky
+
+murray-mcdavid-blended-malt:
+  name: "Murray McDavid Blended Malt"
+  kind: blender-line
+  parent: murray-mcdavid
+  class: Blended Malt
 
 springbank:
   name: Springbank
@@ -1419,6 +1497,13 @@ smogen:
   category: World Whisky
   peated: yes
 
+high-coast:
+  name: High Coast # called BOX until 2018
+  kind: distillery
+  country: Sweden
+  category: World Whisky
+  peated: # both peated and unpeated in the core range
+
 thy:
   name: Thy Whisky Distillery
   kind: distillery
@@ -1508,6 +1593,27 @@ undisclosed-cognac:
   country: France
   category: Eau-de-vie
   class: Cognac
+
+chateau-de-millet:
+  name: "Château de Millet"
+  kind: distillery
+  country: France
+  category: Eau-de-vie
+  class: Armagnac
+
+chateau-de-gaube:
+  name: "Château de Gaube"
+  kind: distillery
+  country: France
+  category: Eau-de-vie
+  class: Armagnac
+
+domaine-de-rieston:
+  name: "Domaine de Rieston"
+  kind: distillery
+  country: France
+  category: Eau-de-vie
+  class: Armagnac
 
 gortinore-irish:
   name: Gortinore Distillers & Co. Irish Whiskey

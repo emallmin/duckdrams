@@ -2864,6 +2864,455 @@ ben-nevis-27-twj:
       url: https://static.whiskybase.com/storage/whiskies/2/2/6580/412100-big.jpg
       source: whiskybase
 
+#--- Three Deanies
+
+deanston-11-hom:
+  production:
+    vintage: 2009 # WB: 07.09.2009
+    producer: deanston
+  maturation:
+    age: 11
+    cask: Bourbon barrel
+  bottling:
+    bottler: home-of-malts
+    batching: single-cask # cask 99
+    abv: 46
+    outturn: 273
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 12.07.2021
+    size: 700
+  marketing:
+    series: Director’s Choice # as on the label; WB: Directors' Choice
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 198123
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/9/8123/348834-big.jpg
+      source: whiskybase
+
+deanston-11-bd:
+  production:
+    vintage: 2012 # WB: 30.08.2012
+    producer: deanston
+  maturation:
+    age: 11
+    cask: First-fill Guyana rum barrel finish
+  bottling:
+    bottler: best-dram
+    batching: single-cask # cask 378
+    abv: 55.7
+    outturn: 313
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 17.11.2023
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 249584
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/9584/449305-big.jpg
+      source: whiskybase
+
+deanston-12-px:
+  production:
+    vintage: 2008
+    producer: deanston
+  maturation:
+    age: 12
+    cask: PX finish
+  bottling:
+    bottler:
+    batching: #
+    abv: 58.1
+    outturn: 2015
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 13.05.2021
+    size: 700
+  marketing:
+    series: Distillery Exclusive
+    name: PX Cask Finish
+    released: #
+    rrp:
+      amount: #
+      currency: GBP
+  meta:
+    whiskybase_id: 190822
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/9/0822/337571-big.jpg
+      source: whiskybase
+
+#--- Blends in their 40s
+
+blend-40-mom:
+  production:
+    vintage: 1976
+    producer: master-of-malt-blend
+  maturation:
+    age: 40
+    cask: Hogshead
+  bottling:
+    bottler: master-of-malt
+    batching: #
+    abv: 44.1
+    outturn: 390
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2017
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: GBP
+  meta:
+    whiskybase_id: 221090
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/1090/394095-big.jpg
+      source: whiskybase
+
+blend-42-mom:
+  production:
+    vintage: 1980
+    producer: master-of-malt-blend
+  maturation:
+    age: 42
+    cask: Hogshead
+  bottling:
+    bottler: master-of-malt
+    batching: #
+    abv: 44.1
+    outturn: 444
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: GBP
+  meta:
+    whiskybase_id: 215988
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/5988/392264-big.jpg
+      source: whiskybase
+
+blend-40-tbwc:
+  production:
+    vintage: #
+    producer: tbwc-blend
+  maturation:
+    age: 40
+    cask: #
+  bottling:
+    bottler: tbwc
+    batching: #
+    abv: 48.3
+    outturn: 277
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 500
+  marketing:
+    series: #
+    name: "#1 Batch 10"
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 211703
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/1/1703/386094-big.jpg
+      source: whiskybase
+
+#--- The Jingle Malts of Scotland (Elixir Christmas calendar 2022)
+
+glenkinchie-14-eld-xmas:
+  production:
+    vintage: 2007 # WB (sister bottling): 11.10.2007
+    producer: glenkinchie # from the picture on the sister bottling's label, see the review
+  maturation:
+    age: 14
+    cask: Barrel # WB (sister bottling)
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 77
+    abv: 52
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: A Lowland Distillery
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 230271 # not this sample: a 15yo, 51.9% bottling for Kirsch (2023), also cask 77
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+highland-13-eld-xmas:
+  production:
+    vintage: 2008 # WB: 21.08.2008; the old post's heading said 2021
+    producer: undisclosed-highlands
+  maturation:
+    age: 13
+    cask: Hogshead
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 66
+    abv: 54
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: A Highland Distillery
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 247974
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+speyside-31-eld-xmas:
+  production:
+    vintage: 1990 # WB: 21.08.1990
+    producer: undisclosed-speyside
+  maturation:
+    age: 31
+    cask: Barrel
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 210000002
+    abv: 52.6 # from WB; the old post said 51.9
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: A Speyside Distillery
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 248542
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+islay-28-eld-xmas:
+  production:
+    vintage: 1993
+    producer: undisclosed-islay # the owner's guess: Laphroaig
+  maturation:
+    age: 28
+    cask: #
+  bottling:
+    bottler: elixir
+    batching: single-cask # cask 406859
+    abv: 50
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 30 # Christmas calendar 2022 sample
+  marketing:
+    series: The Single Malts of Scotland
+    name: An Islay Distillery
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 252898 # sister cask 406861 (29yo, 46.8%, for Ginza Zenith)
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+#--- Try before you buy
+
+jura-13-bnsp:
+  production:
+    vintage: #
+    producer: jura
+  maturation:
+    age: 13
+    cask: 1st fill Oloroso Sherry Barrique Finish
+  bottling:
+    bottler: brave-new-spirits
+    batching: single-cask # cask 28425
+    abv: 54
+    outturn: 277
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: #
+    size: 700
+  marketing:
+    series: The WhiskyHeroes
+    name: Sanctum of the Deer
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 253277
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/3277/455369-big.jpg
+      source: whiskybase
+
+croftengea-16-ac:
+  production:
+    vintage: 2006
+    producer: croftengea
+  maturation:
+    age: 16
+    cask: Bourbon
+  bottling:
+    bottler: alambic-classique
+    batching: single-cask # cask 22832
+    abv: 47.8
+    outturn: 238
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: Special Vintage Selection
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 222894
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/2894/414745-big.jpg
+      source: whiskybase
+
+#--- Remarkable rocky hill hooch
+
+craigellachie-13:
+  production:
+    vintage: #
+    producer: craigellachie
+  maturation:
+    age: 13
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 06.06.2023
+    size: 700 # reviewed from a 20cl bottle
+  marketing:
+    series: # WB: No. 04-6137
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 246603 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/4/6603/442964-big.jpg
+      source: whiskybase
+
+craigellachie-17:
+  production:
+    vintage: #
+    producer: craigellachie
+  maturation:
+    age: 17
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022 # WB: 02.03.2022
+    size: 700
+  marketing:
+    series: # WB: Batch No. 04-6137
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 208175 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/8175/509696-big.jpg
+      source: whiskybase
+
+craigellachie-19:
+  production:
+    vintage: #
+    producer: craigellachie
+  maturation:
+    age: 19
+    cask: Ex-bourbon, finished in 1st fill sherry + bourbon
+  bottling:
+    bottler:
+    batching: # WB: batch 04-6140
+    abv: 46 # from WB; the old post said 50
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023 # WB: 19./20.04.2023
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 232526 # or another batch
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/2526/417934-big.jpg
+      source: whiskybase
+
 #--- Revisiting Edinburgh
 
 bonnington-px:
@@ -2893,6 +3342,550 @@ bonnington-px:
     whiskybase_id: 253372
     image:
       url: https://static.whiskybase.com/storage/whiskies/2/5/3372/464850-big.jpg
+      source: whiskybase
+
+#--- Blend it up
+
+ballantines-1960s:
+  production:
+    vintage: #
+    producer: ballantines
+  maturation:
+    age: #
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 43
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 1960s
+    size: #
+  marketing:
+    series: #
+    name: 1960s
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: # no WB link in the old post
+    image:
+      url: https://files.emilmallmin.com/ballantines_1960s.png
+      source: self
+
+white-heather-15:
+  production:
+    vintage: #
+    producer: white-heather
+  maturation:
+    age: 15
+    cask: American Oak, Oloroso & PX Casks
+  bottling:
+    bottler:
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022 # WB: 15.03.2022 / 16.03.2022
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 208093
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/0/8093/560770-big.jpg
+      source: whiskybase
+
+blend-30-mom:
+  production:
+    vintage: 1990
+    producer: master-of-malt-blend
+  maturation:
+    age: 30
+    cask: #
+  bottling:
+    bottler: master-of-malt
+    batching: #
+    abv: 40
+    outturn: 266
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 2021
+    size: 700
+  marketing:
+    series: #
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: GBP
+  meta:
+    whiskybase_id: 238577 # no photo on WB
+    image:
+      url: https://files.emilmallmin.com/unknown_bottle.png
+      source: self
+
+#--- Birthplace of the water of life
+
+lindores-new-make:
+  production:
+    vintage: #
+    producer: lindores
+  maturation:
+    age: # new make
+    cask: # unoaked
+  bottling:
+    bottler:
+    batching: #
+    abv: 63.5
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 200
+  marketing:
+    series: #
+    name: New Make
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: # no WB link in the old post
+    image:
+      url: https://files.emilmallmin.com/lindores_new_make.png
+      source: self
+
+lindores-casks-2-bourbon:
+  production:
+    vintage: #
+    producer: lindores
+  maturation:
+    age: #
+    cask: Bourbon barrels
+  bottling:
+    bottler:
+    batching: #
+    abv: 49.4
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023
+    size: 700
+  marketing:
+    series: Limited Edition
+    name: The Casks of Lindores II
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 229519
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/9519/413402-big.jpg
+      source: whiskybase
+
+lindores-casks-str:
+  production:
+    vintage: #
+    producer: lindores
+  maturation:
+    age: #
+    cask: STR Wine Barrique
+  bottling:
+    bottler:
+    batching: #
+    abv: 49.4
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: Limited Edition
+    name: The Casks of Lindores
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 232041
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/2041/430910-big.jpg
+      source: whiskybase
+
+#--- Son of a bad bottom
+
+macduff-13-cm:
+  production:
+    vintage: 2009
+    producer: macduff
+  maturation:
+    age: 13
+    cask: Oloroso Sherry
+  bottling:
+    bottler: carn-mor
+    batching: #
+    abv: 47.5
+    outturn: 1765
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2023
+    size: 700
+  marketing:
+    series: Strictly Limited # WB: bottled for Rare Drams
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 232446
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/3/2446/461420-big.jpg
+      source: whiskybase
+
+macduff-14-gm:
+  production:
+    vintage: 2009
+    producer: macduff
+  maturation:
+    age: 14
+    cask: Refill Bourbon Barrel
+  bottling:
+    bottler: gordon-macphail
+    batching: single-cask # cask 11904
+    abv: 58.1
+    outturn: 209
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 31.01.2024
+    size: 700
+  marketing:
+    series: Connoisseurs Choice - Cask Strength
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 256279
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/6279/459962-big.jpg
+      source: whiskybase
+
+macduff-17-ca:
+  production:
+    vintage: 2006
+    producer: macduff
+  maturation:
+    age: 17
+    cask: Bourbon Barrel
+  bottling:
+    bottler: cadenheads
+    batching: single-cask
+    abv: 54.4
+    outturn: 156
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024 # WB: 04.2024
+    size: 700 # also 200, the size reviewed
+  marketing:
+    series: Authentic Collection
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: GBP
+  meta:
+    whiskybase_id: 251897
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/1897/526310-big.jpg
+      source: whiskybase
+
+#--- Armagnac: a malternative
+
+chateau-de-millet-hors-dage:
+  production:
+    vintage: #
+    producer: chateau-de-millet
+    cru: Bas-Armagnac
+  maturation:
+    age: # 15-25yo in the old post
+    cask: # grape: Baco
+  bottling:
+    bottler:
+    batching: #
+    abv: 42
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 700
+  marketing:
+    series: #
+    name: XO Hors d’âge
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: # no WB link in the old post
+    image:
+      url: https://files.emilmallmin.com/millet_xo-edited.png
+      source: self
+
+chateau-de-gaube-50-darroze:
+  production:
+    vintage: 1971
+    producer: chateau-de-gaube
+    cru: Bas-Armagnac
+  maturation:
+    age: 50
+    cask: # grape: Baco
+  bottling:
+    bottler: darroze
+    batching: single-cask
+    abv: 41
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 2021 # label: November 2021
+    size: 200 # also 700
+  marketing:
+    series: Unique Collection
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: # no WB link in the old post
+    image:
+      url: https://files.emilmallmin.com/gaube_1971.png
+      source: self
+
+domaine-de-rieston-28-darroze:
+  production:
+    vintage: 1994
+    producer: domaine-de-rieston
+    cru: Bas-Armagnac
+  maturation:
+    age: 28
+    cask: # grape: Baco
+  bottling:
+    bottler: darroze
+    batching: single-cask
+    abv: 49.5
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: #
+    size: 700
+  marketing:
+    series: Unique Collection
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: # no WB link in the old post
+    image:
+      url: https://files.emilmallmin.com/rieston_1994-edited.png
+      source: self
+
+#--- Bowies and Laphies
+
+# Supposedly a teaspooned Bowmore
+into-the-bleak-sv:
+  production:
+    vintage: #
+    producer: signatory-blended-malt
+    peated: yes
+  maturation:
+    age: #
+    cask: Oloroso & PX Sherry Hogshead Finish
+  bottling:
+    bottler: # the producer already says Signatory Vintage
+    batching: #
+    abv: 46
+    outturn: #
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: Sea Shepherd # WB: bottled for Kirsch Import
+    name: Into the Bleak
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 258055
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/8055/463382-big.jpg
+      source: whiskybase
+
+# Bowmore, Laphroaig, North British, Cameronbridge
+cult-of-islay-33-mmd:
+  production:
+    vintage: 1989
+    producer: murray-mcdavid-blend
+    peated: yes
+  maturation:
+    age: 33
+    cask: Bourbon Cask, 1st fill Premier Cru Wine Finish, Sherry
+  bottling:
+    bottler: murray-mcdavid
+    batching: # casks 1800901 & 238951
+    abv: 41.5
+    outturn: 457
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: Mission Gold
+    name: Cult of Islay
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 220456
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/0456/398799-big.jpg
+      source: whiskybase
+
+laphroaig-28-sv:
+  production:
+    vintage: 1992 # WB: 19.11.1992
+    producer: laphroaig # word of mouth on WB; sold as "Unnamed Islay"
+  maturation:
+    age: 28
+    cask: Bourbon Barrel
+  bottling:
+    bottler: signatory
+    batching: # WB: cask 6779, no single-cask icon
+    abv: 52.7 # from WB; the old post said 51.7
+    outturn: 262
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2021 # WB: 27.04.2021
+    size: 700
+  marketing:
+    series: Cask Strength Collection # WB: bottled for Kirsch Import
+    name: Unnamed Islay
+    undisclosed: yes
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 196399
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/9/6399/345482-big.jpg
+      source: whiskybase
+
+# Bowmore, Laphroaig
+malts-of-islay-34-mmd:
+  production:
+    vintage: 1988
+    producer: murray-mcdavid-blended-malt
+    peated: yes
+  maturation:
+    age: 34
+    cask: Refill Bourbon Hogshead + Cognac Finish
+  bottling:
+    bottler: murray-mcdavid
+    batching: #
+    abv: 52.1
+    outturn: 347
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2022
+    size: 700
+  marketing:
+    series: Mission Gold - Trilogy II
+    name: Malts of Islay
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 224896
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/2/4896/401269-big.jpg
+      source: whiskybase
+
+#--- Two Tullies
+
+tullibardine-10-1990s:
+  production:
+    vintage: # check! WB: 1995. Probably the bottling year (bottle code L5269 S8 95/969); the distillery was mothballed then
+    producer: tullibardine
+  maturation:
+    age: 10
+    cask: #
+  bottling:
+    bottler:
+    batching: #
+    abv: 40
+    outturn: #
+    natural_color: #
+    unchillfiltered: #
+    bottling_date: 1990s
+    size: 700
+  marketing:
+    series: #
+    name: 1990s
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 121964
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/2/1964/204026-big.jpg
+      source: whiskybase
+
+tullibardine-4-mmd:
+  production:
+    vintage: 2016
+    producer: tullibardine
+  maturation:
+    age: 4
+    cask: Bourbon hogshead, 1st fill PX finish
+  bottling:
+    bottler: murray-mcdavid
+    batching: # casks 659812/14/46
+    abv: 46
+    outturn: 1338
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2020
+    size: 700
+  marketing:
+    series: Benchmark
+    name: #
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 184270
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/8/4270/326257-big.jpg
       source: whiskybase
 
 #--- A grainy day
@@ -12361,6 +13354,218 @@ croftengea-2006-mos:
     whiskybase_id: 297127
     image:
       url: https://static.whiskybase.com/storage/whiskies/2/9/7127/533020-big.jpg
+      source: whiskybase
+
+#--- Whisky unBOXed (2026-10-02)
+
+high-coast-aurora:
+  production:
+    vintage: #
+    producer: high-coast
+    peated: # 5% peated malt (Emil's notes)
+  maturation:
+    age: # batch unknown. WB: stated age 8; Emil's notes: youngest component just shy of 6 years
+    cask: Bourbon, PX, Oloroso
+  bottling:
+    bottler:
+    batching: #
+    abv: 46.0
+    outturn: #
+    natural_color: # not stated on WB
+    unchillfiltered: # not stated on WB
+    bottling_date: 2025
+    size: 700
+  marketing:
+    series:
+    name: Aurora
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 292194
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/9/2194/523588-big.jpg
+      source: whiskybase
+
+high-coast-alv:
+  production:
+    vintage: #
+    producer: high-coast
+    peated: no
+  maturation:
+    age: # batch unknown. WB (2019 batch): calculated age 5
+    cask: 1st fill bourbon barrel + 1st fill bourbon quarter cask
+  bottling:
+    bottler:
+    batching: # WB: Batch 01
+    abv: 46.0
+    outturn: 8259
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2019 # WB: 12.04.2019
+    size: 700 # WB: 200 ml 700 ml
+  marketing:
+    series:
+    name: Älv
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 132952
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/3/2952/223632-big.jpg
+      source: whiskybase
+
+high-coast-hav:
+  production:
+    vintage: # batch unknown. WB (2019 batch): 09.2012
+    producer: high-coast
+    peated: yes # 25% peated (Emil's notes)
+  maturation:
+    age: # batch unknown. WB (2019 batch): calculated age 6
+    cask: Hungarian oak, Swedish oak, Bourbon barrels
+  bottling:
+    bottler:
+    batching: #
+    abv: 48.0
+    outturn: 11614
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2019 # WB: 03.2019
+    size: 700 # WB: 200 ml 700 ml
+  marketing:
+    series: Oak Spice
+    name: Hav
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 133062
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/3/3062/315997-big.jpg
+      source: whiskybase
+
+high-coast-berg:
+  production:
+    vintage: # batch unknown. WB (2019 batch): 2013
+    producer: high-coast
+    peated: # not stated on WB
+  maturation:
+    age: # batch unknown. WB (2019 batch): calculated age 6
+    cask: Bourbon Cask & Pedro Ximénez Cask
+  bottling:
+    bottler:
+    batching: # WB: Batch 01
+    abv: 50.0
+    outturn: 13000
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2019 # WB: 09.2019
+    size: 700 # WB: 200 ml 700 ml
+  marketing:
+    series:
+    name: Berg
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 133063
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/3/3063/317739-big.jpg
+      source: whiskybase
+
+high-coast-timmer:
+  production:
+    vintage: # batch unknown. WB (2019 batch): 03.2012
+    producer: high-coast
+    peated: yes
+  maturation:
+    age: # batch unknown. WB (2019 batch): calculated age 7
+    cask: Bourbon
+  bottling:
+    bottler:
+    batching: # WB: Batch 01
+    abv: 48.0
+    outturn: 12764
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2019 # WB: 04.04.2019
+    size: 700 # WB: 200 ml 700 ml
+  marketing:
+    series:
+    name: Timmer
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 133061
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/1/3/3061/234418-big.jpg
+      source: whiskybase
+
+high-coast-11-sb:
+  production:
+    vintage: 2012
+    producer: high-coast
+    peated: yes # lightly peated
+  maturation:
+    age: 11
+    cask: Bourbon
+  bottling:
+    bottler: sansibar
+    batching: single-cask # cask 952
+    abv: 54.5
+    outturn: 265
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2024
+    size: 700
+  marketing:
+    series: JD's Personal Choice No. 8
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 250754
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/5/0754/451251-big.jpg
+      source: whiskybase
+
+high-coast-9-ad:
+  production:
+    vintage: 2014
+    producer: high-coast
+    peated: # not stated on WB
+  maturation:
+    age: 9
+    cask: First Fill Oloroso Sherry Hogshead
+  bottling:
+    bottler: adelphi
+    batching: single-cask # cask 1218
+    abv: 58.1
+    outturn: 321
+    natural_color: yes
+    unchillfiltered: yes
+    bottling_date: 2025 # check! 2014 + 9 years = 2023/24
+    size: 700
+  marketing:
+    series: Selection
+    name:
+    released: #
+    rrp:
+      amount: #
+      currency: EUR
+  meta:
+    whiskybase_id: 287096
+    image:
+      url: https://static.whiskybase.com/storage/whiskies/2/8/7096/515123-big.jpg
       source: whiskybase
 
 

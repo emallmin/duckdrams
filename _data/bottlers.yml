@@ -174,7 +174,7 @@ north-star-spirits:
 
 carn-mor:
   name: Càrn Mòr 
-  wb_code: MMcK # WB name: "Morrison and MacKay"
+  wb_code: [MMcK, MSWD] # WB names: "Morrison and MacKay", "Morrison Scotch Whisky Distillers"
   kind: bottler
   country: UK
 
@@ -388,3 +388,14 @@ qvid:
   wb_code: QV.ID
   kind: bottler
   country: # check! not on the WB page
+
+home-of-malts:
+  name: Home of Malts
+  wb_code: HoM
+  kind: bottler
+  country: Germany # Wedel, from the label
+
+darroze: # armagnac house; the estate is the producer
+  name: Darroze
+  kind: bottler
+  country: France

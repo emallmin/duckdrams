@@ -81,7 +81,7 @@ Rebuild after adding new ones (<code>agents/make_bookmarklet.py</code>) and repl
 <p>Drag this one too: <a class="bm" href="{html.escape(save_url, quote=True)}">DD save WB page</a></p>
 <p>Click it on a Whiskybase bottle page and the page downloads as <code>&lt;wb_id&gt;.html</code>, with no
 panel. Click it once in each tab (a bookmarklet can't reach other tabs). Move the files to
-<code>agents/port_cache/</code>, or let the browser ask where to save and pick that folder once.
+<code>agents/port_cache/wb_html/</code>, or let the browser ask where to save and pick that folder once.
 It contains no repo data, so it doesn't need rebuilding.</p>
 <textarea readonly onclick="this.select()">{html.escape(save_url)}</textarea>
 </body></html>

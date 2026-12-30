@@ -5,8 +5,8 @@ Jekyll site. Read `agents/MAINTAINER.md` first (ground rules, data model). Add t
 this file whenever a port teaches you something; mark guesses with **(?)**, and
 add a line to the port log (§8) for every post you port.
 
-Last updated: 2026-12-30 (2024-07-24 Edinburgh).
-`agents/port_cache/` is git-ignored (regenerable scratch space).
+Last updated: 2026-12-30 (13 posts, 2024-04-26 to 2024-09-04).
+`agents/port_cache/` is git-ignored scratch space, regenerable except `wb_html/` (saved by hand by the owner: never delete).
 
 ---
 
@@ -39,9 +39,9 @@ Given several posts? Read §7 first: you choose whether to port them all yoursel
 4. Run `agents/check_refs.py`, `_pages/make_index.py`, and `agents/make_bookmarklet.py`
    (the bookmarklet's "already exists" warnings use the bottle keys and WB ids). If you added a
    producer, also run `distilleries.py` (repo root; works from any cwd) to create its page.
-5. **Move the post's WB pages** from `agents/port_cache/*.html` to `pull_info/html_done/` (owner, 2026-12-29), once
+5. **Move the post's WB pages** from `agents/port_cache/wb_html/` to `pull_info/html_done/` (owner, 2026-12-29), once
    the port is merged and checked. `old_blog.py fetch` also looks there, so nothing is lost. Leave pages of
-   posts that aren't ported yet in `port_cache/`.
+   posts that aren't ported yet in `wb_html/`.
 6. **Collect every image that needs uploading to R2** in `agents/port_cache/r2_upload/` (owner, 2026-12-29), so the
    owner can drag them all into R2 at once: header images, body images (§6), and photos of bottles without a WB
    image (§4). The originals are in `old_blog_media/YYYY/MM/`, the same path as in the old upload URL:
@@ -56,11 +56,20 @@ Given several posts? Read §7 first: you choose whether to port them all yoursel
    - If an image isn't in `old_blog_media/`, say so in the report.
 7. Report to the owner **in the chat** (not in a file):
    - that the images are ready in `agents/port_cache/r2_upload/`, and which were renamed (old → new);
-   - every typo you corrected (old → new), so the owner can review them;
-   - suspected inconsistencies: old post vs WB page, contradictory numbers, headings vs
-     text, odd sentences;
+   - every conflict between the old post and WB, and which value you used (default: WB, §4);
+   - corrections whose resolution was **not** obvious (you had to guess the meaning, or cut something). Don't list
+     obvious typos, misspellings and broken sentences (owner, 2026-12-30);
+   - other inconsistencies: contradictory numbers, headings vs text, odd sentences;
    - remaining `# check!` items.
    Add a line to the port log (§8).
+
+**Getting the WB pages in bulk** (2026-12-30): `old_blog.py wb-links` writes a Windows shortcut (`.url`) for every WB
+bottle link in the unported posts to `agents/port_cache/wb_links/batch_NN/`, oldest post first. The owner double-clicks
+`open_batch_NN.bat` to open a batch in one Edge window (opening many `.url` files at once fails: Windows asks for
+approval and opens only the first), saves the tabs with the Edge extension (MAINTAINER §5) and moves the pages to
+`agents/port_cache/wb_html/`. Rerunning it rebuilds the folders with only what is still missing (no saved page, not in
+`bottles.yml`). 15 per folder, because Explorer won't open more selected files at once. `optional_mentions/`
+holds bottles a post only mentions in passing (the hand-made `MENTIONS` list in the script); a port doesn't need them.
 
 `old_blog.py status` writes `agents/port_cache/status.md`: every old post and whether its
 new counterpart is ported, still a placeholder, or missing. Use it to pick work.
@@ -179,14 +188,17 @@ Variant of §3.2 a few weeks later:
 
 - Key: `<distillery>-<age>-<bottler abbrev>` (MAINTAINER §3.1); for official bottlings,
   a name instead of the abbreviation (`jura-8-pure-malt`). Check the key is free.
-- **Source order: 1. the old post, 2. the saved WB page, 3. `#` placeholder.** Fill what the post
-  states (ABV, cask, vintage, single cask, NC/UCF, bottling year). Fill gaps from the WB page
-  if there is one. Where post and WB disagree, keep the post's value and add
-  `# check! WB: <value>`, then list it in the report. Derived guesses (`vintage + age` →
+- **Sources: the old post and the saved WB page; `#` placeholder if neither has it.** Where they disagree on a
+  datum (age, ABV, vintage, …), **use WB's value by default** (owner, 2026-12-30; it used to be the post's), add a
+  comment `# from WB; the old post said <value>`, and always list it in the report. Exceptions, also to be
+  reported: the WB page is about another bottling (sister cask, other batch), or WB's value is clearly wrong.
+  The review text stays as written. Derived guesses (`vintage + age` →
   bottling year) get `# check!` or a comment, not a silent value.
-- **Saved WB pages**: the owner sometimes puts Whiskybase pages (any filename; the id is
-  read from the page's canonical link) into `agents/port_cache/`, usually saved with the
-  "DD save WB page" bookmarklet (MAINTAINER §5), which names them `<wb_id>.html`. `old_blog.py fetch` then
+- **Saved WB pages**: always look in **`agents/port_cache/wb_html/`** (pages not used yet), or in
+  **`pull_info/html_done/`** if the post was already ported (owner, 2026-12-30). Once a page has been used, move it from
+  the first to the second (§2 step 5). Files are named `<wb_id>.html` ; keep those names. With any other name the id
+  is read from the page's canonical link, which is wrong for batch variants of official bottlings: WB points them to one main
+  entry (WB246603 → 143924). The page's own "Whiskybase ID" field is right. All pages linked from the posts still unported on 2026-12-30 are saved. `old_blog.py fetch` then
   parses them with `pull_info/pull_info.py` (also usable standalone:
   `pull_info.py FILE... -o OUT`) and shows the raw WB fields plus a proposal with producer and
   bottler mapped to ids. Rerun `fetch` after the owner adds pages. Caveats:
@@ -246,8 +258,8 @@ Variant of §3.2 a few weeks later:
 - `intro` / `nosing` / `sipping` / `comments`: **copy the owner's prose verbatim** (keep curly
   quotes). Only split, never reword. Strip the grade labels out of `comments`.
 - **Typos and broken sentences** (policy widened by the owner 2026-12-25): correct anything you
-  believe is a typo **or a broken sentence**, in review text and in the post body, and list every
-  correction (old → new) in the chat report. Leave style, British spelling and odd but deliberate
+  believe is a typo **or a broken sentence**, in review text and in the post body. Obvious corrections are not
+  reported any more (owner, 2026-12-30); report only those where the intended meaning was unclear. Leave style, British spelling and odd but deliberate
   words (puns, punchlines) alone.
 - Text in these fields is output **as raw HTML**: Markdown isn't rendered and Liquid isn't
   evaluated. **Ignore links inside review text** (owner's decision): keep the link text as plain
@@ -454,13 +466,33 @@ Variant of §3.2 a few weeks later:
 | 2026-12-29 | 2024-10-27-craigellachie-x2-again | §3.2. craigellachie-14, craigellachie-23-cr0995 (❤️). |
 | 2026-12-29 | (the eight above) | Ported without subagents, by script; all bottles with a WB link from saved WB pages, then moved to `pull_info/html_done/`. |
 | 2026-12-30 | 2024-07-24-revisiting-edinburgh-my-spirit-ual-home | "⚡Experience / 💡Thoughts" (§3.1) with the emoji spec lines of §3.2; `categorical-2023-10` (the grade links to that system). Travel post: 1 review (bonnington-px, WB page), 3 theme galleries + 1 plain Markdown image. New producer `bonnington`. Jetpack tiled galleries are not marked as GALLERY in the sheet: check the raw JSON for `tiled-gallery`. |
+| 2026-12-30 | 2023-05-02-limburg-whisky-fair-2023 | Festival report, no reviews (the sheet's "REVIEW BLOCK: Some highlights" is prose with one WB link). 4 galleries, 7 single images as `![](url){: .align-center width="400"}` (600 for landscape; not yet seen deployed **(?)**). The sheet lists the images of such a block apart from the text: take their positions from the raw JSON. The last old gallery repeated 3 photos from just above it; dropped. |
+| 2026-12-30 | 2024-04-26-three-deanies | Old layout is §3.1 (Experience / Thoughts, "Nose:/Palate:/Finish:" labels at times) with the §3.2 emoji spec lines and `categorical-2023-10`; so are all posts up to 2024-08-07 below. 3 bottles **without WB pages** (the partial port said "IN PROGRESS", so `wb-links` took it for ported); the owner saved them afterwards and the bottles were updated. New producer `deanston`, bottler `home-of-malts`. |
+| 2026-12-30 | 2024-05-11-blends-in-their-40s | blend-40-mom, blend-42-mom, blend-40-tbwc. New producers `master-of-malt-blend`, `tbwc-blend`. |
+| 2026-12-30 | 2024-05-29-the-jingle-malts-of-scotland | 4 undisclosed Elixir calendar samples (30 ml, no photos). glenkinchie-14-eld-xmas ❤️ (new producer `glenkinchie`). The "sister casks" linked for the Highland and Speyside have the samples' own cask numbers; the Lowland and Islay links are other bottlings. |
+| 2026-12-30 | 2024-06-07-try-before-you-buy | jura-13-bnsp, croftengea-16-ac. |
+| 2026-12-30 | 2024-06-08-remarkable-rocky-hill-hooch | craigellachie-13 ("⭐ Super Value"), -17, -19 (❤️). Old WP slug `prime-rocky-hill-whisky`. |
+| 2026-12-30 | 2024-07-26-blend-it-up | ballantines-1960s (no WB link), white-heather-15, blend-30-mom. New producers `ballantines`, `white-heather` (line → glenallachie). |
+| 2026-12-30 | 2024-07-27-birthplace-of-the-water-of-life | lindores-new-make (no WB link), -casks-2-bourbon, -casks-str. Old WP slug `the-birthplace-of-whisky`. |
+| 2026-12-30 | 2024-08-03-wiener-whisky | Travel, no reviews. 3 tiled galleries → theme galleries. |
+| 2026-12-30 | 2024-08-07-son-of-a-bad-bottom | macduff-13-cm, -14-gm, -17-ca. New producer `macduff`. |
+| 2026-12-30 | 2024-08-11-new-stop-light-scoring-system | Perspective, no reviews. The two scales are Markdown tables. |
+| 2026-12-30 | 2024-08-14-armagnac-a-malternative | First Armagnacs, `stoplight-2024` ("Bang for the buck" = value). 3 bottles without WB links. The estate is the producer (`chateau-de-millet`, `chateau-de-gaube`, `domaine-de-rieston`), Darroze the bottler; the grape is in a comment. Old WP slug `armagnac`. |
+| 2026-12-30 | 2024-08-31-bowies-and-laphies | `stoplight-2024`. into-the-bleak-sv (blind), cult-of-islay-33-mmd, laphroaig-28-sv ("Unnamed Islay", ❤️), malts-of-islay-34-mmd. New blender `murray-mcdavid` with two lines. |
+| 2026-12-30 | 2024-09-04-two-tullies | tullibardine-10-1990s, tullibardine-4-mmd. |
+| 2026-12-30 | (the 13 above) | Ported without subagents, by script; 25 images in `r2_upload/`. |
 
 ## 9. Known quirks
+
+- Placeholders whose old WP slug differs from the new filename make `fetch _posts/<file>` fail ("No old post with slug"):
+  look the slug up in `status.md` and pass that instead.
+- `status` and `wb-links` recognise a placeholder only by "will soon be ported from the old blog"; a partial port with
+  another note counts as ported.
 
 - The sheet can glue the post's outro onto the last review block's comments (Buy or pass?, Jurassic
   pair): move paragraphs about the whole post into the post body.
 - A bottle whose old post has no WB link gets no WB data in the sheet, even if the owner saved its
-  page. Compare the ids in `port_cache/*.html` with the sheets, and run `pull_info.py` on any left over
+  page. Compare the ids in `port_cache/wb_html/*.html` with the sheets, and run `pull_info.py` on any left over
   (Stocking Filler, WB 286039; Rattray Tobermory, WB 143668, whose old link was broken).
 - A post slug made only of digits (`197119781984`) must be quoted in `reviews.yml: post:`; otherwise YAML
   reads a number and it doesn't match the slug.
@@ -471,8 +503,8 @@ Variant of §3.2 a few weeks later:
 - Old internal links use the old slug; `old_blog.py` maps them through the old URL stored
   in each placeholder (exact), else through the new filename slug, else a unique date (flagged).
 - WP inserts `&nbsp;` and trailing spaces; the script normalises them.
-- The owner sometimes saves WB pages into `agents/` instead of `agents/port_cache/`.
-  `old_blog.py` finds them there too, and prints a note asking you to move them to `port_cache/`.
+- WB pages that land in `agents/`, `agents/port_cache/` or `pull_info/` by mistake are found by `old_blog.py` too;
+  it prints a note asking you to move them to `agents/port_cache/wb_html/`.
 - New bottles: `batching: single-cask` / `small-batch` (hyphens) and an integer `size` (MAINTAINER §3.1).
 - WB pages saved from Windows come with `<file>:Zone.Identifier` companions (download marks).
   They're harmless and ignored by the scripts (git-ignored with the rest of `port_cache/`).

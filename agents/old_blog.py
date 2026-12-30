@@ -14,6 +14,13 @@ Usage (whisky env python, any cwd):
       Lists every old-blog post and the state of its counterpart in _posts/
       (ported / placeholder / missing). Writes agents/port_cache/status.md.
 
+  old_blog.py wb-links
+      For every post that isn't ported yet: collects its Whiskybase links and writes
+      them as Windows shortcuts (.url) to agents/port_cache/wb_links/batch_NN/, for the
+      owner to save the pages; open_batch_NN.bat opens a whole batch in Edge. Bottles that already have
+      a saved page or an entry in bottles.yml are left out, so rerunning it lists
+      only what is still missing (it replaces the old shortcuts).
+
 Only reads from duckdrams.com; never touches _data/ or _posts/.
 """
 import html
@@ -28,6 +35,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "agents" / "port_cache"
+WB_HTML = CACHE / "wb_html"  # saved WB pages not used yet; moved to pull_info/html_done/ after the port
 POSTS = ROOT / "_posts"
 API = "https://duckdrams.com/wp-json/wp/v2/"
 UA = {"User-Agent": "Mozilla/5.0 (duckdrams porter)"}
@@ -74,11 +82,15 @@ def new_post_index():
 
 
 def wb_pages():
-    """WB id -> saved Whiskybase page (port_cache/ wins, then agents/, then pull_info/). Any filename."""
+    """WB id -> saved Whiskybase page . Any filename.
+
+    Pages waiting to be used are in port_cache/wb_html/ (wins); used ones in pull_info/html_done/.
+    Strays in port_cache/, agents/ and pull_info/ are found too, with a note."""
     sys.path.insert(0, str(ROOT / "pull_info"))
     from pull_info import wb_id_of
     pages = {}
-    for d in (ROOT / "pull_info" / "html_done", ROOT / "pull_info", ROOT / "agents", CACHE):  # later wins
+    home = (ROOT / "pull_info" / "html_done", WB_HTML)
+    for d in (ROOT / "pull_info", ROOT / "agents", CACHE) + home:  # later wins
         for p in d.glob("*.html"):
             try:
                 i = wb_id_of(str(p))
@@ -86,8 +98,8 @@ def wb_pages():
                 i = None
             if i:
                 pages[i] = p
-                if d == ROOT / "agents":
-                    print(f"note: WB page {p.name} is in agents/; move it to agents/port_cache/", file=sys.stderr)
+                if d not in home:
+                    print(f"note: WB page {p.relative_to(ROOT)} should be in agents/port_cache/wb_html/", file=sys.stderr)
     return pages
 
 
@@ -415,7 +427,7 @@ def write_sheet(post, slug):
                 if page and not have:
                     b, raw, notes = wb_bottle(page, wid)
                     w(f"  - WB page fields: {raw}")
-                    w("  - pull_info proposal (producer/bottler mapped to ids; post data takes precedence):")
+                    w("  - pull_info proposal (producer/bottler mapped to ids; WB wins over the post by default, see PORTER §4):")
                     w("    ```yaml")
                     for line in yaml.safe_dump(b, sort_keys=False, allow_unicode=True).splitlines():
                         w("    " + line)
@@ -453,9 +465,9 @@ def slug_from_arg(arg):
     return arg.strip("/").rsplit("/", 1)[-1]
 
 
-def cmd_fetch(arg, refresh):
+def load_post(slug, refresh=False):
+    """The old post as API JSON, downloaded once and cached in port_cache/<slug>.json."""
     CACHE.mkdir(exist_ok=True)
-    slug = slug_from_arg(arg)
     raw = CACHE / f"{slug}.json"
     if refresh or not raw.exists():
         q = urllib.parse.urlencode({"slug": slug, "_embed": "wp:term,wp:featuredmedia"})
@@ -463,12 +475,16 @@ def cmd_fetch(arg, refresh):
         if not data:
             sys.exit(f"No old post with slug {slug!r}")
         raw.write_text(json.dumps(data[0], ensure_ascii=False, indent=1), encoding="utf-8")
-    post = json.loads(raw.read_text(encoding="utf-8"))
-    print(write_sheet(post, slug))
+    return json.loads(raw.read_text(encoding="utf-8"))
 
 
-def cmd_status():
-    CACHE.mkdir(exist_ok=True)
+def cmd_fetch(arg, refresh):
+    slug = slug_from_arg(arg)
+    print(write_sheet(load_post(slug, refresh), slug))
+
+
+def list_old_posts():
+    """Every old post (date, slug, title, link), oldest first."""
     posts, page = [], 1
     while True:
         data, hdr = get_json(API + f"posts?per_page=100&page={page}&_fields=date,slug,title,link")
@@ -476,9 +492,14 @@ def cmd_status():
         if page >= int(hdr.get("X-WP-TotalPages", hdr.get("x-wp-totalpages", 1))):
             break
         page += 1
+    return sorted(posts, key=lambda p: p["date"])
+
+
+def cmd_status():
+    CACHE.mkdir(exist_ok=True)
     newidx = new_post_index()
     rows, counts = [], {}
-    for p in sorted(posts, key=lambda p: p["date"]):
+    for p in list_old_posts():
         s = p["slug"]
         hit = lookup(newidx, s, p["date"][:10])
         if hit:
@@ -498,6 +519,79 @@ def cmd_status():
     print(out)
 
 
+# ---------------------------------------------------------------- Whiskybase shortcuts
+
+WB_LINKS = CACHE / "wb_links"
+BATCH = 15  # Windows Explorer won't open more than 15 selected files at once
+# Links that only mention another bottle in passing (checked by hand, 2026-12-30).
+MENTIONS = {"220856", "131347", "120390", "150345", "143674", "129394", "185188"}
+
+
+def link_label(a):
+    """Bottle name for a WB link: the H2 above it, or the link text under a generic heading."""
+    h = a.find_previous("h2")
+    head = h.get_text(" ", strip=True) if h else ""
+    return a.get_text(" ", strip=True) if not head or "whisky review" in head.lower() else head
+
+
+def file_safe(s, n):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-")[:n].strip("-")
+
+
+def cmd_wb_links():
+    newidx = new_post_index()
+    have_bottle, _ = data_index()
+    have_page = wb_pages()
+    todo, mentions, skipped, seen, n_posts = [], [], [], set(), 0
+    for p in list_old_posts():
+        hit = lookup(newidx, p["slug"], p["date"][:10])
+        if hit and not hit[1]:
+            continue  # already ported
+        n_posts += 1
+        soup = BeautifulSoup(load_post(p["slug"])["content"]["rendered"], "html.parser")
+        for a in soup.find_all("a", href=True):
+            m = WB_RE.search(a["href"])
+            if not m:
+                if "whiskybase" in a["href"]:
+                    print(f"not a bottle link: {p['slug']}: {a['href']}")
+                continue
+            i = m.group(1)
+            if i in seen:
+                continue
+            seen.add(i)
+            if i in have_page or i in have_bottle:
+                skipped.append(i)
+            elif i in MENTIONS:
+                mentions.append((i, p, a.get_text(" ", strip=True)))
+            else:
+                todo.append((i, p, link_label(a)))
+    for old in WB_LINKS.glob("*/*.url"):  # only the shortcuts this script writes
+        old.unlink()
+    for old in WB_LINKS.glob("open_*.bat"):
+        old.unlink()
+    for d in WB_LINKS.glob("*"):
+        if d.is_dir() and not any(d.iterdir()):
+            d.rmdir()
+    groups = [(f"batch_{k // BATCH + 1:02d}", todo[k:k + BATCH]) for k in range(0, len(todo), BATCH)]
+    if mentions:
+        groups.append(("optional_mentions", mentions))
+    for name, items in groups:
+        d = WB_LINKS / name
+        d.mkdir(parents=True, exist_ok=True)
+        for n, (i, p, label) in enumerate(items, 1):
+            f = d / f"{n:02d}_{p['date'][:10]}_{file_safe(label, 60)}_WB{i}.url"
+            f.write_bytes(f"[InternetShortcut]\r\nURL=https://www.whiskybase.com/whiskies/whisky/{i}\r\n".encode())
+        # Opening many .url files at once fails (Windows asks per file, then opens only the
+        # first), so one .bat per batch hands all the links to Edge in a single command.
+        urls = " ".join(f'"https://www.whiskybase.com/whiskies/whisky/{i}"' for i, _, _ in items)
+        (WB_LINKS / f"open_{name}.bat").write_bytes(f"@echo off\r\nstart \"\" msedge --new-window {urls}\r\n".encode())
+        print(f"{name}: {len(items)}")
+    print(f"{n_posts} unported posts, {len(todo)} pages to save, {len(mentions)} optional, "
+          f"already have: {', '.join(skipped) or 'none'}")
+
+
 if __name__ == "__main__":
     if len(sys.argv) >= 3 and sys.argv[1] == "fetch":
         targets = [a for a in sys.argv[2:] if a != "--refresh"]
@@ -505,5 +599,7 @@ if __name__ == "__main__":
             cmd_fetch(t, "--refresh" in sys.argv)
     elif len(sys.argv) == 2 and sys.argv[1] == "status":
         cmd_status()
+    elif len(sys.argv) == 2 and sys.argv[1] == "wb-links":
+        cmd_wb_links()
     else:
         sys.exit(__doc__)
