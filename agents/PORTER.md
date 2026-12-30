@@ -191,7 +191,7 @@ Variant of §3.2 a few weeks later:
 - **Sources: the old post and the saved WB page; `#` placeholder if neither has it.** Where they disagree on a
   datum (age, ABV, vintage, …), **use WB's value by default** (owner, 2026-12-30; it used to be the post's), add a
   comment `# from WB; the old post said <value>`, and always list it in the report. Exceptions, also to be
-  reported: the WB page is about another bottling (sister cask, other batch), or WB's value is clearly wrong.
+  reported: the WB page is about another bottling (sister cask, other batch: still link its id, but keep the post's data, even if the cask numbers match), or WB's value is clearly wrong.
   The review text stays as written. Derived guesses (`vintage + age` →
   bottling year) get `# check!` or a comment, not a silent value.
 - **Saved WB pages**: always look in **`agents/port_cache/wb_html/`** (pages not used yet), or in
@@ -468,7 +468,7 @@ Variant of §3.2 a few weeks later:
 | 2026-12-30 | 2023-05-02-limburg-whisky-fair-2023 | Festival report, no reviews (the sheet's "REVIEW BLOCK: Some highlights" is prose with one WB link). 4 galleries, 7 single images as `![](url){: .align-center width="400"}` (600 for landscape; not yet seen deployed **(?)**). The sheet lists the images of such a block apart from the text: take their positions from the raw JSON. The last old gallery repeated 3 photos from just above it; dropped. |
 | 2026-12-30 | 2024-04-26-three-deanies | Old layout is §3.1 (Experience / Thoughts, "Nose:/Palate:/Finish:" labels at times) with the §3.2 emoji spec lines and `categorical-2023-10`; so are all posts up to 2024-08-07 below. 3 bottles **without WB pages** (the partial port said "IN PROGRESS", so `wb-links` took it for ported); the owner saved them afterwards and the bottles were updated. New producer `deanston`, bottler `home-of-malts`. |
 | 2026-12-30 | 2024-05-11-blends-in-their-40s | blend-40-mom, blend-42-mom, blend-40-tbwc. New producers `master-of-malt-blend`, `tbwc-blend`. |
-| 2026-12-30 | 2024-05-29-the-jingle-malts-of-scotland | 4 undisclosed Elixir calendar samples (30 ml, no photos). glenkinchie-14-eld-xmas ❤️ (new producer `glenkinchie`). The "sister casks" linked for the Highland and Speyside have the samples' own cask numbers; the Lowland and Islay links are other bottlings. |
+| 2026-12-30 | 2024-05-29-the-jingle-malts-of-scotland | 4 undisclosed Elixir calendar samples (30 ml, no photos). glenkinchie-14-eld-xmas ❤️ (new producer `glenkinchie`). The WB ids are sister casks, not the samples: linked anyway, but all data (ABV etc.) from the post (owner). |
 | 2026-12-30 | 2024-06-07-try-before-you-buy | jura-13-bnsp, croftengea-16-ac. |
 | 2026-12-30 | 2024-06-08-remarkable-rocky-hill-hooch | craigellachie-13 ("⭐ Super Value"), -17, -19 (❤️). Old WP slug `prime-rocky-hill-whisky`. |
 | 2026-12-30 | 2024-07-26-blend-it-up | ballantines-1960s (no WB link), white-heather-15, blend-30-mom. New producers `ballantines`, `white-heather` (line → glenallachie). |

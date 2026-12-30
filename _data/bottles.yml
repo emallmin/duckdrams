@@ -3076,7 +3076,7 @@ glenkinchie-14-eld-xmas:
 
 highland-13-eld-xmas:
   production:
-    vintage: 2008 # WB: 21.08.2008; the old post's heading said 2021
+    vintage: 2008 # WB (sister cask, same distillation date): 21.08.2008; the old post's heading said 2021
     producer: undisclosed-highlands
   maturation:
     age: 13
@@ -3099,14 +3099,14 @@ highland-13-eld-xmas:
       amount: #
       currency: EUR
   meta:
-    whiskybase_id: 247974
+    whiskybase_id: 247974 # sister cask, not this calendar sample
     image:
       url: https://files.emilmallmin.com/unknown_bottle.png
       source: self
 
 speyside-31-eld-xmas:
   production:
-    vintage: 1990 # WB: 21.08.1990
+    vintage: 1990 # WB (sister cask): 21.08.1990
     producer: undisclosed-speyside
   maturation:
     age: 31
@@ -3114,7 +3114,7 @@ speyside-31-eld-xmas:
   bottling:
     bottler: elixir
     batching: single-cask # cask 210000002
-    abv: 52.6 # from WB; the old post said 51.9
+    abv: 51.9 # calendar sample; WB (sister cask): 52.6
     outturn: #
     natural_color: yes
     unchillfiltered: yes
@@ -3129,7 +3129,7 @@ speyside-31-eld-xmas:
       amount: #
       currency: EUR
   meta:
-    whiskybase_id: 248542
+    whiskybase_id: 248542 # sister cask, not this calendar sample
     image:
       url: https://files.emilmallmin.com/unknown_bottle.png
       source: self
@@ -11767,7 +11767,7 @@ royal-lochnagar-1970-gm:
   marketing:
     series: Connoisseurs Choice
     name: 
-    released: '30 oct 2014 12:46 pm by macwhisky # check!'
+    released:
     rrp:
       amount: 
       currency: EUR
