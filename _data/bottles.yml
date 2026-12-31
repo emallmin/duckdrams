@@ -3379,16 +3379,16 @@ bowmore-25-distillers-anthology-01:
     producer: bowmore
   maturation:
     age: 25
-    cask: Oloroso Sherry
+    cask: 1st Fill Oloroso Sherry
   bottling:
     bottler:
     batching: #
     abv: 50.2
-    outturn: #
-    natural_color: #
-    unchillfiltered: #
+    outturn: 3516
+    natural_color: true
+    unchillfiltered: true
     bottling_date: #
-    size: 700 # check!
+    size: 700
   marketing:
     series: # distillery exclusive
     name: Distiller’s Anthology 01
@@ -3397,10 +3397,10 @@ bowmore-25-distillers-anthology-01:
       amount: #
       currency: EUR
   meta:
-    whiskybase_id: # check! the old post has no WB link
+    whiskybase_id: 230885
     image:
-      url: https://files.emilmallmin.com/bowmore-25-distillers-anthology-01.jpeg
-      source: self
+      url: https://static.whiskybase.com/storage/whiskies/2/3/0885/550467-big.jpg
+      source: whiskybase
 
 #--- Glencadam ’91 & ’94
 
