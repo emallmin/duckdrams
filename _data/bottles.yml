@@ -13587,8 +13587,8 @@ bowmore-26-nss:
   meta:
     whiskybase_id: 223491
     image:
-      url: null
-      source: whiskybase
+      url: https://files.emilmallmin.com/nss-bowmore-26-1996.jpg
+      source: self
 
 benrinnes-14-ch:
   production:
