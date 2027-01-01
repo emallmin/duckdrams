@@ -3,7 +3,7 @@ layout: single
 title: "Ben Nevis bottle kills"
 date: 2023-03-23
 categories: Review
-tags: [legacy]
+tags: []
 header:
   overlay_image: https://files.emilmallmin.com/melonprawn.jpg
   overlay_filter: 0.5
@@ -12,7 +12,7 @@ header:
 
 Tonight (March 4th) I’m finishing off two Ben Nevises.
 
-Ben Nevis is one of those character malts sought after by enthusiasts, at least the 20yo+ ones. I remember friends in my whisky club adoring Ben Nevis for it’s “cheesy” qualities. Some of us had the chance, under rather crazy circumstances at a whisky industry event, where our club committee had essentially been invited as “table fillers”, to simply help ourselves to some amazing 45yo Ben Nevis. But at the point that bottle was brought out we were too smashed to really know to appreciate it, having spent hours playing whisky-gambling games for “charity”. Story for another time perhaps…
+Ben Nevis is one of those character malts sought after by enthusiasts, at least the 20yo+ ones. I remember friends in my whisky club adoring Ben Nevis for its “cheesy” qualities. Some of us had the chance, under rather crazy circumstances at a whisky industry event, where our club committee had essentially been invited as “table fillers”, to simply help ourselves to some amazing 45yo Ben Nevis. But at the point that bottle was brought out we were too smashed to really know how to appreciate it, having spent hours playing whisky-gambling games for “charity”. Story for another time perhaps…
 
 The first BN of the night I bought online in February 2022 for €39,90 and I opened it not long after. Now pretty much a year later it’s time to end it.
 

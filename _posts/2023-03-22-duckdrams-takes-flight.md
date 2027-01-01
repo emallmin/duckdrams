@@ -1,9 +1,9 @@
 ---
 layout: single
 title: "DuckDrams takes flight!"
-date: 2023-03-23
+date: 2023-03-22
 categories: Perspective
-tags: [legacy]
+tags: []
 header:
   overlay_image: https://files.emilmallmin.com/flight.png
   overlay_filter: 0.5

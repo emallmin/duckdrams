@@ -14,7 +14,7 @@ Scotch whisky is dominated by large brands of blends. Of these brands, Johnnie W
 
 And yet I've barely tried JW. Surely at some WOLS tasting, long forgotten, and surely in some cocktail. But not being familiar with the world's biggest brand, just keeping a snobbish distance, is a gap in my whisky education that must be rectified.
 
-And to lure me in, the enty-level "Red Label" but from 1970s, lored to benefit from the quality sherry casks of olden days.
+And to lure me in, the entry-level "Red Label" but from the 1970s, lored to benefit from the quality sherry casks of olden days.
 
 {% include review.html id="johnnie-walker-red-old" %}
 

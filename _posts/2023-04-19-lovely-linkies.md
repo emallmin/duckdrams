@@ -3,7 +3,7 @@ layout: single
 title: Lovely Linkies
 date: 2023-04-19
 categories: Review
-tags: [tag1, tag2]
+tags: []
 header:
   overlay_image: https://files.emilmallmin.com/linkwood_distillery.jpg
   overlay_filter: 0.5
@@ -16,7 +16,7 @@ The first bottle, from the esteemed — some might say hyped — Thompson Bros. 
 
 {% include review.html id="linkwood-10-pst" %}
 
-Before Christmas 2022 I walked into Cadenhead’s whisky shop on Edinburgh’s Canongate on the lookout for something new and unexpected. Popping into Cadenhead’s feels very nostalgic to me: this is where my whisky journey really took off around 2017. In those days I just went to Cadenhead’s whenever I started to run low on whisky, asked for recommendations, sample a few whiskies, and invariably left with at least one bottle. I have since evolved my whisky procurement habits, but Cadenhead’s remains a particularly trusted independent bottler and retailer.
+Before Christmas 2022 I walked into Cadenhead’s whisky shop on Edinburgh’s Canongate on the lookout for something new and unexpected. Popping into Cadenhead’s feels very nostalgic to me: this is where my whisky journey really took off around 2017. In those days I just went to Cadenhead’s whenever I started to run low on whisky, asked for recommendations, sampled a few whiskies, and invariably left with at least one bottle. I have since evolved my whisky procurement habits, but Cadenhead’s remains a particularly trusted independent bottler and retailer.
 
 When the pandemic started, Cadenhead’s stopped offering in-store tasting samples and had customers wait outdoors to avoid crowding. Magic gone. This time around, though, I discovered to my delight that tasters were once again freely distributed. They had also revamped their design of the 20cl bottles, and this is where I focussed my attention: so much more exciting to leave with three different smaller bottles than with one standard sized! (Even though the price per ml is a little bit higher.)
 
@@ -26,6 +26,6 @@ Among the offerings was a Linkwood that was only being sold as 20cl for £22.50.
 
 <img src="https://files.emilmallmin.com/summer promise.png" alt="The scent of summer" />
 
-Amazing the amount of flavour at this low ABV! A cask this age ought to be at least 50%. But if the low alcohol has been reached by a greedy angels or devils (angel’s share and devil’s share are the common colourful terms for natural evaporation and leakage, respectively) rather than the addition of water, I imagine this could well result in a concentration of flavour.
+Amazing the amount of flavour at this low ABV! A cask this age ought to be at least 50%. But if the low alcohol has been reached by greedy angels or devils (angel’s share and devil’s share are the common colourful terms for natural evaporation and leakage, respectively) rather than the addition of water, I imagine this could well result in a concentration of flavour.
 
 Contradicting my stated excitement for 20cl bottles: I now wish I had one or two full bottles of this stuff!

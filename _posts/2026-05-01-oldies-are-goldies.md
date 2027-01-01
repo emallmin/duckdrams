@@ -3,7 +3,7 @@ layout: single
 title: Oldies are goldies
 date: 2026-05-01
 categories: Review
-tags: [tag1, tag2]
+tags: []
 header:
   overlay_image: https://files.emilmallmin.com/mystery_oldschool.png
   overlay_filter: 0.5

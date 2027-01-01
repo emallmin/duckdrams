@@ -24,7 +24,7 @@ Tonight I'll let my good old friend Gordon & MacPhail transport me back in time 
 
 
 Some conclusions I draw are that, compared to modern whisky, these old schoolers tend to:
-- Are plenty expressive and often decently mouthfilling despite only 40% or 43% ABV
+- Be plenty expressive and often decently mouthfilling despite only 40% or 43% ABV
 - Follow a style with a subtle sherry influence with lots of depth, not a heavy overcoat
 - Become splendidly waxy on the nose with time in the glass
 

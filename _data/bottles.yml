@@ -94,7 +94,7 @@ convalmore-20-sv:
     age: 20
     cask: "Oak Cask"
   bottling:
-    bottler: #
+    bottler: signatory
     batching: single-cask
     abv: 43
     outturn: 462
@@ -188,8 +188,8 @@ bunnahabhain-30:
     batching: small-batch
     abv: 46.3
     outturn: #
-    natural_color: #
-    unchillfiltered: #
+    natural_color: yes
+    unchillfiltered: yes
     bottling_date: 2023
     size: 700
   marketing:
@@ -1977,7 +1977,7 @@ ncnoch-px:
     size: 700 
   marketing:
     series: 
-    name: "PX-spiked Nc'Noch"
+    name: "PX-spiked NcNoch"
     released: 2023
     rrp:
       amount: 
@@ -2419,7 +2419,7 @@ park-life-22:
     undisclosed: yes
     released: 2025
     rrp:
-      amount: highland-park
+      amount:
       currency: EUR
   meta:
     whiskybase_id: 280370
@@ -2636,7 +2636,7 @@ st-magdalene-15-gm:
     vintage: 1980
     producer: st-magdalene
   maturation:
-    age:
+    age: 15
     cask:
   bottling:
     bottler: gordon-macphail
@@ -2752,7 +2752,7 @@ ben-nevis-23-twj:
     vintage: 1996
     producer: ben-nevis
   maturation:
-    age: 
+    age: 23 
     cask: Refill Hogshead
   bottling:
     bottler: whisky-jury
@@ -15314,7 +15314,7 @@ clynelish-12-je:
     outturn: 982
     natural_color: true
     unchillfiltered: true
-    bottling_date: .2026
+    bottling_date: 2026
     size: 700
   marketing:
     series: Distilleries of Great Britain & Ireland Commemorative
@@ -15811,7 +15811,7 @@ vallein-tercinier-40s-bons-bois:
     cru: Bons Bois
   maturation:
     age: 80
-    cask: French Limousine oak
+    cask: French Limousin oak
   bottling:
     bottler: #
     batching: small-batch
@@ -15841,7 +15841,7 @@ vallein-tercinier-rue-34:
     cru: Grande Champagne
   maturation:
     age: 81
-    cask: French Limousine oak
+    cask: French Limousin oak
   bottling:
     bottler: #
     batching: single-cask

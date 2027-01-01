@@ -4,7 +4,7 @@ Read this first. It is the shared memory between maintainer-agent sessions.
 Update it when you learn something non-obvious; mark things you are unsure of with **(?)**.
 Keep a short entry in the changelog (§9) for every work session.
 
-Last updated: 2026-12-31.
+Last updated: 2027-01-01.
 
 ---
 
@@ -198,8 +198,8 @@ Front matter pattern:
 layout: single
 title: "..."
 date: YYYY-MM-DD
-categories: Review | whisky | Legacy ...   # inconsistent, see TODO "Fix post tags and categories"
-tags: [review]
+categories: Review      # only the six below; a list for several: [Review, "Fairs & Festivals"]
+tags: []                # or ["Old blog"] for agent-ported posts; no other tags for now
 header:
   overlay_image: https://files.emilmallmin.com/<img>
   overlay_filter: 0.5
@@ -211,7 +211,7 @@ Body = prose + `review.html` includes. Post slug (filename minus date) is what `
 
 `drafts/_template.md` is the owner's post template: front matter as above (`categories: Review`, `coming_soon.png` header), a `review.html` include, a Markdown skeleton for porting old-blog reviews (Info / Nosing / Sipping / Comments / Score), a `{{ site.baseurl }}{% post_url … %}` link example, and a theme `gallery` snippet (`gallery_id:` list in front matter + `{% include gallery id="gallery_id" … %}`).
 
-Intended post categories (comment in `_pages/categories.md`): Review, Blind review, Travel, Fairs & Festivals, Experiment, Perspective. Existing posts don't consistently follow this yet.
+The only post categories (owner, 2027-01-01; also in a comment in `_pages/categories.md`): Review, Blind review, Travel, Fairs & Festivals, Experiment, Perspective. The only tag for now: `Old blog`. All of `_posts/` follows this since 2027-01-01; `drafts/` was not touched, so check a draft's tags when it is published.
 
 ## 7. Known issues / observations (not yet fixed)
 
@@ -281,3 +281,6 @@ Ask the owner before fixing these; some may be deliberate.
   Later: ported the last 10 posts from 2023 (2023-04-20 to 2023-05-27; PORTER §8), so no placeholders are left: 14 bottles, 14 reviews, producer `ardmore`, bottlers `langside`, `edition-spirits`, 118 images in `r2_upload/`. Two aliases added to `old_blog.py`. Index, bookmarklet, distillery pages regenerated.
   Later: review `ncnoch-px` pointed to the bottle `ncnoch`; now to `ncnoch-px`, with producer `home-experiment-blended-malt` and bottler `emil` (owner: a blended malt despite the added PX). `home-experiment-spirit-drink` is now unused. Index, bookmarklet, distillery pages regenerated.
   Later: post fixes: image for `bowmore-26-nss` (R2); `bowmore-25-distillers-anthology-01` linked to WB230885 (image, cask, outturn, colour, filtration), its own photo moved to a gallery in `more-bow`. Bookmarklet regenerated.
+- **2027-01-01**: Proofread the 51 posts that weren't ported by agents (agent ports = PORTER §8 = exactly the 119 posts tagged `Old blog`), and their 216 reviews, by the rules of PORTER §4–§5: about 550 small corrections, a few of them factual. 56 of their 214 bottles were compared with saved WB pages; the others have no saved page. The 23 hand ports that exist on the old blog were compared with the originals: no copying errors that matter. Wrong front-matter dates fixed in `duckdrams-takes-flight`, `inchmurrin-1997`, `the-grand-glenfarclas-gustation` and `park-life`, which changes their URLs. Index regenerated. Unfinished sentences and doubtful facts were reported to the owner, not changed.
+  Later (owner): restored the closing paragraph of `big-pursuit`; spelling is "kaffir lime" (not keffir/makrut); Loch Lomond counts as Highland (`non-islay-peat-1`).
+  Later: cleaned up post categories and tags (§6): `benrinnaissance` → Review, `31-30-29-22-26-25` → Blind review; every tag except `Old blog` removed from `_posts/`. Every post with a blind review (`sample_context.blind` in `reviews.yml`) now has `Blind review` (owner): alone if all its reviews are blind, next to `Review` if only some are (`bowies-and-laphies`, `this-and-that`).

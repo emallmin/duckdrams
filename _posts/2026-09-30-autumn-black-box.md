@@ -2,7 +2,7 @@
 layout: single
 title: Autumn black box
 date: 2026-09-30
-categories: Blind review
+categories: ["Blind review"]
 tags: 
 header:
   overlay_image: https://files.emilmallmin.com/black_box_autumn_2026.png

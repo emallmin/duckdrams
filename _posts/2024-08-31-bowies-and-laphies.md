@@ -2,7 +2,7 @@
 layout: single
 title: "Bowies and Laphies"
 date: 2024-08-31
-categories: Review
+categories: [Review, "Blind review"]
 tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/islay_coast.png

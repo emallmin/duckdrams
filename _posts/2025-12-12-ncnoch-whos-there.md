@@ -3,7 +3,7 @@ layout: single
 title: "NcNoch - who's there?"
 date: 2025-12-12
 categories: [Review, Experiment]
-tags: [review]
+tags: []
 # header:
 #   overlay_image: https://files.emilmallmin.com/bar_from_afar.jpeg
 #   overlay_filter: 0.5
