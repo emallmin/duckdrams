@@ -2,7 +2,7 @@
 layout: single
 title: "The Black Box #1"
 date: 2024-09-29
-categories: Blind review
+categories: ["Blind review"]
 tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/black-box-1-minis.jpeg

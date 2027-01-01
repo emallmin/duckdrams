@@ -211,7 +211,7 @@ Body = prose + `review.html` includes. Post slug (filename minus date) is what `
 
 `drafts/_template.md` is the owner's post template: front matter as above (`categories: Review`, `coming_soon.png` header), a `review.html` include, a Markdown skeleton for porting old-blog reviews (Info / Nosing / Sipping / Comments / Score), a `{{ site.baseurl }}{% post_url … %}` link example, and a theme `gallery` snippet (`gallery_id:` list in front matter + `{% include gallery id="gallery_id" … %}`).
 
-The only post categories (owner, 2027-01-01; also in a comment in `_pages/categories.md`): Review, Blind review, Travel, Fairs & Festivals, Experiment, Perspective. The only tag for now: `Old blog`. All of `_posts/` follows this since 2027-01-01; `drafts/` was not touched, so check a draft's tags when it is published.
+The only post categories (owner, 2027-01-01; also in a comment in `_pages/categories.md`): Review, Blind review, Travel, Fairs & Festivals, Experiment, Perspective. **A name with a space must be in a list**: `categories: ["Blind review"]`. Jekyll splits a plain string on spaces, quoted or not, so `categories: Blind review` gives the two categories "Blind" and "review" (same for `tags:`). The only tag for now: `Old blog`. All of `_posts/` follows this since 2027-01-01; `drafts/` was not touched, so check a draft's tags when it is published.
 
 ## 7. Known issues / observations (not yet fixed)
 

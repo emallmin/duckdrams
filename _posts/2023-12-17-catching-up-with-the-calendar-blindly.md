@@ -2,7 +2,7 @@
 layout: single
 title: "Catching up with the calendar – blindly!"
 date: 2023-12-17
-categories: Blind review
+categories: ["Blind review"]
 tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/bruhler-calendar-2023.jpeg

@@ -334,7 +334,8 @@ Variant of §3.2 a few weeks later:
   will tag posts by hand later.
 - **Categories**: one, sometimes more, of: `Review`, `Blind review`, `Fairs & Festivals`,
   `Perspective`, `Travel`, `Experiment`, chosen by content (e.g. a festival post with reviews
-  → `[Review, "Fairs & Festivals"]`; quote values containing `&`). Mention your choice in the
+  → `[Review, "Fairs & Festivals"]`; quote values containing `&`). A name with a space must be in
+  a list, `["Blind review"]`: Jekyll splits a plain string on spaces. Mention your choice in the
   report when it isn't obvious. Post URLs are `/:year/:month/:day/:title/` (`permalink:` in
   `_config.yml`, set 2026-12-23), so categories don't affect URLs.
 - **Header image**: the old featured image (named in the sheet), as

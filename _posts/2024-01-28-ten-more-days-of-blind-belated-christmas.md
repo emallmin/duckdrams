@@ -2,7 +2,7 @@
 layout: single
 title: "Ten more days of blind, belated Christmas"
 date: 2024-01-28
-categories: Blind review
+categories: ["Blind review"]
 tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/calendar_10.png

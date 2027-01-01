@@ -2,7 +2,7 @@
 layout: single
 title: "October Black Box — Nourishing Nc’Nean and nineteen seventy-nine"
 date: 2024-10-30
-categories: Blind review
+categories: ["Blind review"]
 tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/mystery_malt_oct.jpg

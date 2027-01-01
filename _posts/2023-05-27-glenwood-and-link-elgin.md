@@ -2,7 +2,7 @@
 layout: single
 title: "Glenwood and Link Elgin"
 date: 2023-05-27
-categories: "Blind review"
+categories: ["Blind review"]
 tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/glenwood-blind-tasting.jpeg

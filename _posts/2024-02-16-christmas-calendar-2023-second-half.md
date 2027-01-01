@@ -2,7 +2,7 @@
 layout: single
 title: "Christmas calendar 2023: second half"
 date: 2024-02-16
-categories: Blind review
+categories: ["Blind review"]
 tags: ["Old blog"]
 header:
   overlay_image: https://files.emilmallmin.com/calendar_2023_last.png
